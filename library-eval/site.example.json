@@ -1,0 +1,154 @@
+{
+  "container_args": [
+    "--network=none",
+    "--user",
+    "1000:1000",
+    "--memory=1g",
+    "--memory-swap=1g"
+  ],
+  "image": "sha256:2dad8cea0c771fead6c60bd23af4b24d6c7b90410e155d18be87ca6c7d9f51bf",
+  "image_tag": "teapot-review:int-20261103-0420090",
+  "pool_command": [
+    "python3",
+    "-B",
+    "/path/to/furina_pool.py",
+    "claim",
+    "--side",
+    "software"
+  ],
+  "toolchains": {
+    "aarch64": {
+      "clang": {
+        "cc": "clang",
+        "cxx": "clang++"
+      },
+      "gcc": {
+        "cc": "aarch64-linux-gnu-gcc",
+        "cxx": "aarch64-linux-gnu-g++"
+      },
+      "gcc_toolchain": "/usr",
+      "libraries": [
+        "/usr/aarch64-linux-gnu/lib"
+      ],
+      "scan_libraries": [],
+      "sysroot": "/",
+      "target": "aarch64-linux-gnu"
+    },
+    "riscv64": {
+      "clang": {
+        "cc": "clang",
+        "cxx": "clang++"
+      },
+      "gcc": {
+        "cc": "riscv64-linux-gnu-gcc",
+        "cxx": "riscv64-linux-gnu-g++"
+      },
+      "gcc_toolchain": "/usr",
+      "libraries": [
+        "/usr/riscv64-linux-gnu/lib"
+      ],
+      "scan_libraries": [],
+      "sysroot": "/",
+      "target": "riscv64-linux-gnu"
+    },
+    "x64": {
+      "clang": {
+        "cc": "clang",
+        "cxx": "clang++"
+      },
+      "gcc": {
+        "cc": "gcc",
+        "cxx": "g++"
+      },
+      "gcc_toolchain": "/usr",
+      "libraries": [
+        "/lib/x86_64-linux-gnu",
+        "/usr/lib/x86_64-linux-gnu"
+      ],
+      "scan_libraries": [],
+      "sysroot": "/",
+      "target": "x86_64-linux-gnu"
+    }
+  },
+  "sysroots": {
+    "jupiter2": [
+      {
+        "destination": "lib",
+        "source": "/path/to/spec-runtime-sysroots/lib"
+      }
+    ],
+    "orion": [
+      {
+        "destination": "lib",
+        "source": "/usr/aarch64-linux-gnu/lib"
+      },
+      {
+        "destination": "asan5",
+        "source": "/path/to/spec-runtime-sysroots/asan5"
+      }
+    ],
+    "orion-native": [
+      {
+        "destination": "lib",
+        "source": "/path/to/spec-runtime-sysroots/lib"
+      }
+    ]
+  },
+  "cgroup_tracking": {
+    "evidence_root": "/path/to/library-evaluation-output/claims",
+    "helper_command": [
+      "docker",
+      "run",
+      "--rm",
+      "--network",
+      "none",
+      "--memory",
+      "32m",
+      "--memory-swap",
+      "32m",
+      "-i",
+      "--cgroup-parent={parent}",
+      "sha256:09ccedaa85cef8552084245517b24a4f27285977e7be73bf832c0299298d7899",
+      "/bin/sh",
+      "-c",
+      "printf \"ready\\n\"; read hold"
+    ],
+    "parent_template": "libraries{token}.slice",
+    "path_template": "/sys/fs/cgroup/libraries{token}.slice",
+    "ready_line": "ready"
+  },
+  "repository": "/path/to/teapot",
+  "output_root": "/path/to/library-evaluation-output",
+  "library_sources": {
+    "accepted": "/path/to/accepted-library-source-and-case-store",
+    "releases": "/path/to/release-cache"
+  },
+  "library_claim_helper": "/path/to/spec/harness/cgroup_claim.py",
+  "readonly_mounts": [],
+  "resources": {
+    "library_build": {
+      "cpus": 2,
+      "peak_gib": 2,
+      "basis": "Two jobs per cell. Furina cgroup high-water 1,969,864,704 bytes (1.835 GiB), HarfBuzz AArch64 GCC."
+    },
+    "library_run": {
+      "cpus": 2,
+      "peak_gib": 1,
+      "whole_cores": true,
+      "basis": "One whole core per native run. Furina cgroup high-water 81,567,744 bytes (77.8 MiB), LZ4 x64 Clang."
+    }
+  },
+  "library_policy": {
+    "debug": true,
+    "rv64gc_lp64d": true,
+    "ubuntu_flags": "report"
+  },
+  "thread_audit": {
+    "store": "releases",
+    "executable": "thread-audit/usr/bin/strace",
+    "package": "strace_6.8-0ubuntu2_amd64.deb",
+    "source_url": "https://archive.ubuntu.com/ubuntu/pool/main/s/strace/strace_6.8-0ubuntu2_amd64.deb",
+    "package_sha256": "d588810ae26b06fee6678dc81e5b54f6efcde8e718e4589adb4d11d254b9820b",
+    "executable_sha256": "28f957c227012de0b18d1bd7fff2d396cb693ea60ed8013be68de071e84b5001"
+  }
+}

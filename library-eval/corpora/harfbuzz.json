@@ -1,0 +1,366 @@
+{
+  "fixtures": {
+    "seed-01-007e2c13e6baf28a7f1e8f981c2db0cb850b1f1f.ttf": {
+      "sha256": "1c260f4a1ac13c63eff0096b8cd8ccf0ffbc1f0e2e3834d68817d4ffaad617f1",
+      "source": "test/shape/data/in-house/fonts/007e2c13e6baf28a7f1e8f981c2db0cb850b1f1f.ttf"
+    },
+    "seed-02-AdobeVFPrototype-Subset.otf": {
+      "sha256": "0f7e3b59c2c44ba3683bd636b4f24541ec405f9132b4d37eef1baa78ebb559db",
+      "source": "test/api/fonts/AdobeVFPrototype-Subset.otf"
+    },
+    "seed-03-32bit_var_store.otf": {
+      "sha256": "81906a8863794849d4094fe08e384e24a388266f90a3f89fa050e646da123c80",
+      "source": "test/subset/data/fonts/32bit_var_store.otf"
+    },
+    "seed-04-03e3f463c3a985bc42096620cc415342818454fb.ttf": {
+      "sha256": "e1e777e14f021a09ade7bf75860026c466cf88f7e764f4a904f281022de73694",
+      "source": "test/shape/data/in-house/fonts/03e3f463c3a985bc42096620cc415342818454fb.ttf"
+    },
+    "seed-05-AdobeVFPrototype.WA.gpos.otf": {
+      "sha256": "2ad0c1dcbd9eb55691cc23ba13ef6539ef69a6a5aa1cc13309e7e2d77c5393a7",
+      "source": "test/api/fonts/AdobeVFPrototype.WA.gpos.otf"
+    },
+    "seed-06-AdobeBlank-Regular.ttf": {
+      "sha256": "3b468f6efabe9274e804edf10477c8bdaf27cb2a76f50a5dd7cca34599f8b918",
+      "source": "test/subset/data/fonts/AdobeBlank-Regular.ttf"
+    },
+    "seed-07-051d92f8bc6ff724511b296c27623f824de256e9.ttf": {
+      "sha256": "1670a9e133bcd790822f2752f87f977591f91011ae3f7c93be66e5395ebbd7c5",
+      "source": "test/shape/data/in-house/fonts/051d92f8bc6ff724511b296c27623f824de256e9.ttf"
+    },
+    "seed-08-AdobeVFPrototype.WAV.gpos.otf": {
+      "sha256": "b999f7d80928c5feb819fefeae6acb443edddca3ffae4ac68429b99748faf668",
+      "source": "test/api/fonts/AdobeVFPrototype.WAV.gpos.otf"
+    },
+    "seed-09-AdobeVFPrototype.otf": {
+      "sha256": "f7dc16e1ae8ed7de13e186fd20b9c254c1a0209724d30e2686874df64fa41e35",
+      "source": "test/subset/data/fonts/AdobeVFPrototype.otf"
+    },
+    "seed-10-053b0fbe96e1a6ac02e1febd48dc9f28464f5d33.ttf": {
+      "sha256": "5528ed8fa0e94ea962063c3e15ef616d191098c56be36fc90662c8c3e253f6d9",
+      "source": "test/shape/data/in-house/fonts/053b0fbe96e1a6ac02e1febd48dc9f28464f5d33.ttf"
+    },
+    "seed-11-AdobeVFPrototype.abc.otf": {
+      "sha256": "f5bf9efe5b1aab25e2eb4dbaee0e1a2dff257dab4badf941fad63e4868d39048",
+      "source": "test/api/fonts/AdobeVFPrototype.abc.otf"
+    },
+    "seed-12-AdobeVFPrototype_vsindex.otf": {
+      "sha256": "97e555f788bc1b405b1ee3e9e21d331108d36669a68e6087f17f0ba67798103e",
+      "source": "test/subset/data/fonts/AdobeVFPrototype_vsindex.otf"
+    },
+    "seed-13-065b01e54f35f0d849fd43bd5b936212739a50cb.ttf": {
+      "sha256": "7443acfff9c421eed3145efc85c7f1fac4d0099bdd19170f565c9aca21d0b02b",
+      "source": "test/shape/data/in-house/fonts/065b01e54f35f0d849fd43bd5b936212739a50cb.ttf"
+    },
+    "seed-14-AdobeVFPrototype.abc.static.otf": {
+      "sha256": "2a6c2db749b245e9716e4a39d0019de0bb689ec3ee89cd8f43aaeae5348e2982",
+      "source": "test/api/fonts/AdobeVFPrototype.abc.static.otf"
+    },
+    "seed-15-AnekBangla-latin-subset.ttf": {
+      "sha256": "50ef510b795e23c234c2266bf3a83edd3d72d2272cdc194f3a34e31b37971458",
+      "source": "test/subset/data/fonts/AnekBangla-latin-subset.ttf"
+    },
+    "seed-16-06d32d0954d07437b029bc7dca7c1deebb9191a7.ttf": {
+      "sha256": "f61582382ed1cb35e1c08b3bf2ecf953b1f6f00864795b4e5607b3a9488724dd",
+      "source": "test/shape/data/in-house/fonts/06d32d0954d07437b029bc7dca7c1deebb9191a7.ttf"
+    },
+    "seed-17-AdobeVFPrototype.ac.nohints.otf": {
+      "sha256": "b9de362f39578365530a8e698c1d8d1fcc0b4ee2e5a4769cfbf9b37b86129afa",
+      "source": "test/api/fonts/AdobeVFPrototype.ac.nohints.otf"
+    },
+    "seed-18-AnekBangla-question-subset.ttf": {
+      "sha256": "ad80e86c3a5399755e88a269aa50c570cd6d9d2bbf0c9bc3d101f2ba89ba800c",
+      "source": "test/subset/data/fonts/AnekBangla-question-subset.ttf"
+    },
+    "seed-19-074a5ae6b19de8f29772fdd5df2d3d833f81f5e6.ttf": {
+      "sha256": "c50f6bf562c2b39da7999f7cb18b773ff5d5b7c98a8063f93c7cdcc250995ab8",
+      "source": "test/shape/data/in-house/fonts/074a5ae6b19de8f29772fdd5df2d3d833f81f5e6.ttf"
+    },
+    "seed-20-AdobeVFPrototype.ac.nosubrs.nohints.otf": {
+      "sha256": "b48cfd61db207ee0863190a7e2deaaae39ec3cf97f4fc9fc6f967e7d13daff77",
+      "source": "test/api/fonts/AdobeVFPrototype.ac.nosubrs.nohints.otf"
+    },
+    "seed-21-AnekBangla-subset.ttf": {
+      "sha256": "63a0ffd06a55b87f21de33dcbf570eab543902049993da046ded6388210a19fc",
+      "source": "test/subset/data/fonts/AnekBangla-subset.ttf"
+    },
+    "seed-22-07987093c6917f29102c0089db20b8f438499d9f.ttf": {
+      "sha256": "6169196576fb00762827824cd9c6973f72999cf424b506991e6345d47e0e8f62",
+      "source": "test/shape/data/in-house/fonts/07987093c6917f29102c0089db20b8f438499d9f.ttf"
+    },
+    "seed-23-AdobeVFPrototype.ac.nosubrs.otf": {
+      "sha256": "613a1481393d077c4948651ceaef262b5433c9e43ed7ef2a611266661e34fd45",
+      "source": "test/api/fonts/AdobeVFPrototype.ac.nosubrs.otf"
+    },
+    "seed-24-BungeeColor-Regular.ttf": {
+      "sha256": "bb0faff7137113fbffdd981b67e9e0c0fafc4949ae59da86e97905615f555101",
+      "source": "test/subset/data/fonts/BungeeColor-Regular.ttf"
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-007e2c13e6baf28a7f1e8f981c2db0cb850b1f1f.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-01-007e2c13e6baf28a7f1e8f981c2db0cb850b1f1f.ttf"
+      ],
+      "inputs": {
+        "seed-01-007e2c13e6baf28a7f1e8f981c2db0cb850b1f1f.ttf": "1c260f4a1ac13c63eff0096b8cd8ccf0ffbc1f0e2e3834d68817d4ffaad617f1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-02-AdobeVFPrototype-Subset.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-02-AdobeVFPrototype-Subset.otf"
+      ],
+      "inputs": {
+        "seed-02-AdobeVFPrototype-Subset.otf": "0f7e3b59c2c44ba3683bd636b4f24541ec405f9132b4d37eef1baa78ebb559db"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-03-32bit_var_store.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-03-32bit_var_store.otf"
+      ],
+      "inputs": {
+        "seed-03-32bit_var_store.otf": "81906a8863794849d4094fe08e384e24a388266f90a3f89fa050e646da123c80"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-04-03e3f463c3a985bc42096620cc415342818454fb.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-04-03e3f463c3a985bc42096620cc415342818454fb.ttf"
+      ],
+      "inputs": {
+        "seed-04-03e3f463c3a985bc42096620cc415342818454fb.ttf": "e1e777e14f021a09ade7bf75860026c466cf88f7e764f4a904f281022de73694"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-05-AdobeVFPrototype.WA.gpos.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-05-AdobeVFPrototype.WA.gpos.otf"
+      ],
+      "inputs": {
+        "seed-05-AdobeVFPrototype.WA.gpos.otf": "2ad0c1dcbd9eb55691cc23ba13ef6539ef69a6a5aa1cc13309e7e2d77c5393a7"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-06-AdobeBlank-Regular.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-06-AdobeBlank-Regular.ttf"
+      ],
+      "inputs": {
+        "seed-06-AdobeBlank-Regular.ttf": "3b468f6efabe9274e804edf10477c8bdaf27cb2a76f50a5dd7cca34599f8b918"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-07-051d92f8bc6ff724511b296c27623f824de256e9.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-07-051d92f8bc6ff724511b296c27623f824de256e9.ttf"
+      ],
+      "inputs": {
+        "seed-07-051d92f8bc6ff724511b296c27623f824de256e9.ttf": "1670a9e133bcd790822f2752f87f977591f91011ae3f7c93be66e5395ebbd7c5"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-08-AdobeVFPrototype.WAV.gpos.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-08-AdobeVFPrototype.WAV.gpos.otf"
+      ],
+      "inputs": {
+        "seed-08-AdobeVFPrototype.WAV.gpos.otf": "b999f7d80928c5feb819fefeae6acb443edddca3ffae4ac68429b99748faf668"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-09-AdobeVFPrototype.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-09-AdobeVFPrototype.otf"
+      ],
+      "inputs": {
+        "seed-09-AdobeVFPrototype.otf": "f7dc16e1ae8ed7de13e186fd20b9c254c1a0209724d30e2686874df64fa41e35"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-10-053b0fbe96e1a6ac02e1febd48dc9f28464f5d33.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-10-053b0fbe96e1a6ac02e1febd48dc9f28464f5d33.ttf"
+      ],
+      "inputs": {
+        "seed-10-053b0fbe96e1a6ac02e1febd48dc9f28464f5d33.ttf": "5528ed8fa0e94ea962063c3e15ef616d191098c56be36fc90662c8c3e253f6d9"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-11-AdobeVFPrototype.abc.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-11-AdobeVFPrototype.abc.otf"
+      ],
+      "inputs": {
+        "seed-11-AdobeVFPrototype.abc.otf": "f5bf9efe5b1aab25e2eb4dbaee0e1a2dff257dab4badf941fad63e4868d39048"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-12-AdobeVFPrototype_vsindex.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-12-AdobeVFPrototype_vsindex.otf"
+      ],
+      "inputs": {
+        "seed-12-AdobeVFPrototype_vsindex.otf": "97e555f788bc1b405b1ee3e9e21d331108d36669a68e6087f17f0ba67798103e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-13-065b01e54f35f0d849fd43bd5b936212739a50cb.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-13-065b01e54f35f0d849fd43bd5b936212739a50cb.ttf"
+      ],
+      "inputs": {
+        "seed-13-065b01e54f35f0d849fd43bd5b936212739a50cb.ttf": "7443acfff9c421eed3145efc85c7f1fac4d0099bdd19170f565c9aca21d0b02b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-14-AdobeVFPrototype.abc.static.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-14-AdobeVFPrototype.abc.static.otf"
+      ],
+      "inputs": {
+        "seed-14-AdobeVFPrototype.abc.static.otf": "2a6c2db749b245e9716e4a39d0019de0bb689ec3ee89cd8f43aaeae5348e2982"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-15-AnekBangla-latin-subset.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-15-AnekBangla-latin-subset.ttf"
+      ],
+      "inputs": {
+        "seed-15-AnekBangla-latin-subset.ttf": "50ef510b795e23c234c2266bf3a83edd3d72d2272cdc194f3a34e31b37971458"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-16-06d32d0954d07437b029bc7dca7c1deebb9191a7.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-16-06d32d0954d07437b029bc7dca7c1deebb9191a7.ttf"
+      ],
+      "inputs": {
+        "seed-16-06d32d0954d07437b029bc7dca7c1deebb9191a7.ttf": "f61582382ed1cb35e1c08b3bf2ecf953b1f6f00864795b4e5607b3a9488724dd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-17-AdobeVFPrototype.ac.nohints.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-17-AdobeVFPrototype.ac.nohints.otf"
+      ],
+      "inputs": {
+        "seed-17-AdobeVFPrototype.ac.nohints.otf": "b9de362f39578365530a8e698c1d8d1fcc0b4ee2e5a4769cfbf9b37b86129afa"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-18-AnekBangla-question-subset.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-18-AnekBangla-question-subset.ttf"
+      ],
+      "inputs": {
+        "seed-18-AnekBangla-question-subset.ttf": "ad80e86c3a5399755e88a269aa50c570cd6d9d2bbf0c9bc3d101f2ba89ba800c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-19-074a5ae6b19de8f29772fdd5df2d3d833f81f5e6.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-19-074a5ae6b19de8f29772fdd5df2d3d833f81f5e6.ttf"
+      ],
+      "inputs": {
+        "seed-19-074a5ae6b19de8f29772fdd5df2d3d833f81f5e6.ttf": "c50f6bf562c2b39da7999f7cb18b773ff5d5b7c98a8063f93c7cdcc250995ab8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-20-AdobeVFPrototype.ac.nosubrs.nohints.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-20-AdobeVFPrototype.ac.nosubrs.nohints.otf"
+      ],
+      "inputs": {
+        "seed-20-AdobeVFPrototype.ac.nosubrs.nohints.otf": "b48cfd61db207ee0863190a7e2deaaae39ec3cf97f4fc9fc6f967e7d13daff77"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-21-AnekBangla-subset.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-21-AnekBangla-subset.ttf"
+      ],
+      "inputs": {
+        "seed-21-AnekBangla-subset.ttf": "63a0ffd06a55b87f21de33dcbf570eab543902049993da046ded6388210a19fc"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-22-07987093c6917f29102c0089db20b8f438499d9f.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-22-07987093c6917f29102c0089db20b8f438499d9f.ttf"
+      ],
+      "inputs": {
+        "seed-22-07987093c6917f29102c0089db20b8f438499d9f.ttf": "6169196576fb00762827824cd9c6973f72999cf424b506991e6345d47e0e8f62"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-23-AdobeVFPrototype.ac.nosubrs.otf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-23-AdobeVFPrototype.ac.nosubrs.otf"
+      ],
+      "inputs": {
+        "seed-23-AdobeVFPrototype.ac.nosubrs.otf": "613a1481393d077c4948651ceaef262b5433c9e43ed7ef2a611266661e34fd45"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-24-BungeeColor-Regular.ttf",
+      "driver": "hb-shape-fuzz",
+      "argv": [
+        "@seed-24-BungeeColor-Regular.ttf"
+      ],
+      "inputs": {
+        "seed-24-BungeeColor-Regular.ttf": "bb0faff7137113fbffdd981b67e9e0c0fafc4949ae59da86e97905615f555101"
+      },
+      "output_files": []
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "name": "libxml2",
+  "source": {
+    "url": "https://download.gnome.org/sources/libxml2/2.15/libxml2-2.15.4.tar.xz",
+    "version": "2.15.4",
+    "tag": "v2.15.4",
+    "commit": "96498992efa48d52b0e8b83058bd88dbdaf153c1",
+    "sha256": "98087fd181d9070724f3fbc65c7377db03038eb92bd882374daff44940138821",
+    "archive": "libxml2.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-09-04",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://download.gnome.org/sources/libxml2/2.15/",
+    "release_listing": "https://download.gnome.org/sources/libxml2/cache.json"
+  },
+  "ubuntu": {
+    "package": "libxml2",
+    "version": "2.9.14+dfsg-1.3ubuntu3",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libxml2",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libx/libxml2/libxml2_2.9.14+dfsg-1.3ubuntu3.debian.tar.xz",
+      "archive_sha256": "59fc09961398b137ea55b3a8ebbe3acb1522de8dc54a94ead220e1dbb88762ea",
+      "rules_sha256": "04b77bd17fefbb48e8c03ef691aa0583fda38a4e5f6ddc581dfa6eb66df9dcb8",
+      "version": "2.9.14+dfsg-1.3ubuntu3",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS=hardening=+all",
+        "export DEB_CFLAGS_MAINT_APPEND = -Wall -O3",
+        "CONFIGURE_FLAGS := --with-history --cache-file=\"$(CURDIR)/builddir/config.cache\"",
+        "dh_auto_configure -- --docdir \\$${prefix}/share/doc/libxml2 --enable-rebuild-docs --without-python",
+        "doconfigure-main: CONFIGURE_FLAGS += --without-python --with-icu",
+        "doconfigure-python%: CONFIGURE_FLAGS += --with-python=/usr/bin/$(*) --with-python-install-dir=/usr/lib/$(*)/dist-packages",
+        "PYTHON_LIBS='$(shell $(DEB_HOST_GNU_TYPE)-$(*)-config --ldflags)'"
+      ]
+    }
+  },
+  "workload": "XML and HTML documents read from files or services.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "Driver-only -ffunction-sections -Wl,--gc-sections",
+      "classification": "a",
+      "reason": "The HTML target defines an unused custom mutator referencing LLVMFuzzerMutate. Drop the unreachable function in the standalone fixture link."
+    }
+  ],
+  "drivers": {
+    "xml-html": {
+      "sources": [
+        "{source}/fuzz/html.c",
+        "{source}/fuzz/fuzz.c"
+      ],
+      "paths": {
+        "component": "{bin}/xml-html"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-ffunction-sections",
+            "-Wl,--gc-sections",
+            "-I{source}",
+            "-I{build}",
+            "-I{source}/include",
+            "-I{build}/include",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{source}/fuzz/html.c",
+            "{source}/fuzz/fuzz.c",
+            "{build}/libxml2.so",
+            "-o",
+            "{bin}/xml-html"
+          ]
+        }
+      },
+      "reason": "Keep the in-tree HTML target and the driver-only link that drops the unused mutator hook."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libxml2.so.*",
+        "soname": "libxml2.so.16",
+        "aliases": [
+          "libxml2.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libxml2.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "short.html-seed": {
+      "sha256": "a329b805abe7f068d454f43b9e262f9967f39711da328608db10cacf59ff6147",
+      "base64": "AAAAAAAAAGMAAAAEPCFET0NUWVBFIGh0bWw+PHA+SGVsbG88L3A+"
+    },
+    "nested.html-seed": {
+      "sha256": "91d4bd01d287efb1e7ed14a2a0a13773ecdfb0c07f8327c729e36f27ded1edff",
+      "base64": "AAAAAAAAAGMAAAAEPGh0bWw+PGJvZHk+PHVsPjxsaT5BPC9saT48bGk+QjwvbGk+PC91bD48L2JvZHk+PC9odG1sPg=="
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 26,
+    "items": [
+      {
+        "id": "short",
+        "driver": "xml-html",
+        "argv": [
+          "@short.html-seed"
+        ],
+        "inputs": {
+          "short.html-seed": "a329b805abe7f068d454f43b9e262f9967f39711da328608db10cacf59ff6147"
+        },
+        "oracle": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "nested",
+        "driver": "xml-html",
+        "argv": [
+          "@nested.html-seed"
+        ],
+        "inputs": {
+          "nested.html-seed": "91d4bd01d287efb1e7ed14a2a0a13773ecdfb0c07f8327c729e36f27ded1edff"
+        },
+        "oracle": {
+          "exit": 0
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/libxml2.json",
+      "sha256": "8fbf1ea6e8c51ab3fd93ae7a866f7f36a089bf6092e0a7affbda3a5da1ef7c85",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/libxml2-corpus.json",
+      "sha256": "ca22c57ed823d72fea4b2e841e846bcd02e124aafe830ccad291a97f507040b7"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DLIBXML2_WITH_TESTS=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "LibXml2"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "configure.ac initializes Libtool with static disabled. CMake also defaults BUILD_SHARED_LIBS to ON."
+  },
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/include",
+        "pattern": "libxml/*.h",
+        "into": "libxml2"
+      },
+      {
+        "directory": "{build}/include",
+        "pattern": "libxml/*.h",
+        "into": "libxml2"
+      }
+    ],
+    "pkgconfig": {
+      "libxml-2.0": {
+        "libs": "-lxml2",
+        "cflags": " -I${includedir}/libxml2"
+      }
+    }
+  }
+}

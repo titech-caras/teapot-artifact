@@ -1,0 +1,390 @@
+{
+  "fixtures": {
+    "base64-00.txt": {
+      "sha256": "431f1607b3a3947abf6756ff25c7746f76df01e5f5b194b507eab762f0866395",
+      "base64": "VjJoaGRDQnBjeUJIVGxVZ1RtVjBkR3hsUHc9PQ==",
+      "provenance": "Base64 of tagged README byte slice 0:19."
+    },
+    "base64-01.txt": {
+      "sha256": "9e67399f2a5e929f635582557b7fcd8daf44f4dd5eacec0212f500fdda5a3f67",
+      "base64": "UVNCeGRXOTBaU0JtY205dElIUm9aU0JwYm5RPQ==",
+      "provenance": "Base64 of tagged README byte slice 20:40."
+    },
+    "base64-02.txt": {
+      "sha256": "a77690a2e5063b26a990978a983e75f32fb6cb391c7aa1b4216a834e512d7d15",
+      "base64": "Y205a2RXTjBhVzl1SUdsdUlIUm9aU0JPWlhSMA==",
+      "provenance": "Base64 of tagged README byte slice 40:61."
+    },
+    "base64-03.txt": {
+      "sha256": "83fa53f9462b251593c9116f05b6714c6d8212fceb5d47119b5fb958b7eeddf2",
+      "base64": "ZEd4bElFMWhiblZoYkRvS0NpQWdUbVYwZEd4bElBPT0=",
+      "provenance": "Base64 of tagged README byte slice 60:82."
+    },
+    "base64-04.txt": {
+      "sha256": "9adc93f28f17102b953fbfab078e69bd955afa9fe6efbb58d7a832c84b8efc69",
+      "base64": "WlNCcGN5QmhJR055ZVhCMGIyZHlZWEJvYVdNZ2JHaz0=",
+      "provenance": "Base64 of tagged README byte slice 80:103."
+    },
+    "base64-05.txt": {
+      "sha256": "5fe65fe7482726e0a72a71302cefed24be9c32829db6aee6ed660b692b961332",
+      "base64": "SUd4cFluSmhjbmtnZEdoaGRDQnBjeUJrWlhOcFoyNWw=",
+      "provenance": "Base64 of tagged README byte slice 100:124."
+    },
+    "base64-06.txt": {
+      "sha256": "90951e7d7ffe0b3d568619a8ba22a54058bd09e3c160409d92984f4dd79dfe85",
+      "base64": "YVdkdVpXUWdkRzhnWm1sMElHVmhjMmxzZVNCcGJpQnRidz09",
+      "provenance": "Base64 of tagged README byte slice 120:145."
+    },
+    "base64-07.txt": {
+      "sha256": "69fbfb1d1574a5cd8d375bcba1a71ff96aae6e0083867262ee7fbfd4319297b7",
+      "base64": "YVc0Z2JXOXlaUW9nSUc5eUlHeGxjM01nWVc1NUlHTnZiblE9",
+      "provenance": "Base64 of tagged README byte slice 140:166."
+    },
+    "base64-08.txt": {
+      "sha256": "6f0a5beac03a6469c1c686f410472157f25fbe00037bc6d7a2af24470174d145",
+      "base64": "ZVNCamIyNTBaWGgwT2lCSmJpQmpjbmx3ZEc4Z2RHOXZiR3Rw",
+      "provenance": "Base64 of tagged README byte slice 160:187."
+    },
+    "base64-09.txt": {
+      "sha256": "da9f1df7cc9f3eeff65d612c754cd58831e70a598f29310938d4e2534b98da0e",
+      "base64": "SUhSdmIyeHJhWFJ6SUdadmNpQnZZbXBsWTNRdGIzSnBaVzUwWlE9PQ==",
+      "provenance": "Base64 of tagged README byte slice 180:208."
+    },
+    "base64-10.txt": {
+      "sha256": "830688c6f4e713913eba7cbaa947c027a09d2d56dd2af9a116c1b85b7b2b50b0",
+      "base64": "TFc5eWFXVnVkR1ZrSUd4aGJtZDFZV2RsY3dvZ0lDaERLeXNzSUZBPQ==",
+      "provenance": "Base64 of tagged README byte slice 200:229."
+    },
+    "base64-11.txt": {
+      "sha256": "eea9ec3466afeb3889a5bf96c52e8ae679a23dda372763126b5ff9300cf4778a",
+      "base64": "SUNBb1F5c3JMQ0JRZVhSb2IyNHNJRkJwYTJVc0lDNHVMaWtzSUdsdQ==",
+      "provenance": "Base64 of tagged README byte slice 220:250."
+    },
+    "base64-12.txt": {
+      "sha256": "4170851ca88ac4f23c7c63b0605247fde14217452356e3690decd18e9cc99e41",
+      "base64": "TENBdUxpNHBMQ0JwYmlCaGNIQnNhV05oZEdsdmJuTWdiR2xyWlNCTVV3PT0=",
+      "provenance": "Base64 of tagged README byte slice 240:271."
+    },
+    "base64-13.txt": {
+      "sha256": "b36a5628e601fd326110fc8578d4f0e315eaa160abf1e14f962eefe6920c6912",
+      "base64": "YjI1eklHeHBhMlVnVEZOSUlHOXlJRWRPVlZCSExDQnZjaUJsZG1WdUlHaz0=",
+      "provenance": "Base64 of tagged README byte slice 260:292."
+    },
+    "base64-14.txt": {
+      "sha256": "92cbec08e500aa4d83b5d6cc57c195ae39aa529f4c89b63c7e1a0634d04ec144",
+      "base64": "Unl3Z2IzSWdaWFpsYmlCcGJnb2dJR3RsY201bGJDQnpjR0ZqWlM0Z1NXNGc=",
+      "provenance": "Base64 of tagged README byte slice 280:313."
+    },
+    "base64-15.txt": {
+      "sha256": "d3c28d4115f382d91d6cd7a3e1d5d1eb5ac33627cdeb8b6bfaacd455d35b868b",
+      "base64": "Wld3Z2MzQmhZMlV1SUVsdUlHMXZjM1FnWTI5dWRHVjRkSE1zSUhsdmRTQnVaUT09",
+      "provenance": "Base64 of tagged README byte slice 300:334."
+    },
+    "base64-16.txt": {
+      "sha256": "42bbb4cbee442ced54bee918670e19656ee7e94664a2bf6a3ee677e18c1b2d93",
+      "base64": "Ym5SbGVIUnpMQ0I1YjNVZ2JtVmxaQ0J0YjNKbElIUm9ZVzRnZEdobElHSmhjMms9",
+      "provenance": "Base64 of tagged README byte slice 320:355."
+    },
+    "base64-17.txt": {
+      "sha256": "7fe78635be7c0600c8e23951170178f66e4ac66bd47b948b35ae935ccc37dde3",
+      "base64": "WlNCMGFHRnVJSFJvWlNCaVlYTnBZd29nSUdOeWVYQjBiMmR5WVhCb2FXTWdZV3hu",
+      "provenance": "Base64 of tagged README byte slice 340:376."
+    },
+    "base64-18.txt": {
+      "sha256": "27aeaadbd16bc10148c56785bc0b93bfcd16954cc59db3cfe01292b8a08f3020",
+      "base64": "Y25sd2RHOW5jbUZ3YUdsaklHRnNaMjl5YVhSb2JYTXNJSGx2ZFNCaGJITnZJRzVsWlE9PQ==",
+      "provenance": "Base64 of tagged README byte slice 360:397."
+    },
+    "base64-19.txt": {
+      "sha256": "54d038f4375d7d6556fd0c70fc4d4406cd72f1c7e9c16c13050d7523656eceaf",
+      "base64": "YUcxekxDQjViM1VnWVd4emJ5QnVaV1ZrSUhOdmJXVWdkMkY1SUhSdklHdGxaWEFnZEhJPQ==",
+      "provenance": "Base64 of tagged README byte slice 380:418."
+    },
+    "base64-20.txt": {
+      "sha256": "cd6dc137e7c307cbc3a2e36d83172d379bbeaf73fdf05254921407b9c0c72366",
+      "base64": "YjIxbElIZGhlU0IwYnlCclpXVndJSFJ5WVdOcklHOW1JR0YyWVdsc1lXSnNaUW9nSUdGcw==",
+      "provenance": "Base64 of tagged README byte slice 400:439."
+    },
+    "base64-21.txt": {
+      "sha256": "7f6384dd2af14c23c53c805189d1cfcda3f3f17cd79b129b6a2014f3beb0feb9",
+      "base64": "YXlCdlppQmhkbUZwYkdGaWJHVUtJQ0JoYkdkdmNtbDBhRzF6TENCMGFHVnBjaUJ3Y205d1pRPT0=",
+      "provenance": "Base64 of tagged README byte slice 420:460."
+    },
+    "base64-22.txt": {
+      "sha256": "e0dbcf1fd20d65d85f849f2ec1504aa7fa03b03effb0371f01aec48dd4074d16",
+      "base64": "YjNKcGRHaHRjeXdnZEdobGFYSWdjSEp2Y0dWeWRHbGxjeUJoYm1RZ2RtRnlhV0Z1ZEhNdUlGaz0=",
+      "provenance": "Base64 of tagged README byte slice 440:481."
+    },
+    "base64-23.txt": {
+      "sha256": "ac3317f797e25fd47a15947042fbd23cf519c38285c7596e69ee29b3ede577be",
+      "base64": "Y25ScFpYTWdZVzVrSUhaaGNtbGhiblJ6TGlCWmIzVWdiMlowWlc0Z2FHRjJaU0J6YjIxbElHRnM=",
+      "provenance": "Base64 of tagged README byte slice 460:502."
+    }
+  },
+  "items": [
+    {
+      "id": "base64-00.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-00.txt"
+      ],
+      "inputs": {
+        "base64-00.txt": "431f1607b3a3947abf6756ff25c7746f76df01e5f5b194b507eab762f0866395"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-01.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-01.txt"
+      ],
+      "inputs": {
+        "base64-01.txt": "9e67399f2a5e929f635582557b7fcd8daf44f4dd5eacec0212f500fdda5a3f67"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-02.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-02.txt"
+      ],
+      "inputs": {
+        "base64-02.txt": "a77690a2e5063b26a990978a983e75f32fb6cb391c7aa1b4216a834e512d7d15"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-03.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-03.txt"
+      ],
+      "inputs": {
+        "base64-03.txt": "83fa53f9462b251593c9116f05b6714c6d8212fceb5d47119b5fb958b7eeddf2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-04.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-04.txt"
+      ],
+      "inputs": {
+        "base64-04.txt": "9adc93f28f17102b953fbfab078e69bd955afa9fe6efbb58d7a832c84b8efc69"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-05.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-05.txt"
+      ],
+      "inputs": {
+        "base64-05.txt": "5fe65fe7482726e0a72a71302cefed24be9c32829db6aee6ed660b692b961332"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-06.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-06.txt"
+      ],
+      "inputs": {
+        "base64-06.txt": "90951e7d7ffe0b3d568619a8ba22a54058bd09e3c160409d92984f4dd79dfe85"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-07.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-07.txt"
+      ],
+      "inputs": {
+        "base64-07.txt": "69fbfb1d1574a5cd8d375bcba1a71ff96aae6e0083867262ee7fbfd4319297b7"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-08.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-08.txt"
+      ],
+      "inputs": {
+        "base64-08.txt": "6f0a5beac03a6469c1c686f410472157f25fbe00037bc6d7a2af24470174d145"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-09.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-09.txt"
+      ],
+      "inputs": {
+        "base64-09.txt": "da9f1df7cc9f3eeff65d612c754cd58831e70a598f29310938d4e2534b98da0e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-10.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-10.txt"
+      ],
+      "inputs": {
+        "base64-10.txt": "830688c6f4e713913eba7cbaa947c027a09d2d56dd2af9a116c1b85b7b2b50b0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-11.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-11.txt"
+      ],
+      "inputs": {
+        "base64-11.txt": "eea9ec3466afeb3889a5bf96c52e8ae679a23dda372763126b5ff9300cf4778a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-12.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-12.txt"
+      ],
+      "inputs": {
+        "base64-12.txt": "4170851ca88ac4f23c7c63b0605247fde14217452356e3690decd18e9cc99e41"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-13.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-13.txt"
+      ],
+      "inputs": {
+        "base64-13.txt": "b36a5628e601fd326110fc8578d4f0e315eaa160abf1e14f962eefe6920c6912"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-14.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-14.txt"
+      ],
+      "inputs": {
+        "base64-14.txt": "92cbec08e500aa4d83b5d6cc57c195ae39aa529f4c89b63c7e1a0634d04ec144"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-15.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-15.txt"
+      ],
+      "inputs": {
+        "base64-15.txt": "d3c28d4115f382d91d6cd7a3e1d5d1eb5ac33627cdeb8b6bfaacd455d35b868b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-16.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-16.txt"
+      ],
+      "inputs": {
+        "base64-16.txt": "42bbb4cbee442ced54bee918670e19656ee7e94664a2bf6a3ee677e18c1b2d93"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-17.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-17.txt"
+      ],
+      "inputs": {
+        "base64-17.txt": "7fe78635be7c0600c8e23951170178f66e4ac66bd47b948b35ae935ccc37dde3"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-18.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-18.txt"
+      ],
+      "inputs": {
+        "base64-18.txt": "27aeaadbd16bc10148c56785bc0b93bfcd16954cc59db3cfe01292b8a08f3020"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-19.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-19.txt"
+      ],
+      "inputs": {
+        "base64-19.txt": "54d038f4375d7d6556fd0c70fc4d4406cd72f1c7e9c16c13050d7523656eceaf"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-20.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-20.txt"
+      ],
+      "inputs": {
+        "base64-20.txt": "cd6dc137e7c307cbc3a2e36d83172d379bbeaf73fdf05254921407b9c0c72366"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-21.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-21.txt"
+      ],
+      "inputs": {
+        "base64-21.txt": "7f6384dd2af14c23c53c805189d1cfcda3f3f17cd79b129b6a2014f3beb0feb9"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-22.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-22.txt"
+      ],
+      "inputs": {
+        "base64-22.txt": "e0dbcf1fd20d65d85f849f2ec1504aa7fa03b03effb0371f01aec48dd4074d16"
+      },
+      "output_files": []
+    },
+    {
+      "id": "base64-23.txt",
+      "driver": "nettle-base64",
+      "argv": [
+        "@base64-23.txt"
+      ],
+      "inputs": {
+        "base64-23.txt": "ac3317f797e25fd47a15947042fbd23cf519c38285c7596e69ee29b3ede577be"
+      },
+      "output_files": []
+    }
+  ]
+}

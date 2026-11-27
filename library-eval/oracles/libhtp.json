@@ -1,0 +1,404 @@
+{
+  "cases": {
+    "00-adhoc": {
+      "sha256": {
+        "application.log": "cbfbff6e7865d7723cc212bbf85b7174705f3ceb040a4ce70d34081ccdb82e22"
+      }
+    },
+    "01-get": {
+      "sha256": {
+        "application.log": "09f73bdd16a9e1ff591792c91c81322f89d3f86226b7cbc088a2c71c06c2fd1d"
+      }
+    },
+    "02-header-test-apache2": {
+      "sha256": {
+        "application.log": "c369d8c2b8e5bb6238cc7eb8946a8348927827e0f9bb1e46633247b6eda824fc"
+      }
+    },
+    "03-post-urlencoded": {
+      "sha256": {
+        "application.log": "0a91413b00944a17edece0058ca24616561593d9c8e8b5efdcfdec43d30a9bc9"
+      }
+    },
+    "04-post-urlencoded-chunked": {
+      "sha256": {
+        "application.log": "b76f72cfd4aa48df9e57d173afb84ffc723901310922f906b2be7b3eaaad2b6e"
+      }
+    },
+    "05-expect": {
+      "sha256": {
+        "application.log": "d3edf46b5e4148bd288881839f63d47b2d760865e69e739a8756afa5a8fee836"
+      }
+    },
+    "06-uri-normal": {
+      "sha256": {
+        "application.log": "f1d492123e1acec82510f4092b4286bc0088ef1e23569cd974bb1d02a1f093ca"
+      }
+    },
+    "07-pipelined-connection": {
+      "sha256": {
+        "application.log": "2ebd7c00d891c1e50f58d5991229a92a1cf0d69693f92b1380aab54ba82e4d96"
+      }
+    },
+    "08-not-pipelined-connection": {
+      "sha256": {
+        "application.log": "e1937f0b44fd55f637a9da7f54c1f93c1a5eacb863fe5e0c6368c0daed342343"
+      }
+    },
+    "09-multi-packet-request-head": {
+      "sha256": {
+        "application.log": "5786d9b3d3b163e7d4117f09c25fee6dc741022707a9307d4cb601d9a1472741"
+      }
+    },
+    "10-host-in-headers": {
+      "sha256": {
+        "application.log": "fcbb190ea324d9c627fdae60a8f6c331e3844ec8b2af19faceb5b3db87970a51"
+      }
+    },
+    "12-connect-request": {
+      "sha256": {
+        "application.log": "1e05e1f80570bf9e1ed2f0a5564b8cb1aefee82126dda6c0842981bb72fec19d"
+      }
+    },
+    "16-connect-extra": {
+      "sha256": {
+        "application.log": "02d6f5d458456a4178904280c0bf826e94c5950d8a1a0d60a8929b2be41c6a06"
+      }
+    },
+    "19-urlencoded-test": {
+      "sha256": {
+        "application.log": "8c77efe62dfefbf45fedabac68aecf5992736fe1c63fdd05a198a124d93bf58a"
+      }
+    },
+    "20-ambiguous-host": {
+      "sha256": {
+        "application.log": "297bf659f0144c356551eea3647b867eb72b503c3e87181f94866973959f5905"
+      }
+    },
+    "21-http09": {
+      "sha256": {
+        "application.log": "3a4cd48774ad82e2b67bf16ba65c5b37f4bfc4d8cc1140e1eddec4160293ba03"
+      }
+    },
+    "22-php-param-processing": {
+      "sha256": {
+        "application.log": "772204f62ae060d6af9cce82e9241bc2be61fa51fb5592a6f79c59999f18b77d"
+      }
+    },
+    "23-http09-multiple": {
+      "sha256": {
+        "application.log": "e3e688297c4435d02a9e9f2c42339a1722b680736c5e8ff393ca6a204aefce5c"
+      }
+    },
+    "24-http09-explicit": {
+      "sha256": {
+        "application.log": "2b998d42860f4787535a77c763670f2666bf3dcaff26db802d383c4493adf383"
+      }
+    },
+    "25-small-chunks": {
+      "sha256": {
+        "application.log": "d0bad38c9b98e7300b2baf5e717db4b05e018c67ffd950742ac8b2a4549468da"
+      }
+    },
+    "26-request-headers-raw": {
+      "sha256": {
+        "application.log": "d0bad38c9b98e7300b2baf5e717db4b05e018c67ffd950742ac8b2a4549468da"
+      }
+    },
+    "27-request-trailer-raw": {
+      "sha256": {
+        "application.log": "b76f72cfd4aa48df9e57d173afb84ffc723901310922f906b2be7b3eaaad2b6e"
+      }
+    },
+    "28-response-headers-raw": {
+      "sha256": {
+        "application.log": "0756466f3abd9fbeafc103e5236434da979f8c1c702f4eb8665cf4cc5b0caeb2"
+      }
+    },
+    "29-response-trailer-raw": {
+      "sha256": {
+        "application.log": "0756466f3abd9fbeafc103e5236434da979f8c1c702f4eb8665cf4cc5b0caeb2"
+      }
+    },
+    "30-get-ipv6": {
+      "sha256": {
+        "application.log": "dccc7088a2dd3bf660517b1f4e819fdd7e1e93d40c7d7f26f113f9a15622c9a4"
+      }
+    },
+    "31-get-request-line-nul": {
+      "sha256": {
+        "application.log": "069c1abd88e4f300df0350f68eb9cf75228e99e1f68fda06f1915816aabe6547"
+      }
+    },
+    "32-invalid-hostname": {
+      "sha256": {
+        "application.log": "6e87a2ef390ca485d0b72c79eca3afe70f3496c8478469e709a0e4ea94222756"
+      }
+    },
+    "33-invalid-hostname": {
+      "sha256": {
+        "application.log": "ef163145359bbe7923c9b7b1ae4c59a530473f2ddd3e156bfb16f54b5deffe04"
+      }
+    },
+    "34-invalid-hostname": {
+      "sha256": {
+        "application.log": "43dd27d2cf64daf4e84da147b38e4b8c233ee6e9eb8b22622c3079c8114536a5"
+      }
+    },
+    "35-early-response": {
+      "sha256": {
+        "application.log": "affa8d263f6bccac62901a4bc86473c936e567ac8e29c0117e962ad2beb91e1d"
+      }
+    },
+    "36-invalid-request-1-invalid-c-l": {
+      "sha256": {
+        "application.log": "58217a4cf6babcd8a854dc04b0a9bb441c3b3907c1a43ee5d177ecc52496a74a"
+      }
+    },
+    "37-invalid-request-2-t-e-and-c-l": {
+      "sha256": {
+        "application.log": "177f8852d77841acf278b181fe8fe0c571d7779a8c771952af4c61d4647e8164"
+      }
+    },
+    "38-invalid-request-3-invalid-t-e": {
+      "sha256": {
+        "application.log": "c2e15729cbe9ef5f0f6696316de5f8a7b8a2ace18db55731557e6926701f9f0d"
+      }
+    },
+    "39-auto-destroy-crash": {
+      "sha256": {
+        "application.log": "fcbb190ea324d9c627fdae60a8f6c331e3844ec8b2af19faceb5b3db87970a51"
+      }
+    },
+    "42-unknown-method_only": {
+      "sha256": {
+        "application.log": "16884c6b6380f08db2c10470ff315ff12da6779ea91d04868afcd00b2f494592"
+      }
+    },
+    "48-invalid-response-headers-1": {
+      "sha256": {
+        "application.log": "4bc0bd703310c250257fe9cef122bae69e3577da65ff100aa7be3bf850326ea4"
+      }
+    },
+    "49-invalid-response-headers-2": {
+      "sha256": {
+        "application.log": "be13ddaaa52fceefca9411ecf192596e38b7497dcbcca8e9ea60da5afc936896"
+      }
+    },
+    "50-util": {
+      "sha256": {
+        "application.log": "09f73bdd16a9e1ff591792c91c81322f89d3f86226b7cbc088a2c71c06c2fd1d"
+      }
+    },
+    "51-get-ipv6-invalid": {
+      "sha256": {
+        "application.log": "e172537fbdfd18d7e972565e16b6642d1716e01459fc9a15d51110b4e9da358e"
+      }
+    },
+    "52-invalid-path": {
+      "sha256": {
+        "application.log": "be7a9c76e513df966e52904568650c8f936fd569ac4bb3b1f3f96d933abc1555"
+      }
+    },
+    "53-path-utf8-none": {
+      "sha256": {
+        "application.log": "e69c75a2cb4cf1b1f437450fa53cf0680f373793255cb36210f7c512b6c0f0af"
+      }
+    },
+    "54-path-utf8-valid": {
+      "sha256": {
+        "application.log": "1317063425aae51f61029ca75e2e795cced2d0365595ceb826f5bb7af48ab103"
+      }
+    },
+    "55-path-utf8-overlong-2": {
+      "sha256": {
+        "application.log": "3dd4465a41201408403660460e949fc52d417ed850c43e31decf90ce4f8fb757"
+      }
+    },
+    "56-path-utf8-overlong-3": {
+      "sha256": {
+        "application.log": "306309b406df4d6d8dac57938cb7e39540ffcf03362f8c5f623dcecd4e4bfcef"
+      }
+    },
+    "57-path-utf8-overlong-4": {
+      "sha256": {
+        "application.log": "6bb092c560eb701d8ba6a2d79e75bfaaf6670027fe34af04bd82d7141ead9d84"
+      }
+    },
+    "58-path-utf8-invalid": {
+      "sha256": {
+        "application.log": "d2ab3a8938bd59e7cb991f48ede70d44df6b35c2680c7fb2fc343e9dca703aea"
+      }
+    },
+    "59-path-utf8-fullwidth": {
+      "sha256": {
+        "application.log": "b363ce424764c815455cfb61ff995f7ea02c9afac1723f6e941deb40bd104b7f"
+      }
+    },
+    "60-request-cookies": {
+      "sha256": {
+        "application.log": "ac9bd6c66b2522ffe56aa8ef191eb9cb2ffd4d12f6ee86e46b43e74e60d46112"
+      }
+    },
+    "61-empty-line-between-requests": {
+      "sha256": {
+        "application.log": "e1937f0b44fd55f637a9da7f54c1f93c1a5eacb863fe5e0c6368c0daed342343"
+      }
+    },
+    "62-post-no-body": {
+      "sha256": {
+        "application.log": "caad10410f4ac885fa4732e0bcedb1f8d77ac4ab03ed62bb100ac63e0357c234"
+      }
+    },
+    "63-post-chunked-invalid-1": {
+      "sha256": {
+        "application.log": "dc9df002487be82550bcf46746b0b2c78dbfd9150938f3bb1022a006abd0f04d"
+      }
+    },
+    "64-post-chunked-invalid-2": {
+      "sha256": {
+        "application.log": "dc9df002487be82550bcf46746b0b2c78dbfd9150938f3bb1022a006abd0f04d"
+      }
+    },
+    "65-post-chunked-invalid-3": {
+      "sha256": {
+        "application.log": "dc9df002487be82550bcf46746b0b2c78dbfd9150938f3bb1022a006abd0f04d"
+      }
+    },
+    "66-post-chunked-split-chunk": {
+      "sha256": {
+        "application.log": "778adc11d7b5107bc17d35e2321b3007dabeb5641917674118be1960b0689371"
+      }
+    },
+    "67-long-request-line": {
+      "sha256": {
+        "application.log": "695ed37a8bf13922d70a4a58d87bab6a8f30d704c091c0d5bbf869d74c576be9"
+      }
+    },
+    "68-invalid-request-header": {
+      "sha256": {
+        "application.log": "5db5604b59d69edec67d00d63a3d3b0d06eac7359f7b43ef80e6fedaf3e2c47a"
+      }
+    },
+    "69-long-response-header": {
+      "sha256": {
+        "application.log": "aa9477cd9aa32ebcdf4f11d3e0047e90b325a295177fd4171c75a3af3adfde7e"
+      }
+    },
+    "70-response-invalid-chunk-length": {
+      "sha256": {
+        "application.log": "260e342da94c411151a5bc8f1db2b0b64e000040c3dbd9ea719ea9d751f68c35"
+      }
+    },
+    "71-response-split-chunk": {
+      "sha256": {
+        "application.log": "89b45defc965866f425f46352c76ae7d76fad1b0aaf1b65fad09e74cfc0cb63a"
+      }
+    },
+    "72-response-split-body": {
+      "sha256": {
+        "application.log": "6b72833a111bb7dee221302eebd4fffedbc39d87e4d4d47c3e7ca2c633ad0054"
+      }
+    },
+    "73-response-te-and-cl": {
+      "sha256": {
+        "application.log": "db727edc2d5bdd66481cdd8b7d15bf2006bdb384be32868b4e41b9a6b36ab7cc"
+      }
+    },
+    "74-response-multiple-cl": {
+      "sha256": {
+        "application.log": "5bf91410789ddc3a632a79cd31456354d924cdff03d4b1cfed609e51310ab4cf"
+      }
+    },
+    "75-response-invalid-cl": {
+      "sha256": {
+        "application.log": "ed2baf55c621df621707eff49d953aa2f891646fed656e3c38217360dc4bb5cd"
+      }
+    },
+    "76-response-no-body": {
+      "sha256": {
+        "application.log": "9c6d7b84a820de4a7b4e4dff2e5a23af8f2ad22e2955dcdaaeec19a6d4952552"
+      }
+    },
+    "77-response-folded-headers": {
+      "sha256": {
+        "application.log": "3a85746c10b28b790670160263fe4c5dc8780ab716c9a8f641de4203c7c9be9c"
+      }
+    },
+    "79-connect-invalid-hostport": {
+      "sha256": {
+        "application.log": "f66d9178145409c9171e5f4f82fa38b7af896df7a4c1fe9d75ffa0117cc77042"
+      }
+    },
+    "80-hostname-invalid-1": {
+      "sha256": {
+        "application.log": "f54231ed7346cf2a8025650a1780b976b53a223bf6e264856a198fa0dc337b09"
+      }
+    },
+    "81-hostname-invalid-2": {
+      "sha256": {
+        "application.log": "b05bbffe15c5f617e0488d26341da529cb0cb37459ee710d0254d004f826180f"
+      }
+    },
+    "82-put": {
+      "sha256": {
+        "application.log": "37521b4a0c91e1437e586a1e92e7c0594571030138164a1157e4619a99680abc"
+      }
+    },
+    "85-zero-byte-request-timeout": {
+      "sha256": {
+        "application.log": "238f7e12cc102e14b47408c8773c1f90fff218f5cffcdf638debae65dab59791"
+      }
+    },
+    "86-partial-request-timeout": {
+      "sha256": {
+        "application.log": "1cf43d7be4763a5f7442f46286feef984b3c635aa99cf19ce81824a5cd942360"
+      }
+    },
+    "88-response-multiple-cl-mismatch": {
+      "sha256": {
+        "application.log": "9d1f853c943b4cf0450f06b7dc56610832dca78a446eb853e827ae9864d84e7c"
+      }
+    },
+    "89-get-whitespace": {
+      "sha256": {
+        "application.log": "02a08398aa75ae8d9e4d2cc5e055fb13252b8e310bbdde4cef82fbd712c71a7c"
+      }
+    },
+    "90-request-uri-too-large": {
+      "sha256": {
+        "application.log": "cf265b1920db58b0201881d5e5874a5edceaa6cc4f01a7d29a568234d3e11997"
+      }
+    },
+    "91-request-unexpected-body": {
+      "sha256": {
+        "application.log": "8201ccd538d91e100aaa2772a301e2943cc0b960fa95f48d3ce76a46c83bc62e"
+      }
+    },
+    "92-http_0_9-method_only": {
+      "sha256": {
+        "application.log": "4af0ed95f7493552eb482c7cbaa55944c5d209a24af96c7fa079eaa26a56eac8"
+      }
+    },
+    "93-compressed-response-deflateasgzip": {
+      "sha256": {
+        "application.log": "41ed187d428b743078679ea19bd2fcfefc8cf8292f0ef55797ad3fb9138da885"
+      }
+    },
+    "94-compressed-response-multiple": {
+      "sha256": {
+        "application.log": "d2264c0c637741eade57fe89f08953e6fd23b8f6917e77e40c86db14d601d213"
+      }
+    },
+    "95-compressed-response-gzipasdeflate": {
+      "sha256": {
+        "application.log": "e674ebba9db3372eff6a43f72d2dd8fc8948c789505b45c9297e28f64ed41ac2"
+      }
+    }
+  },
+  "scope": {
+    "isa": "x64",
+    "source_sha256": "47413d7da92edf6becec880985e660f2ece95c755ab59becfd062d369c71e35f",
+    "structure": "component"
+  }
+}

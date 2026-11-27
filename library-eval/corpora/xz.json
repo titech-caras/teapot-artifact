@@ -1,0 +1,368 @@
+{
+  "fixtures": {
+    "good-0-empty.xz": {
+      "source": "tests/files/good-0-empty.xz",
+      "sha256": "14c80c40f5b247deead9e9d1d31b8b4f5f0b4f4425e6eb12291fd3e505fc8414"
+    },
+    "good-0cat-empty.xz": {
+      "source": "tests/files/good-0cat-empty.xz",
+      "sha256": "65de7e01eff8cf2f9a287153971467b1c11811213b64a38bdf673bad240436ff"
+    },
+    "good-0catpad-empty.xz": {
+      "source": "tests/files/good-0catpad-empty.xz",
+      "sha256": "019ad3e542d5f5797c6d98148f72725930a057fec6abd9a426ce889302a9fbfe"
+    },
+    "good-0pad-empty.xz": {
+      "source": "tests/files/good-0pad-empty.xz",
+      "sha256": "6b97fc3c4f6f4a9115377b3dce52caf4e726458ed9dfd68b60f94ccdff3c5f8c"
+    },
+    "good-1-3delta-lzma2.xz": {
+      "source": "tests/files/good-1-3delta-lzma2.xz",
+      "sha256": "00058b3c84d5e2718c298dd8689730ae79c46995943d242897537e9da3d1b04f"
+    },
+    "good-1-arm64-lzma2-1.xz": {
+      "source": "tests/files/good-1-arm64-lzma2-1.xz",
+      "sha256": "3eb890ddccd424c05a42f897cb0830c8c766ebd60fb2631dd8f9a12c5b374364"
+    },
+    "good-1-arm64-lzma2-2.xz": {
+      "source": "tests/files/good-1-arm64-lzma2-2.xz",
+      "sha256": "a8c7b9fa6e170d1c7a01077bcf197b9b1c69960d99367f10b275f1409e02659c"
+    },
+    "good-1-block_header-1.xz": {
+      "source": "tests/files/good-1-block_header-1.xz",
+      "sha256": "b94444ef9b5918e4b6c9bcd83080884b61c0c5072588f66c03f244faec475f12"
+    },
+    "good-1-block_header-2.xz": {
+      "source": "tests/files/good-1-block_header-2.xz",
+      "sha256": "96d4c234920acdd9b61ca904b2c38a402706131a5136ec04d98592f755e52664"
+    },
+    "good-1-block_header-3.xz": {
+      "source": "tests/files/good-1-block_header-3.xz",
+      "sha256": "2bb7072476150fdf06cbe83465f443f7928ee011538296f5713e22856b808fb8"
+    },
+    "good-1-check-crc32.xz": {
+      "source": "tests/files/good-1-check-crc32.xz",
+      "sha256": "eaa0f7d82fb273920c5247fa4928e695830ce40631945c6dda3cdf3f14d65cec"
+    },
+    "good-1-check-crc64.xz": {
+      "source": "tests/files/good-1-check-crc64.xz",
+      "sha256": "a0b759464fa8d02f0a3da4d19cebdd1d7d86b19728b599f7f946f58e687a22c1"
+    },
+    "good-1-check-none.xz": {
+      "source": "tests/files/good-1-check-none.xz",
+      "sha256": "cf3bece11d937fceb9c7599bfeffb067d140441d806823ace927a24e4410c16d"
+    },
+    "good-1-check-sha256.xz": {
+      "source": "tests/files/good-1-check-sha256.xz",
+      "sha256": "dda8bb24f50e39e750a5ad3697960083450a21ae054b2dff30699d542894826c"
+    },
+    "good-1-delta-lzma2.tiff.xz": {
+      "source": "tests/files/good-1-delta-lzma2.tiff.xz",
+      "sha256": "c9005e580f3e74b2cb8d817120f68cc2177840cda75f48d679551a7f3e323413"
+    },
+    "good-1-empty-bcj-lzma2.xz": {
+      "source": "tests/files/good-1-empty-bcj-lzma2.xz",
+      "sha256": "2a05dacdba9c472f4872416211c80bad48e6ee9e4bb6d7f4b8f589009376166f"
+    },
+    "good-1-lzma2-1.xz": {
+      "source": "tests/files/good-1-lzma2-1.xz",
+      "sha256": "d0e6089fe87776cb754b08012cc05b922e2d04f8a5484baf2d946cceebc24546"
+    },
+    "good-1-lzma2-2.xz": {
+      "source": "tests/files/good-1-lzma2-2.xz",
+      "sha256": "8d8d4708327aa13930373d80ce3b996ccf0f1ff67d3cdd3d494aa6360fa53537"
+    },
+    "good-1-lzma2-3.xz": {
+      "source": "tests/files/good-1-lzma2-3.xz",
+      "sha256": "2c286d6b18f24301f25a1c501a2c74c2036c94e0ab85d2289991f7fca2acb3ad"
+    },
+    "good-1-lzma2-4.xz": {
+      "source": "tests/files/good-1-lzma2-4.xz",
+      "sha256": "ee91a262eaac56d93ffe9b3d582bcfdc1d92a8edb3a5555d52adc4c21f5347f1"
+    },
+    "good-1-lzma2-5.xz": {
+      "source": "tests/files/good-1-lzma2-5.xz",
+      "sha256": "a59afee16f97700f89a3cc81740058a0e64fc9e06d176450b44aff3d70716c4f"
+    },
+    "good-2-lzma2.xz": {
+      "source": "tests/files/good-2-lzma2.xz",
+      "sha256": "c096d08c0effa829b9c1cb92242b80e26be3a206f7a503d73b552da205b64d6d"
+    },
+    "xz-00.input": {
+      "sha256": "12e649e843ae2c8b6ecef0fccd1f29b1f6bfb111be9fd07c9b1060049c8ba2c0",
+      "base64": "/Td6WFoAAATm1rRGAgAhARYAAAB0L+WjAQAQY29tbWl0IGQzZTY1MGU2M2MAAAAAyxUhUIHihroAASkRMgpwDh+2830BAAAAAARZWg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 0 with length 17, repeated 1 times."
+    },
+    "xz-01.input": {
+      "sha256": "9c5b34ace4b6b36c3a561bc96f46ff708706758c1cc893fa546376e393511dd9",
+      "base64": "/Td6WFoAAATm1rRGAgAhARYAAAB0L+Wj4AAjABldABgZQwMw0ZwjJrBTU3c1+AMXO3n5l6EvAAAAAAAAnsZAMCmRWIkAATUkTJO0vh+2830BAAAAAARZWg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 19 with length 18, repeated 2 times."
+    }
+  },
+  "items": [
+    {
+      "id": "good-0-empty.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-0-empty.xz"
+      ],
+      "inputs": {
+        "good-0-empty.xz": "14c80c40f5b247deead9e9d1d31b8b4f5f0b4f4425e6eb12291fd3e505fc8414"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-0cat-empty.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-0cat-empty.xz"
+      ],
+      "inputs": {
+        "good-0cat-empty.xz": "65de7e01eff8cf2f9a287153971467b1c11811213b64a38bdf673bad240436ff"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-0catpad-empty.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-0catpad-empty.xz"
+      ],
+      "inputs": {
+        "good-0catpad-empty.xz": "019ad3e542d5f5797c6d98148f72725930a057fec6abd9a426ce889302a9fbfe"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-0pad-empty.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-0pad-empty.xz"
+      ],
+      "inputs": {
+        "good-0pad-empty.xz": "6b97fc3c4f6f4a9115377b3dce52caf4e726458ed9dfd68b60f94ccdff3c5f8c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-3delta-lzma2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-3delta-lzma2.xz"
+      ],
+      "inputs": {
+        "good-1-3delta-lzma2.xz": "00058b3c84d5e2718c298dd8689730ae79c46995943d242897537e9da3d1b04f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-arm64-lzma2-1.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-arm64-lzma2-1.xz"
+      ],
+      "inputs": {
+        "good-1-arm64-lzma2-1.xz": "3eb890ddccd424c05a42f897cb0830c8c766ebd60fb2631dd8f9a12c5b374364"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-arm64-lzma2-2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-arm64-lzma2-2.xz"
+      ],
+      "inputs": {
+        "good-1-arm64-lzma2-2.xz": "a8c7b9fa6e170d1c7a01077bcf197b9b1c69960d99367f10b275f1409e02659c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-block_header-1.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-block_header-1.xz"
+      ],
+      "inputs": {
+        "good-1-block_header-1.xz": "b94444ef9b5918e4b6c9bcd83080884b61c0c5072588f66c03f244faec475f12"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-block_header-2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-block_header-2.xz"
+      ],
+      "inputs": {
+        "good-1-block_header-2.xz": "96d4c234920acdd9b61ca904b2c38a402706131a5136ec04d98592f755e52664"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-block_header-3.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-block_header-3.xz"
+      ],
+      "inputs": {
+        "good-1-block_header-3.xz": "2bb7072476150fdf06cbe83465f443f7928ee011538296f5713e22856b808fb8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-check-crc32.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-check-crc32.xz"
+      ],
+      "inputs": {
+        "good-1-check-crc32.xz": "eaa0f7d82fb273920c5247fa4928e695830ce40631945c6dda3cdf3f14d65cec"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-check-crc64.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-check-crc64.xz"
+      ],
+      "inputs": {
+        "good-1-check-crc64.xz": "a0b759464fa8d02f0a3da4d19cebdd1d7d86b19728b599f7f946f58e687a22c1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-check-none.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-check-none.xz"
+      ],
+      "inputs": {
+        "good-1-check-none.xz": "cf3bece11d937fceb9c7599bfeffb067d140441d806823ace927a24e4410c16d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-check-sha256.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-check-sha256.xz"
+      ],
+      "inputs": {
+        "good-1-check-sha256.xz": "dda8bb24f50e39e750a5ad3697960083450a21ae054b2dff30699d542894826c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-delta-lzma2.tiff.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-delta-lzma2.tiff.xz"
+      ],
+      "inputs": {
+        "good-1-delta-lzma2.tiff.xz": "c9005e580f3e74b2cb8d817120f68cc2177840cda75f48d679551a7f3e323413"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-empty-bcj-lzma2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-empty-bcj-lzma2.xz"
+      ],
+      "inputs": {
+        "good-1-empty-bcj-lzma2.xz": "2a05dacdba9c472f4872416211c80bad48e6ee9e4bb6d7f4b8f589009376166f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-lzma2-1.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-lzma2-1.xz"
+      ],
+      "inputs": {
+        "good-1-lzma2-1.xz": "d0e6089fe87776cb754b08012cc05b922e2d04f8a5484baf2d946cceebc24546"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-lzma2-2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-lzma2-2.xz"
+      ],
+      "inputs": {
+        "good-1-lzma2-2.xz": "8d8d4708327aa13930373d80ce3b996ccf0f1ff67d3cdd3d494aa6360fa53537"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-lzma2-3.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-lzma2-3.xz"
+      ],
+      "inputs": {
+        "good-1-lzma2-3.xz": "2c286d6b18f24301f25a1c501a2c74c2036c94e0ab85d2289991f7fca2acb3ad"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-lzma2-4.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-lzma2-4.xz"
+      ],
+      "inputs": {
+        "good-1-lzma2-4.xz": "ee91a262eaac56d93ffe9b3d582bcfdc1d92a8edb3a5555d52adc4c21f5347f1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-1-lzma2-5.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-1-lzma2-5.xz"
+      ],
+      "inputs": {
+        "good-1-lzma2-5.xz": "a59afee16f97700f89a3cc81740058a0e64fc9e06d176450b44aff3d70716c4f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "good-2-lzma2.xz",
+      "driver": "xz-decode",
+      "argv": [
+        "@good-2-lzma2.xz"
+      ],
+      "inputs": {
+        "good-2-lzma2.xz": "c096d08c0effa829b9c1cb92242b80e26be3a206f7a503d73b552da205b64d6d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "xz-00.input",
+      "driver": "xz-decode",
+      "argv": [
+        "@xz-00.input"
+      ],
+      "inputs": {
+        "xz-00.input": "12e649e843ae2c8b6ecef0fccd1f29b1f6bfb111be9fd07c9b1060049c8ba2c0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "xz-01.input",
+      "driver": "xz-decode",
+      "argv": [
+        "@xz-01.input"
+      ],
+      "inputs": {
+        "xz-01.input": "9c5b34ace4b6b36c3a561bc96f46ff708706758c1cc893fa546376e393511dd9"
+      },
+      "output_files": []
+    }
+  ]
+}

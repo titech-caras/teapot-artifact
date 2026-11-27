@@ -1,0 +1,163 @@
+{
+  "name": "nghttp2",
+  "source": {
+    "url": "https://github.com/nghttp2/nghttp2/releases/download/v1.71.0/nghttp2-1.71.0.tar.bz2",
+    "version": "1.71.0",
+    "tag": "v1.71.0",
+    "commit": "80dcb8140af050fac91a7e6af4fc6dd013404bd1",
+    "sha256": "22555ed7f1ca80b7cd76659ed2dbaa041242d1dbfb2c15f88efe4d93ae953537",
+    "archive": "nghttp2.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-11-02",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/nghttp2/nghttp2/releases/tag/v1.71.0",
+    "release_listing": "https://github.com/nghttp2/nghttp2/releases"
+  },
+  "ubuntu": {
+    "package": "nghttp2",
+    "version": "1.59.0-1build4",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/nghttp2",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/n/nghttp2/nghttp2_1.59.0-1build4.debian.tar.xz",
+      "archive_sha256": "82d836c0ec344ecb9e7c3aafe1ca4908fc19659f369f581a7c3bb96d840c2fd8",
+      "rules_sha256": "5a3f1afbc6ebac19cee94d5d8142566488731b43b19bac7c4b6288df89da9dc4",
+      "version": "1.59.0-1build4",
+      "settings": [
+        "--enable-python-bindings=no --disable-failmalloc --enable-app"
+      ]
+    }
+  },
+  "workload": "HPACK header blocks delivered as part of HTTP/2 requests.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [],
+  "drivers": {
+    "nghttp2-session-fuzz": {
+      "sources": [
+        "{work}/release-tag/fuzz/fuzz_target.cc"
+      ],
+      "paths": {
+        "component": "{bin}/nghttp2-session-fuzz"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cxx}",
+            "-I{source}/lib/includes",
+            "-I{build}/lib/includes",
+            "-I{package}",
+            "{work}/fixture_main.cc",
+            "{work}/release-tag/fuzz/fuzz_target.cc",
+            "{build}/lib/libnghttp2.so",
+            "-o",
+            "{bin}/nghttp2-session-fuzz"
+          ]
+        }
+      },
+      "reason": "Exact release commit’s upstream HTTP/2 session target with its h2spec seed corpus."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/lib/libnghttp2.so.*",
+        "soname": "libnghttp2.so.14",
+        "aliases": [
+          "libnghttp2.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/lib/libnghttp2.a"
+      }
+    ]
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/nghttp2.json",
+      "sha256": "76bdf9bffa0158b0f13544f36fd4400e55670c5c840e1c25c78baf27a3f041fc",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/nghttp2-corpus.json",
+      "sha256": "1f84a929de63b4432bef7dfeb3e438271f557bb896af4040ac19157077f93b1c"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DENABLE_LIB_ONLY=ON",
+          "-DENABLE_DOC=OFF",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DBUILD_STATIC_LIBS=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "nghttp2"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.cc": "#include \"fixture_main.h\"\n"
+  },
+  "dependencies": {
+    "release-tag": {
+      "store": "releases",
+      "archive": "nghttp2-tag.tar.gz",
+      "url": "https://codeload.github.com/nghttp2/nghttp2/tar.gz/80dcb8140af050fac91a7e6af4fc6dd013404bd1",
+      "sha256": "9af1a23010509f5d8218643336ea3ee1aaf9f2ad26d1fe352af72e3fe17d6de2",
+      "strip": 1
+    }
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "configure.ac initializes Libtool and lib/Makefile.am installs libnghttp2.la. CMake also defaults shared to ON."
+  },
+  "component_dependencies": [
+    "libxml2"
+  ]
+}

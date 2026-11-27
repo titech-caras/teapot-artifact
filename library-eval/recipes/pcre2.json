@@ -1,0 +1,166 @@
+{
+  "name": "pcre2",
+  "source": {
+    "release_date": "2026-09-28",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/PCRE2Project/pcre2/releases/tag/pcre2-10.49",
+    "release_listing": "https://github.com/PCRE2Project/pcre2/releases",
+    "url": "https://github.com/PCRE2Project/pcre2/releases/download/pcre2-10.49/pcre2-10.49.tar.bz2",
+    "store": "releases",
+    "archive": "pcre2-10.49.tar",
+    "strip": 1,
+    "sha256": "53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384",
+    "tag": "pcre2-10.49",
+    "version": "10.49",
+    "commit": "6f9d7c1373262c541324a16a358785b33ef116cf",
+    "supersedes": {
+      "version": "10.49-DEV",
+      "commit": "09eb19dc1102b34e7557408f33318364cb97d2b0",
+      "sha256": "e5cdd3408ccd243a6612dd8f3a7e6f6a1e96296d171fca886e937c11e78d07d9"
+    }
+  },
+  "ubuntu": {
+    "package": "pcre2",
+    "version": "10.42-4ubuntu2",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/pcre2"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "The documented Unix Autotools configuration builds shared libraries. CMake defaults to static and the earlier static evaluation failed.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "pcre2-01/MANIFEST.json",
+        "sha256": "02a955d50a2bc335fdcb554da9cabb82163a820237de57f042495378f772bfe2"
+      }
+    ],
+    "expected_count": 63,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/pcre2-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "release_oracle": {
+      "path": "oracles/pcre2.json",
+      "sha256": "3edb1f0ca529e980877c712a613fe985d255e17977cd12353036761929dd7f6e",
+      "scope": {
+        "source_sha256": "53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384",
+        "isa": "x64",
+        "structure": "component"
+      },
+      "notes": "One stdout expectation records the revised glob-to-regex output in pcre2test-testinput24."
+    }
+  },
+  "deviations": [
+    {
+      "setting": "PCRE2_SUPPORT_JIT default OFF",
+      "classification": "c",
+      "reason": "Retains the default interpreter and the published baseline configuration."
+    }
+  ],
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DBUILD_STATIC_LIBS=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "pcre2test",
+          "pcre2grep",
+          "pcre2-posix-shared"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libpcre2-8.so.*",
+        "soname": "libpcre2-8.so.0",
+        "aliases": [
+          "libpcre2-8.so"
+        ]
+      },
+      {
+        "path": "{build}/libpcre2-posix.so.*",
+        "soname": "libpcre2-posix.so.3",
+        "aliases": [
+          "libpcre2-posix.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libpcre2-8.a"
+      },
+      {
+        "path": "{build}/libpcre2-posix.a"
+      }
+    ]
+  },
+  "drivers": {
+    "pcre2test": {
+      "sources": [
+        "src/pcre2test.c"
+      ],
+      "paths": {
+        "component": "{build}/pcre2test"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "pcre2grep": {
+      "sources": [
+        "src/pcre2grep.c"
+      ],
+      "paths": {
+        "component": "{build}/pcre2grep"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "README documents Unix Autotools and configure defaults enable_shared to yes. CMake defaults shared to OFF."
+  },
+  "component_dependencies": [
+    "zlib",
+    "bzip2"
+  ]
+}

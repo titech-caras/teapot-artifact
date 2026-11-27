@@ -1,0 +1,693 @@
+{
+  "fixtures": {
+    "seed-01-test_webp_js.webp": {
+      "sha256": "c8a4935dce6a58bab5fc20a400bffc70c6270a23f7ab772c0e90225e1927294e",
+      "source": "webp_js/test_webp_js.webp"
+    },
+    "seed-02-sample-crop-01.webp": {
+      "sha256": "b71934209659c8221bb9b86021a1667962e51d21ebc5d60cf05422ff090ec63b",
+      "base64": "UklGRi4AAABXRUJQVlA4ICIAAABQAQCdASoLAAoAAoBGJQBOgCgAAP70q1zAkrVhepLpcWgA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 5,7 size (11, 10); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=56."
+      }
+    },
+    "seed-03-sample-crop-02.webp": {
+      "sha256": "bd8e0710d95c8fe7afe79daee794e97007b710214d6c337330ce8921ad03c371",
+      "base64": "UklGRqAAAABXRUJQVlA4TJMAAAAvC4ACAM11IaL/sYs6RP9DwjQAwCTDK+c7jQN4BLI2T57c5YRZIiFo2zZpqvMHeg6rgbRt2k3K/VvcYwKSf5AB+CmzkQvmhICHs78yeA8yiQ1yheCqdDDw9qdrIW65Yt2IgvRgF39e0GnPlgoULQNnL6CgcbC0IWLBF2sJ+zqMyMlI5Mi5MYXCBr3WceMr5C5snAYA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 10,14 size (12, 11); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=57."
+      }
+    },
+    "seed-04-sample-crop-03.webp": {
+      "sha256": "68ca5a271d7cbad8bfdbc7cbeda1ca7bef54e017cb6e29450105dbe934545f56",
+      "base64": "UklGRqQAAABXRUJQVlA4WAoAAAAQAAAADAAACwAAQUxQSDwAAAABX0AmbRsSsHdpRMSeiA5VtW1Dzzx9qaCCCiqooIIKKqiggnonRET/U1ihGnSHGbATbsFvhIN4kR7yRwFWUDggQgAAALABAJ0BKg0ADAACgEQlAE6AGtrm84AA/sqsbIZGgljgexQNqmoDaq8/odwlMD+fexHOX37MSRNKgu6stRDEe6PAAA==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 15,21 size (13, 12); re-encode using Pillow 11.1.0, lossless=False, alpha=True, quality=58."
+      }
+    },
+    "seed-05-sample-crop-04.webp": {
+      "sha256": "b3b366f8ac44d5ad4076137c0a60c6bd5b2c4ffbba12875dad435bd226b8e7c1",
+      "base64": "UklGRkwBAABXRUJQVlA4TD8BAAAvDQADAM21IaL/sYtSRP8DECPZNm0dPtu2AnrhviBsv2/7H+570oDYtpEkiaq9u/yz/W/soG0jQUrbY/L8Gf5OIoafP3LYCP0Jjh+O/EVKNNAZx/fyvsCL4Igg9eG358gOPn4HBhzvVINOcvpK8BIOks93UdRin+g0f1GIXBKLm5Fs7lIlxhPzc9d4McODB/QQCv8jfV7ZC7tzX/jZu8KKxNbABdF3mCO0i0hgD5bxNdEUcPrhAEgi5L7kC3HW6qimanDoIhZecJDOL78zG9a+8LXQErr9FyFAEsXlO/Oe43/aIPoUyMydr/mRoEDKWQk6vZdHAD9FVFr9BZO6bMvkHcPefGX3t2oGa9/CqhE9EJDco8ABNpQGDZqooUqnPRDC9ulh6Dy0DmKtSHllF7x6wZ4S4tVt5Om/uhIUPh4GAA==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 20,28 size (14, 13); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=59."
+      }
+    },
+    "seed-06-sample-crop-05.webp": {
+      "sha256": "373875af44f8e939869823d1581c923f0e90feddb3c06e80d7cab50f3c3976e0",
+      "base64": "UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoPAA4AAoBCJQBOgBgtj0AA/uW9+4aJpgQKGvQYqkzzhnaLKLpymwLNWYGRyr1oj4YAAAAA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 25,35 size (15, 14); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=60."
+      }
+    },
+    "seed-07-sample-crop-06.webp": {
+      "sha256": "eec92d74bb964f0a71ca82fa9152b1e9af6d2ce16952775f09c439a65fcf1776",
+      "base64": "UklGRoQBAABXRUJQVlA4THcBAAAvD4ADEM31IKL/sYsiRP8DkCPZVlvNeU/M0kpeORrnH8VnRuF7Nw2HbdtIEpXtv+B7DaFtJEGSq+cPxvNHuVVE2rah0cI/bq9/jlLatJwua2+lsJZTQcvzK0hcq9aWZ41rMCFBFKVJw4Bp1S7+ijzqagWHg2MSlWrNvvk3BXBCzyHs/kzqzUwqaToVWVSrss1ZlPCgcE4m0qsax2GmiHQfY2ZyI3WKHFsRwCI17dW8z0fTqqFqCpgT+ep0jiLrsZ2t+Ck24a5WqCp8qk4q+GcsDAi/c+wJTvyH2+EemQVl1WFSweCO0AKDAyKA6yRNdRGrrLqYePMTMCCDQQAAVLjoYldt1Zsn8w4YSgoggC+AdSyWpl+lzY/5b8pABzDAOlZohCIVZaPIqtCnG/sxAwZkAB0gWCEo8sY2oWpNf7gFTCsA6IBYAByLM7w6G2JupoDJAOsBwCAgYqP/LIUdV0zRDztLGu5Rx+5wRw1BI4TwF9rP3T0P2BoA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 30,42 size (16, 15); re-encode using Pillow 11.1.0, lossless=True, alpha=True, quality=61."
+      }
+    },
+    "seed-08-sample-crop-07.webp": {
+      "sha256": "908eb0e41f3b67eb48be297fb3bd3ab2cd1171b2104e9f8ba6da736ad0e6315d",
+      "base64": "UklGRl4AAABXRUJQVlA4IFIAAABwAwCdASoRABAAPrFGnUmnI6KhMAgA4BYJZQC7ABghfqDSagAA/uNEyZIHYoJVjgx/rBvpadkOb33UmPrAIMm+AQm+cPJIDv4bkRsrRO1xAAAA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 35,49 size (17, 16); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=62."
+      }
+    },
+    "seed-09-sample-crop-08.webp": {
+      "sha256": "29a61cfb0ee22d38013eb617402e4272842c916526d5bed53e24354869d99278",
+      "base64": "UklGRtQBAABXRUJQVlA4TMgBAAAvEQAEAM1VIKL/sYsiRP8DkGTbVp3c+yx5/8e9hXYdhsDgSYtiALQ8yvc8/28aEts2EiSJrsk/4Lv7b0FoG0mQ5Or+RfH8Ud5udcTLzz89RNy153e597JLJrvkdCh8Ai9pmD4rcwD5zxp8K9rPt69sNfWlVfhU+RcNjtha4wQxECKREUNOWbNZiEwW5gaIkqQkgqC4QcLCuXQ3cl+m7j8yY+FJFjcKJEIGkM5i8Iuca6ZlCF+mTk4HC3cFCAstBgNSlPe80YwbH2QoA1ZFCndIWAitCCJy2uW0tIUViy8k/8mmddcAPoCgMdmG/xfi45fJQkYt2dA5lVLXhAv5JmJM503zf3ePfO2+1lX5Qjcw/7ZryejL4AIAAADbsK2ss2gsLumWMOODfonGLgAAChqKcBXWUJvsOXn6stVRb9r7v+y2xh9WrAAAoG02LW6UU1uUpBaaukmUqQAFjRohY/FWGiCI4pSJ0wyInPELgJAgbUGYy5Z+6aN8++FbamoRzPQShPgQAECArTMa+yV9sdtYt6fcg+y07yU+ABQrADib2dKIJYJD3WaTs1lCVWnv5LX3pf2C97bX+AVMsxHtyFSGyHnNXYhoyxY=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 40,56 size (18, 17); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=63."
+      }
+    },
+    "seed-10-sample-crop-09.webp": {
+      "sha256": "0925d0b5df0c2d82f69ba6a24a674186314969a0fc7a9ffa1b775f5d8d84db71",
+      "base64": "UklGRuIAAABXRUJQVlA4WAoAAAAQAAAAEgAAEQAAQUxQSCUAAAABuYzof0BpAEKQprH/xu7NERNANmmTbKFTz2AIlDksyrsmj14EAFZQOCCWAAAAkAQAnQEqEwASAD6pTqFMpiQjIigIAMAVCWcAACIMy+67eLJkDeaVvxC/+ZFAAP6I9DcOQKj6boYB2I7AuhgrAq2vSztHSOiTm+rGRHvb/b1rIF5x48M5+ks9Koq18CvZIYq5pugDrAJDghJdyDdOOx4y6QcQ/tir9rbyCvEVPFaiPkooRRMNtQmtHQ2pUWEL7WMUAAAA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 45,63 size (19, 18); re-encode using Pillow 11.1.0, lossless=False, alpha=True, quality=64."
+      }
+    },
+    "seed-11-sample-crop-10.webp": {
+      "sha256": "11f262bf6e97b1f0c74adc60cacdb9f7a8b3e87bd3581a361507faa087029bee",
+      "base64": "UklGRmwCAABXRUJQVlA4TF8CAAAvE4AEAE0oSNuAxdDdiP4HHAZehEAgURghf6pRov9RDJBk23ZaR9Kz7DAzM3PSSoqZWjWRGmANgZmZPpgtO7JY02DYtm0YOv3/5E0U20iSJEnMzP3u9Jd2N8oi4lH/d7l9ewaP8SpeI0Lu3wztLKaxRzXVTFbXDEVS48Dj2dZuTmvHVB3E2k4z7/YqV7g5beqpR0MYdEsXnIXKrUnQoz36Kb9z1CP/6/1P93cEEhgSGEqXO+QILbVX5fOm1+5kjnIjtzudzC0SRD9u/CFUO6p6Svk30FxvtnaK/fyyn8mebeWmbHo7azuWATwgnUOqa4myLenD65Jdwbm/4GKtT+ZrpwsznfChRILiaksWb0l73+5PTmPGwET83FnYCehlcDqpfLa1vqrYTmU54NypZRIPXGDYm0VFMTAZHp1N6ZNWwtJ0WiWbnv49aLT7fT+T/aTkZXbXeT3+wGibWorcUtr29+hyvlHzQLbvuy33zH68cXd3PjuDbe/wDdnATXAff5lbdMNf8pZtBvd392Zy82Gb7hffn2iHodizHXLqKldpFeT5XG/rsaL+TjQzWiF1q/0QoMFkg8A6rwQ1Ssk05qty/VKsopaF1Wg4pxkgs53lUIPEqoSrqhRGwReoFpuJRqq2330/5IMHykmH44lFYMQb2fxTvPtv96E5aZasVR+bRSXwYmVkQ6TFkbvnOHjzT2+bTfXZKnJ1QQJSIqPAA2gkLh4dOH7Wcz0pV5msFgIQV7gqPbs2UE64AgBSnSVoq9FMKtX3WpXZ1W7Xrt3lQZhRdBLICIGxBcVMoIZ5rqAAAA==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 50,70 size (20, 19); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=65."
+      }
+    },
+    "seed-12-sample-crop-11.webp": {
+      "sha256": "d15698336fee131d571df69935ce37ca0b3cf8491ebd81f78724d90edbc9d3d9",
+      "base64": "UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASoVABQAPqVCnkqmI6KhsBgIAMAUiWkAAC/TmSRW/aLQVU2UmNt5+SQD0IsAAP7YXdk7S2T4fBV9skTDVIEi2eEgupbkbuyaLtSGVBUgFDJgMn0euEKbWlB5SFrQgMIqMRu5UndYAdWcbX7r0BirrBbBgpNob00c4SFt7i7ywpNIW6bEdbHR888AAAA=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 55,77 size (21, 20); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=66."
+      }
+    },
+    "seed-13-sample-crop-12.webp": {
+      "sha256": "56a39a8a074dc4235c073a785b60cb64124ddb11066004d4446042e1bca68c71",
+      "base64": "UklGRroCAABXRUJQVlA4TK0CAAAvFQAFEM2VIaL/MYkBif7HQW5tbYrk/FDUtIyWWBZ5ZCkBuYpCAbIlmVICzEwD1V3TxWkYSNsmvX/NH8S2kRxJ7HqTf7puqhS3bRun+EsPJe7vf+ZC9OmOuIRnQuObkriyingad3d2mh/jNHgMkFHRrRpM1MKv/sZi3IsJdrGorDiHzXiBvHPZWaPFChJ7YwaCSWDGx9V/5HEbBx374Zx/2IPC9XiOnw85l+HGA2cLN0BEK+FZFUuVN7k4M0ac4gfWRTvU8DEHjdN4g8urV1DIGgtEXgn/RvN+/3Qci+/Dxa3FP1gcj7OY8XJIJOyvfsbIFgBYGQM7KfxDQY5ZqJ6F+IM9dHD4gWNIKHxbKfLwKM2wYDPDRTEROkhp9XXsFw4GiF3hFMe8SFQADe8IABLCkEFoIHf+NiKKyfgLXfDKFHnR9DBFwI5BBAKBgWZERcT2KgrXP/BBo2JT9F8KTiQK0Q0RNAB11EgYG4FtrMCq3YdFo4v6VQIKOVghyyM6PMgpUVEMw+5wZRwEwwcahgHCw0dZhK7tTQi1sApGDcAQMKKzafaHhRi+fyRQMCSs8EAf2U7jCT07w6OgQxjseCSAMFGNWa17yPBCFfN/KyiluIOFXQg/ukJ4FqJVjSimIhVg4mrL8SsuPMRQiBd5CoChkEVZUeFVXzgjHAYFjRhyYIOjNiGUJ5k19aghRwtbFM9O8cWw2EFEGhD9Bh1AbAgbFJAjWEAdiKUQqi3+bGTRAIthrBUOENkYJ0AasYkO9BTqgGFHbsgHNlgQ9sT/VejQcEhQ2NmETgYrAbkgQugRsXHYkCB0YqomUb4QCgLU8PBIkJAGFZFCVSsYgSBQ4Vaz2FWT4BCrAr/TIAIgRDKEtJajG6ooWCIXu1+qD9MqC6hoIAi1k0dalWg6yaEBAA==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 60,84 size (22, 21); re-encode using Pillow 11.1.0, lossless=True, alpha=True, quality=67."
+      }
+    },
+    "seed-14-sample-crop-13.webp": {
+      "sha256": "4467009e32070aff8b3db86e567416f8c83d5259b3d78aedc1c02559aae747b9",
+      "base64": "UklGRlgAAABXRUJQVlA4IEwAAACwAwCdASoKABYAPqFAmkimI6KhMAgAwBQJaQAAXEq/9j9mtAsyAAD+vRmpu/gqURCz+Sne4dzA0OLijzFCBaaE9EnNDIfg6MUIEAAA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 65,91 size (10, 22); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=68."
+      }
+    },
+    "seed-15-sample-crop-14.webp": {
+      "sha256": "e017fc9884877bce4c53ab3f04598dce7fd8a2637b08a1ccfe06b53c9d2322ed",
+      "base64": "UklGRrIAAABXRUJQVlA4TKUAAAAvCgACAJUwCACwTKtruG1b/QvZMpC2TXr/mj8GbtvGkXOg+/93vRj9DwU6/JTCknw22du5MGptc6gwMQSumwNeQsg1v7k9pcCGI/kc+m25dMX9qMqqJfDA4s75vHrQIX2xraAAMFgZ29mS/9BfYgsMWS9I9PlTRYGmpC++R7cPC05M1+yE3W7UwgbcR7VEjWsJhfRigVMPs8Gtbr7Fxjj6CShVgQ0A",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 70,98 size (11, 9); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=69."
+      }
+    },
+    "seed-16-sample-crop-15.webp": {
+      "sha256": "1e5e5a1295be627396a772e5ba5ba8535f41e56f7271a14fe421c1d9350c5ede",
+      "base64": "UklGRngAAABXRUJQVlA4WAoAAAAQAAAACwAACQAAQUxQSC0AAAABT0AmbZtSsL/tIiJGZR4gpG01KaSQQgoppDCFKUxhvhciov8ZJEUzLIfL4wMAVlA4ICQAAABQAQCdASoMAAoAAkA4JQBOgC6gAP744PXgSVqzdLDCYHYAAAA=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 75,1 size (12, 10); re-encode using Pillow 11.1.0, lossless=False, alpha=True, quality=70."
+      }
+    },
+    "seed-17-sample-crop-16.webp": {
+      "sha256": "0a78d71a954ada0a5df142dcac0727ec959ccc37e089b0599f066ad5564986d2",
+      "base64": "UklGRlAAAABXRUJQVlA4TEQAAAAvDIACAC9AkG1Tf9gh/BoCgSR/wXEmEKAI/y9n/qMeoT0/EBRFktRc4s9YOAtY4fyLIUqI6P8EzFpb/Rlb+dRZFSDTDg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 80,8 size (13, 11); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=71."
+      }
+    },
+    "seed-18-sample-crop-17.webp": {
+      "sha256": "9c3998df6035ad838f2d95ac5d7dc181c882c73ec9fde4c723f49a1230ad5472",
+      "base64": "UklGRjAAAABXRUJQVlA4ICQAAABQAQCdASoOAAwAAgA2JQBOgCgAAP75RnHrSaReeqjtTXYAAAA=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 85,15 size (14, 12); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=72."
+      }
+    },
+    "seed-19-sample-crop-18.webp": {
+      "sha256": "9a79dddbe97de2723a145b599d11110d6599e5587cd1b2e77db797f119fe9082",
+      "base64": "UklGRogAAABXRUJQVlA4THsAAAAvDgADEM2VIaL/sSt+SQrf/5AwiiRJ0cz413oS9hgV5NEfQdu2cTb+HE9kOoK2bePlUM6f4kakbRsqP/wUpm3DOOnuJd37A/0u9EDcE3wBgGxaUJcFtGU3BZ2k0oI+ED9wyTqskAUkKoeU3tEgB/xJ0Jcs0vBuv9x6BwAA",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 90,22 size (15, 13); re-encode using Pillow 11.1.0, lossless=True, alpha=True, quality=73."
+      }
+    },
+    "seed-20-sample-crop-19.webp": {
+      "sha256": "a8fb98084351caafad376b3c3274164a5d3022f368e5525a8621ab7b2d0f2aeb",
+      "base64": "UklGRjAAAABXRUJQVlA4ICQAAABQAQCdASoQAA4AAgA0JQBOgCgAAP754Z5IHbLBiTqqnr79AAA=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 95,29 size (16, 14); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=74."
+      }
+    },
+    "seed-21-sample-crop-20.webp": {
+      "sha256": "278b93b5351bb32e808eab38d103a3fa5b40d2fb1351001addcf6010262ec849",
+      "base64": "UklGRnQAAABXRUJQVlA4TGgAAAAvEIADAGegoG0bpuEPuPujQSBAkf8fPSGFAcsw+P9iHZn/cPvFi1NEEBFBMHvw7vbiBRQFAAvt66bCKqigwiLw91oFWVQQ79Ygov9jkFJrvY+hvxCtUV+YS5mRb/IKoDJRjAIgBMQjAQ==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 100,36 size (17, 15); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=75."
+      }
+    },
+    "seed-22-sample-crop-21.webp": {
+      "sha256": "efc887767e150ddf3cbecdb1086f1083014e25cd95a3aac7988c676637d20b11",
+      "base64": "UklGRvYAAABXRUJQVlA4WAoAAAAQAAAAEQAADwAAQUxQSDsAAAABf0CkbUPHtvv3ew0RkbiuQBXZNlRQQQUVVFBBBRVUUEEFFVRQQQVf2yGi/xmMJrPFarM7nC63x+vzCwBWUDgglAAAAFAEAJ0BKhIAEAA+iTaWRyUjIiEwCACgEQlnAMKBi+q6x7GSAFTDy97I7wAA+Wf/V2DPVSSFSIejOFtKOxygaBw/XXmGx2O0Yw4t/8ya3JvpPNF9mD9ZZGdNR5KfcjBiLVmgwrysvCsR3aWal7wgNd1kFVYyk94sRe40iOfBK/ea1AscG3MZqxi6ZMHu7cH4IBoW+AA=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 1,43 size (18, 16); re-encode using Pillow 11.1.0, lossless=False, alpha=True, quality=76."
+      }
+    },
+    "seed-23-sample-crop-22.webp": {
+      "sha256": "daac3ea9694a4c0d2abe91add9743dfc1fafa1690448bb27c0f7126700b494df",
+      "base64": "UklGRhQCAABXRUJQVlA4TAgCAAAvEgAEAE2ISdMQ7NWI/scZW4SQgEyJogmi/3E2AeAGAGDaOTzHtm2bpTbIPJkiVRawU6W00X3byOPd0xoO27YNJDr3v//Ed3LYtm0g0bn733/hsyMO9xZC7twAVzkpJ/C7h8C/Ay8X7FH6Ua/dn3jRp45/cPRDeMgm0/zs+YprptSh7BzwAuAVqFHaKMKlAmFOaGElBwtbqj4pFT3VNXM/7GMUSWJzpR8SyjSEfbDbwxz3DQehTJur2eyKfTw6GRClVLLKPXi5QyvSx4Q1cxoqUk0RDWFF84WwR3aUSVIu/nG+B1DuCHTL6shVVFvx6pjxbRDPG49rF24v6cHvscbtB55QOMT3Ea9t/9JfpVSgg+nH3466kfesPfwep0CQ27VUCZO4oWvrNSuuNZIlI1tmookthC7jKCXcMza+jUVKS82MItWpgbfkMlToSIZDUIRx3/PsnNLGqI72DaWAHxlG2FQCUVAHWpVltvhyGXXxqJc/5ajDAQLIoUxjTAGEjNBUSgq3qxDD5L46leFpAiKbKAxRWOOKKCaQqoUHY4euXT4NS0tq6R4NCH1UiPugG3GCe9nxVGPDA7AugiKMRbPuE9wjXOmAG3zkf8f8rmQRpXlzrGvB+dB3+igYgKfFLIHqYt3KiUmxZGlqgjb7eNLH0QqlYtc0rhKVakElXFxY8hbzX0ggsrIL",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 6,50 size (19, 17); re-encode using Pillow 11.1.0, lossless=True, alpha=False, quality=77."
+      }
+    },
+    "seed-24-sample-crop-23.webp": {
+      "sha256": "c4c04cbf48b39bab84ea78943178a4df8cd274b93327c6177178f21c2de01b81",
+      "base64": "UklGRsgAAABXRUJQVlA4ILwAAAAQBQCdASoUABIAPnk2lUgkoqIhKAqokA8JZwDE2Yv+UMFqb7XSZVMA1TA5Yy5h5d4AAPwzieb8dd457LTI6QmP1s6IQOGlbpHSXyZWvvHAdbnP456Wy5lz0NPIKEXz2KJBN8G0TrhP/ndaTXvCkUpQTPuC5JKzlg00+EY3A2uSqICMVviJSwDlzWXR06BKMuMKpCBrLfVi9ak2HLvzWCT24bJfntqSe7/tDSA1KJmt9L6j0QtuVxXeYBCAAA==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libwebp/examples/test.webp",
+            "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+          }
+        ],
+        "derivation": "Crop at 11,57 size (20, 18); re-encode using Pillow 11.1.0, lossless=False, alpha=False, quality=78."
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-test_webp_js.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-01-test_webp_js.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-01-test_webp_js.webp": "c8a4935dce6a58bab5fc20a400bffc70c6270a23f7ab772c0e90225e1927294e"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-02-sample-crop-01.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-02-sample-crop-01.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-02-sample-crop-01.webp": "b71934209659c8221bb9b86021a1667962e51d21ebc5d60cf05422ff090ec63b"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-03-sample-crop-02.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-03-sample-crop-02.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-03-sample-crop-02.webp": "bd8e0710d95c8fe7afe79daee794e97007b710214d6c337330ce8921ad03c371"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-04-sample-crop-03.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-04-sample-crop-03.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-04-sample-crop-03.webp": "68ca5a271d7cbad8bfdbc7cbeda1ca7bef54e017cb6e29450105dbe934545f56"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-05-sample-crop-04.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-05-sample-crop-04.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-05-sample-crop-04.webp": "b3b366f8ac44d5ad4076137c0a60c6bd5b2c4ffbba12875dad435bd226b8e7c1"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-06-sample-crop-05.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-06-sample-crop-05.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-06-sample-crop-05.webp": "373875af44f8e939869823d1581c923f0e90feddb3c06e80d7cab50f3c3976e0"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-07-sample-crop-06.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-07-sample-crop-06.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-07-sample-crop-06.webp": "eec92d74bb964f0a71ca82fa9152b1e9af6d2ce16952775f09c439a65fcf1776"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-08-sample-crop-07.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-08-sample-crop-07.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-08-sample-crop-07.webp": "908eb0e41f3b67eb48be297fb3bd3ab2cd1171b2104e9f8ba6da736ad0e6315d"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-09-sample-crop-08.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-09-sample-crop-08.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-09-sample-crop-08.webp": "29a61cfb0ee22d38013eb617402e4272842c916526d5bed53e24354869d99278"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-10-sample-crop-09.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-10-sample-crop-09.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-10-sample-crop-09.webp": "0925d0b5df0c2d82f69ba6a24a674186314969a0fc7a9ffa1b775f5d8d84db71"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-11-sample-crop-10.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-11-sample-crop-10.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-11-sample-crop-10.webp": "11f262bf6e97b1f0c74adc60cacdb9f7a8b3e87bd3581a361507faa087029bee"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-12-sample-crop-11.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-12-sample-crop-11.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-12-sample-crop-11.webp": "d15698336fee131d571df69935ce37ca0b3cf8491ebd81f78724d90edbc9d3d9"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-13-sample-crop-12.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-13-sample-crop-12.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-13-sample-crop-12.webp": "56a39a8a074dc4235c073a785b60cb64124ddb11066004d4446042e1bca68c71"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-14-sample-crop-13.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-14-sample-crop-13.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-14-sample-crop-13.webp": "4467009e32070aff8b3db86e567416f8c83d5259b3d78aedc1c02559aae747b9"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-15-sample-crop-14.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-15-sample-crop-14.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-15-sample-crop-14.webp": "e017fc9884877bce4c53ab3f04598dce7fd8a2637b08a1ccfe06b53c9d2322ed"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-16-sample-crop-15.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-16-sample-crop-15.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-16-sample-crop-15.webp": "1e5e5a1295be627396a772e5ba5ba8535f41e56f7271a14fe421c1d9350c5ede"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-17-sample-crop-16.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-17-sample-crop-16.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-17-sample-crop-16.webp": "0a78d71a954ada0a5df142dcac0727ec959ccc37e089b0599f066ad5564986d2"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-18-sample-crop-17.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-18-sample-crop-17.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-18-sample-crop-17.webp": "9c3998df6035ad838f2d95ac5d7dc181c882c73ec9fde4c723f49a1230ad5472"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-19-sample-crop-18.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-19-sample-crop-18.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-19-sample-crop-18.webp": "9a79dddbe97de2723a145b599d11110d6599e5587cd1b2e77db797f119fe9082"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-20-sample-crop-19.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-20-sample-crop-19.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-20-sample-crop-19.webp": "a8fb98084351caafad376b3c3274164a5d3022f368e5525a8621ab7b2d0f2aeb"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-21-sample-crop-20.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-21-sample-crop-20.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-21-sample-crop-20.webp": "278b93b5351bb32e808eab38d103a3fa5b40d2fb1351001addcf6010262ec849"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-22-sample-crop-21.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-22-sample-crop-21.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-22-sample-crop-21.webp": "efc887767e150ddf3cbecdb1086f1083014e25cd95a3aac7988c676637d20b11"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-23-sample-crop-22.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-23-sample-crop-22.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-23-sample-crop-22.webp": "daac3ea9694a4c0d2abe91add9743dfc1fafa1690448bb27c0f7126700b494df"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    },
+    {
+      "id": "seed-24-sample-crop-23.webp",
+      "driver": "dwebp",
+      "argv": [
+        "@seed-24-sample-crop-23.webp",
+        "-ppm",
+        "-o",
+        "seed.ppm"
+      ],
+      "inputs": {
+        "seed-24-sample-crop-23.webp": "c4c04cbf48b39bab84ea78943178a4df8cd274b93327c6177178f21c2de01b81"
+      },
+      "output_files": [
+        "seed.ppm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "name": "http-parser",
+  "source": {
+    "release_date": "2020-03-24",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/nodejs/http-parser/tree/v2.9.4",
+    "release_listing": "https://github.com/nodejs/http-parser/releases",
+    "store": "releases",
+    "archive": "http-parser-2.9.4.tar",
+    "strip": 1,
+    "sha256": "23c94c21959a94fcd71f7bfb161700d0e06541a7bd238f88d8819e6087fd2117",
+    "url": "https://codeload.github.com/nodejs/http-parser/tar.gz/2343fd6b5214b2ded2cdcf76de2bf60903bb90cd",
+    "tag": "v2.9.4",
+    "version": "2.9.4",
+    "commit": "2343fd6b5214b2ded2cdcf76de2bf60903bb90cd",
+    "supersedes": {
+      "version": "2.9.4",
+      "commit": "ec8b5ee63f0e51191ea43bb0c6eac7bfbff3141d",
+      "sha256": "edd461e839943189252a76046e3f43175bf9b7e999bae2b6fa1290054117ee10"
+    }
+  },
+  "ubuntu": {
+    "package": "http-parser",
+    "version": "2.9.4-6build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/http-parser",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/h/http-parser/http-parser_2.9.4-6build1.debian.tar.xz",
+      "archive_sha256": "d7b35825e8928bd779e3a1ac4fae16d574b134ed66e5cf4993409e2268aaf0bf",
+      "rules_sha256": "2979dab340e935314891956fb87f6841173334e0b7e4c6f75741bdc5e8fa143c",
+      "version": "2.9.4-6build1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS := hardening=+all",
+        "DPKG_EXPORT_BUILDFLAGS = 1",
+        "include /usr/share/dpkg/buildflags.mk"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "http-parser-01/MANIFEST.json",
+        "sha256": "9e2cb6ee0f85b901741042f5508d67d2ae4b12a7f71053bde178c84b9cbec52e"
+      }
+    ],
+    "expected_count": 74,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/http-parser-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger."
+  },
+  "deviations": [],
+  "build": {
+    "system": "GNU Make",
+    "optimize_if_unset": true,
+    "configure": [],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "CC={cc}",
+          "AR={prefix}ar",
+          "library",
+          "package"
+        ],
+        "cwd": "{source}"
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{source}/libhttp_parser.so.*",
+        "soname": "libhttp_parser.so.2.9",
+        "aliases": [
+          "libhttp_parser.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{source}/libhttp_parser.a"
+      }
+    ]
+  },
+  "drivers": {
+    "parsertrace": {
+      "sources": [
+        "contrib/parsertrace.c"
+      ],
+      "paths": {
+        "component": "{bin}/parsertrace",
+        "static": "{bin}/parsertrace"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-DHTTP_PARSER_STRICT=0",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-O3",
+            "{source}/contrib/parsertrace.c",
+            "{source}/libhttp_parser.so.2.9.4",
+            "-o",
+            "{bin}/parsertrace"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-DHTTP_PARSER_STRICT=0",
+            "-Wall",
+            "-Wextra",
+            "-Werror",
+            "-O3",
+            "{source}/contrib/parsertrace.c",
+            "{source}/libhttp_parser.a",
+            "-o",
+            "{bin}/parsertrace"
+          ]
+        }
+      }
+    }
+  },
+  "default_build": {
+    "system": "GNU Make",
+    "product": "Shared library target",
+    "evidence": "Makefile’s install depends on library and builds libhttp_parser.so. Bare make runs the self-tests."
+  }
+}

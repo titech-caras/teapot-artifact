@@ -1,0 +1,390 @@
+{
+  "fixtures": {
+    "acl-00.txt": {
+      "sha256": "9bb8de72d3c812d1613fa2a02822c4784aec5a30d9b9f4555c4651394ee021b1",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwMDpyLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-01.txt": {
+      "sha256": "97855908aee7eb403730131385b6560b27f5703d63ae6b45f06e2b1ded738d15",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwMTpydy0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-02.txt": {
+      "sha256": "df12b7d95e21652c1a288646fa6e47395bce8fdc368c89b1e077a043ea1a9c89",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwMjpyLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-03.txt": {
+      "sha256": "8ad16cd31f3e1273ac4928b46515fa3df9fe9c99d64aa34e76a3693c36e65320",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwMzpyd3gsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-04.txt": {
+      "sha256": "f06f54e2b36aba961e8dceda9b9055cbe2d88ef245d1e704dec3498e97043a03",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwNDotLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-05.txt": {
+      "sha256": "b0fb885b008fef104905c406c6f52057c839da7c14b462a58dcc08e6ebce3f11",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwNTotLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-06.txt": {
+      "sha256": "31101fd80225c88fc45a52ab8667f59d6549248d34e7fa340b94fce6fcb2a841",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwNjpyLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-07.txt": {
+      "sha256": "c58c15acba1dc67168d30a12fc604bd88aee7e9bc5dfed63949fd3c23470d270",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwNzpydy0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-08.txt": {
+      "sha256": "1e76ad1b8d2abe4ad8ef9ce79abe37011816b94368a9d62ebbab2e58cb12826a",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwODpyLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-09.txt": {
+      "sha256": "a43abd345778902ecbc931c75eb095db99245d8c3ff2666f2e2a781bc47692e6",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAwOTpyd3gsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-10.txt": {
+      "sha256": "a4f235c5ee438eb728a59e868fe7b8b2e94e7792b61ff5368c91d6ba93e54fd5",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxMDotLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-11.txt": {
+      "sha256": "7a3158ead3f0e6e3151ef2ba1929c4a32d38903ceb5d650e8d29ca00868eb008",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxMTotLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-12.txt": {
+      "sha256": "be43ddbaa79dd02bc446a6d0237592920e61f6146cef3f7bfa2925c5ca8a6e93",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxMjpyLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-13.txt": {
+      "sha256": "cd210cc82412e28d34119dec1962a5323442d4e519282fadb12d81f36a0d1f4d",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxMzpydy0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-14.txt": {
+      "sha256": "61f82531016e0a84db42284bfdd226db47236b45867ba1382cab551c15e83e1d",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxNDpyLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-15.txt": {
+      "sha256": "d24f90ab4703d0822fc3d756893fba20237c54615df5854b282920f3b0f923d2",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxNTpyd3gsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-16.txt": {
+      "sha256": "00ebf97aef11a17c702fe095db213970d14ef7e72fd1a61bfb380c2509912b64",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxNjotLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-17.txt": {
+      "sha256": "731936d71f1ed7401c215e23b418b5fc6f829dd34b994116181621e8f8512698",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxNzotLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-18.txt": {
+      "sha256": "c637adebba540b6b24b4ca3a429c2bbcd3f7f711b6bc2235617726205f21b3e3",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxODpyLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-19.txt": {
+      "sha256": "d898641723c383e39feff0ad05084479f6192104ee632249ce71730b5b682fb8",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAxOTpydy0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-20.txt": {
+      "sha256": "eaaeaa6d527c25b2ca3fe9ec0004872812794057df1195f3db2378dd75f2a56b",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAyMDpyLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-21.txt": {
+      "sha256": "dd2797a3ba86a3775e073fe1f4dfc196d8010b731edf1557342cdff04fb8edba",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAyMTpyd3gsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-22.txt": {
+      "sha256": "0ef21f566d927158ce1d167adecb508fa92aaa93f89ea8e989d8bb3fa2bfa305",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAyMjotLS0sZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    },
+    "acl-23.txt": {
+      "sha256": "498f6b96798d93fa70c766422f0c66eaad5860ea27e426b17d1ab810ddd7fb4c",
+      "base64": "dXNlcjo6cnd4LHVzZXI6MTAyMzotLXgsZ3JvdXA6OnIteCxtYXNrOjpyLXgsb3RoZXI6Oi0tLQ==",
+      "provenance": "Generated POSIX ACL entries following the tagged acl_from_text manual."
+    }
+  },
+  "items": [
+    {
+      "id": "acl-00.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-00.txt"
+      ],
+      "inputs": {
+        "acl-00.txt": "9bb8de72d3c812d1613fa2a02822c4784aec5a30d9b9f4555c4651394ee021b1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-01.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-01.txt"
+      ],
+      "inputs": {
+        "acl-01.txt": "97855908aee7eb403730131385b6560b27f5703d63ae6b45f06e2b1ded738d15"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-02.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-02.txt"
+      ],
+      "inputs": {
+        "acl-02.txt": "df12b7d95e21652c1a288646fa6e47395bce8fdc368c89b1e077a043ea1a9c89"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-03.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-03.txt"
+      ],
+      "inputs": {
+        "acl-03.txt": "8ad16cd31f3e1273ac4928b46515fa3df9fe9c99d64aa34e76a3693c36e65320"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-04.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-04.txt"
+      ],
+      "inputs": {
+        "acl-04.txt": "f06f54e2b36aba961e8dceda9b9055cbe2d88ef245d1e704dec3498e97043a03"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-05.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-05.txt"
+      ],
+      "inputs": {
+        "acl-05.txt": "b0fb885b008fef104905c406c6f52057c839da7c14b462a58dcc08e6ebce3f11"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-06.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-06.txt"
+      ],
+      "inputs": {
+        "acl-06.txt": "31101fd80225c88fc45a52ab8667f59d6549248d34e7fa340b94fce6fcb2a841"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-07.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-07.txt"
+      ],
+      "inputs": {
+        "acl-07.txt": "c58c15acba1dc67168d30a12fc604bd88aee7e9bc5dfed63949fd3c23470d270"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-08.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-08.txt"
+      ],
+      "inputs": {
+        "acl-08.txt": "1e76ad1b8d2abe4ad8ef9ce79abe37011816b94368a9d62ebbab2e58cb12826a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-09.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-09.txt"
+      ],
+      "inputs": {
+        "acl-09.txt": "a43abd345778902ecbc931c75eb095db99245d8c3ff2666f2e2a781bc47692e6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-10.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-10.txt"
+      ],
+      "inputs": {
+        "acl-10.txt": "a4f235c5ee438eb728a59e868fe7b8b2e94e7792b61ff5368c91d6ba93e54fd5"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-11.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-11.txt"
+      ],
+      "inputs": {
+        "acl-11.txt": "7a3158ead3f0e6e3151ef2ba1929c4a32d38903ceb5d650e8d29ca00868eb008"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-12.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-12.txt"
+      ],
+      "inputs": {
+        "acl-12.txt": "be43ddbaa79dd02bc446a6d0237592920e61f6146cef3f7bfa2925c5ca8a6e93"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-13.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-13.txt"
+      ],
+      "inputs": {
+        "acl-13.txt": "cd210cc82412e28d34119dec1962a5323442d4e519282fadb12d81f36a0d1f4d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-14.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-14.txt"
+      ],
+      "inputs": {
+        "acl-14.txt": "61f82531016e0a84db42284bfdd226db47236b45867ba1382cab551c15e83e1d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-15.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-15.txt"
+      ],
+      "inputs": {
+        "acl-15.txt": "d24f90ab4703d0822fc3d756893fba20237c54615df5854b282920f3b0f923d2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-16.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-16.txt"
+      ],
+      "inputs": {
+        "acl-16.txt": "00ebf97aef11a17c702fe095db213970d14ef7e72fd1a61bfb380c2509912b64"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-17.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-17.txt"
+      ],
+      "inputs": {
+        "acl-17.txt": "731936d71f1ed7401c215e23b418b5fc6f829dd34b994116181621e8f8512698"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-18.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-18.txt"
+      ],
+      "inputs": {
+        "acl-18.txt": "c637adebba540b6b24b4ca3a429c2bbcd3f7f711b6bc2235617726205f21b3e3"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-19.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-19.txt"
+      ],
+      "inputs": {
+        "acl-19.txt": "d898641723c383e39feff0ad05084479f6192104ee632249ce71730b5b682fb8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-20.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-20.txt"
+      ],
+      "inputs": {
+        "acl-20.txt": "eaaeaa6d527c25b2ca3fe9ec0004872812794057df1195f3db2378dd75f2a56b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-21.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-21.txt"
+      ],
+      "inputs": {
+        "acl-21.txt": "dd2797a3ba86a3775e073fe1f4dfc196d8010b731edf1557342cdff04fb8edba"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-22.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-22.txt"
+      ],
+      "inputs": {
+        "acl-22.txt": "0ef21f566d927158ce1d167adecb508fa92aaa93f89ea8e989d8bb3fa2bfa305"
+      },
+      "output_files": []
+    },
+    {
+      "id": "acl-23.txt",
+      "driver": "acl-text",
+      "argv": [
+        "@acl-23.txt"
+      ],
+      "inputs": {
+        "acl-23.txt": "498f6b96798d93fa70c766422f0c66eaad5860ea27e426b17d1ab810ddd7fb4c"
+      },
+      "output_files": []
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "--enable-shared",
+          "--disable-static",
+          "--disable-public-key",
+          "--disable-documentation"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "libnettle.so",
+          "M4={work}/m4/usr/bin/m4"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [
+      {
+        "argv": [
+          "make",
+          "install-headers"
+        ],
+        "cwd": "{build}"
+      }
+    ]
+  },
+  "drivers": {
+    "nettle-base64": {
+      "sources": [
+        "{work}/decode.c"
+      ],
+      "paths": {
+        "component": "{bin}/nettle-base64"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{install}/include",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/decode.c",
+            "{build}/libnettle.so",
+            "-o",
+            "{bin}/nettle-base64"
+          ]
+        }
+      }
+    }
+  },
+  "generated": {
+    "decode.c": "#include <stdio.h>\n#include <stdlib.h>\n#include <nettle/base64.h>\n\nint LLVMFuzzerTestOneInput(const uint8_t *input, size_t size)\n{\n    struct base64_decode_ctx context;\n    base64_decode_init(&context);\n    size_t length = BASE64_DECODE_LENGTH(size);\n    uint8_t *decoded = malloc(length + 1);\n    if (!decoded)\n        return 1;\n    int ok = base64_decode_update(&context, &length, decoded, size, (const char *)input)\n             && base64_decode_final(&context);\n    int result = !ok || fwrite(decoded, 1, length, stdout) != length;\n    free(decoded);\n    return result;\n}\n",
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "component_dependencies": [],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{install}/include",
+        "pattern": "nettle/*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "nettle": {
+        "libs": "-lnettle"
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libnettle.so",
+        "soname": "libnettle.so.9",
+        "aliases": []
+      }
+    ],
+    "static": []
+  },
+  "name": "nettle",
+  "source": {
+    "store": "releases",
+    "archive": "nettle-closure.tar",
+    "strip": 1,
+    "version": "4.0",
+    "tag": "nettle_4.0_release_20260205",
+    "url": "https://ftp.gnu.org/gnu/nettle/nettle-4.0.tar.gz",
+    "release_url": "https://ftp.gnu.org/gnu/nettle/",
+    "release_date": "2026-02-05",
+    "release_checked_on": "2026-11-22",
+    "sha256": "3addbc00da01846b232fb3bc453538ea5468da43033f21bb345cb1e9073f5094"
+  },
+  "ubuntu": {
+    "package": "nettle",
+    "version": "3.9.1-2.2build1"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the source dependency set.",
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "Upstream shared-library target."
+  },
+  "deviations": [
+    {
+      "setting": "--disable-public-key",
+      "classification": "a",
+      "reason": "Evaluate libnettle, the library used by libarchive. Its separate libhogweed target and GMP are outside this edge."
+    },
+    {
+      "setting": "Pinned host m4",
+      "classification": "d",
+      "reason": "The image omits m4. The build-host utility generates the upstream assembly for each target."
+    }
+  ],
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/nettle.json",
+      "sha256": "dd1fe63bc0667b767297a8a3f7a81a92c91fcefb0e21fc3c3b420c0048d5e72d",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/nettle-corpus.json",
+      "sha256": "c0bac139305413de91bd24796f90f1ce7199745976d84c75e64c500aae6b7c9e"
+    }
+  },
+  "dependencies": {
+    "m4": {
+      "store": "releases",
+      "debs": {
+        "amd64": [
+          {
+            "archive": "m4_1.4.19-4build1_amd64.deb",
+            "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/m4/m4_1.4.19-4build1_amd64.deb",
+            "sha256": "30ea715845a1863abd55d11e47ab91513130bf347852d4cdeae69e9d98fa795c"
+          }
+        ],
+        "arm64": [
+          {
+            "archive": "m4_1.4.19-4build1_amd64.deb",
+            "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/m4/m4_1.4.19-4build1_amd64.deb",
+            "sha256": "30ea715845a1863abd55d11e47ab91513130bf347852d4cdeae69e9d98fa795c"
+          }
+        ],
+        "riscv64": [
+          {
+            "archive": "m4_1.4.19-4build1_amd64.deb",
+            "url": "https://archive.ubuntu.com/ubuntu/pool/main/m/m4/m4_1.4.19-4build1_amd64.deb",
+            "sha256": "30ea715845a1863abd55d11e47ab91513130bf347852d4cdeae69e9d98fa795c"
+          }
+        ]
+      }
+    }
+  }
+}

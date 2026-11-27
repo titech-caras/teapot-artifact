@@ -1,0 +1,582 @@
+{
+  "fixtures": {
+    "seed-01-request-method-01.http": {
+      "sha256": "f6f7432ffbe6adaf5c45f5d2c0d87170ed5bb9cd974560660f243aa833546459",
+      "base64": "BAAAAFJFUE9SVCAvdGVzdCBIVFRQLzEuMQ0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 1 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-02-request-sample-01.http": {
+      "sha256": "43638f4716fcd1fb031226094c55dfe413eaadb7c23a424b4bc80f750e018dab",
+      "base64": "BAAAAE9QVElPTlMgL3VybCBIVFRQLzEuMQ0KSGVhZGVyMTogVmFsdWUxDQpIZWFkZXIyOgkgVmFsdWUyDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 1 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-03-request-connection-01.http": {
+      "sha256": "da01354aea97349c84241dcb2f89e5f863a55f9e7f9338fead0e114ed13a8089",
+      "base64": "BAAAAFBVVCAvdXJsIEhUVFAvMS4xDQpDb25uZWN0aW9uOiBrZWVwLWFsaXZlDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 1 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-04-response-sample-01.http": {
+      "sha256": "9c5284571d5ceede7ded1d56ce669adbb3b0e10cb027ee37355f6041d019f200",
+      "base64": "AgAAAEhUVFAvMS4xIDIwMCBPSw0KSGVhZGVyMTogVmFsdWUxDQpIZWFkZXIyOgkgVmFsdWUyDQpDb250ZW50LUxlbmd0aDogMA0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 1 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-05-request-method-02.http": {
+      "sha256": "fd0fb6d634053b158330a4c118a953047dfe13a29ca69bbe2bafb6f8b9cd294a",
+      "base64": "BAAAAENPTk5FQ1QgMC1ob21lMC5uZXRzY2FwZS5jb206NDQzIEhUVFAvMS4wDQpVc2VyLWFnZW50OiBNb3ppbGxhLzEuMU4NClByb3h5LWF1dGhvcml6YXRpb246IGJhc2ljIGFHVnNiRzg2ZDI5eWJHUT0NCg0Kc29tZSBkYXRhDQphbmQgeWV0IGV2ZW4gbW9yZSBkYXRhDQo=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 2 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-06-request-sample-02.http": {
+      "sha256": "c6669ae92b2a59aa3f6ac6dc54371fc4f726e459ebb5a6be745ddfcfc601aeda",
+      "base64": "BAAAAEhFQUQgL3VybCBIVFRQLzEuMQ0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 2 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-07-request-connection-02.http": {
+      "sha256": "90bfb95f4799b9f5d69aba38a4f18d80f4266453119daee6676fc08e515a5888",
+      "base64": "BAAAAFBVVCAvdXJsIEhUVFAvMS4xDQpDb25uZWN0aW9uOiBrZWVwLWFsaXZlDQoNClBVVCAvdXJsIEhUVFAvMS4xDQpDb25uZWN0aW9uOiBrZWVwLWFsaXZlDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 2 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-08-response-sample-02.http": {
+      "sha256": "999a6a0ce6138d7e2f4d6159c227ed9e8aa6a39ba7e4c1ed3495619fa84acee0",
+      "base64": "AgAAAFJUU1AvMS4xIDIwMCBPSw0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 2 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-09-request-method-03.http": {
+      "sha256": "dce7a9c2c6e174c46ae7df5b3654d5dc492e3a4292a9c36b210659ad6068982e",
+      "base64": "BAAAAENPTk5FQ1QgSE9NRTAuTkVUU0NBUEUuQ09NOjQ0MyBIVFRQLzEuMA0KVXNlci1hZ2VudDogTW96aWxsYS8xLjFODQpQcm94eS1hdXRob3JpemF0aW9uOiBiYXNpYyBhR1ZzYkc4NmQyOXliR1E9DQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 3 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-10-request-sample-03.http": {
+      "sha256": "c8e1f2b201f1a44d5cfb6a946afc63e5a3f6c36b0b42c9f3493f2246cbb7f8a9",
+      "base64": "BAAAAEdFVCAvdGVzdCBIVFRQLzEuMQ0KVXNlci1BZ2VudDogY3VybC83LjE4LjAgKGk0ODYtcGMtbGludXgtZ251KSBsaWJjdXJsLzcuMTguMCBPcGVuU1NMLzAuOS44ZyB6bGliLzEuMi4zLjMgbGliaWRuLzEuMQ0KSG9zdDogMC4wLjAuMD01MDAwDQpBY2NlcHQ6ICovKg0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 3 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-11-request-connection-03.http": {
+      "sha256": "5ae6a5acbe249ec20f069487da3804535241f4d283aa75522959a2445e6b254c",
+      "base64": "BAAAAFBVVCAvdXJsIEhUVFAvMS4wDQoNClBVVCAvdXJsIEhUVFAvMS4xDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 3 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-12-response-sample-03.http": {
+      "sha256": "eae6f39d07f2c68c88ee544c9acdf96957f54c1dcfd4b875ff58e08e96d13579",
+      "base64": "AgAAAElDRS8xLjEgMjAwIE9LDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 3 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-13-request-method-04.http": {
+      "sha256": "fb036cfbea3784b53218fc2b4d605fa8f75b33e8b386b1eaead3bf5a3d997c43",
+      "base64": "BAAAAENPTk5FQ1QgZm9vLmJhci5jb206NDQzIEhUVFAvMS4wDQpVc2VyLWFnZW50OiBNb3ppbGxhLzEuMU4NClByb3h5LWF1dGhvcml6YXRpb246IGJhc2ljIGFHVnNiRzg2ZDI5eWJHUT0NCkNvbnRlbnQtTGVuZ3RoOiAxMA0KDQpibGFyZmNpY2xlIg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 4 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-14-request-sample-04.http": {
+      "sha256": "567fbc6a9de8e31e822bec4f091db28086a16d4dfcadcb26c8b599bd2e4070c6",
+      "base64": "BAAAAEdFVCAvZmF2aWNvbi5pY28gSFRUUC8xLjENCkhvc3Q6IDAuMC4wLjA9NTAwMA0KVXNlci1BZ2VudDogTW96aWxsYS81LjAgKFgxMTsgVTsgTGludXggaTY4NjsgZW4tVVM7IHJ2OjEuOSkgR2Vja28vMjAwODA2MTAxNSBGaXJlZm94LzMuMA0KQWNjZXB0OiB0ZXh0L2h0bWwsYXBwbGljYXRpb24veGh0bWwreG1sLGFwcGxpY2F0aW9uL3htbDtxPTAuOSwqLyo7cT0wLjgNCkFjY2VwdC1MYW5ndWFnZTogZW4tdXMsZW47cT0wLjUNCkFjY2VwdC1FbmNvZGluZzogZ3ppcCxkZWZsYXRlDQpBY2NlcHQtQ2hhcnNldDogSVNPLTg4NTktMSx1dGYtODtxPTAuNywqO3E9MC43DQpLZWVwLUFsaXZlOiAzMDANCkNvbm5lY3Rpb246IGtlZXAtYWxpdmUNCg0KDQo=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 4 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-15-request-connection-04.http": {
+      "sha256": "c6da7790c7a5539107ce7a26c295f0a987a679b4c9625e27d0830b43c6c55a4a",
+      "base64": "BAAAAFBVVCAvdXJsIEhUVFAvMS4wDQpDb250ZW50LUxlbmd0aDogMA0KDQpQVVQgL3VybCBIVFRQLzEuMQ0KVHJhbnNmZXItRW5jb2Rpbmc6IGNodW5rZWQNCg0KDQo=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 4 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-16-response-sample-04.http": {
+      "sha256": "33ba201cb4b616de7ec7f618c798a13707d9091dcb7e08ff225b890d892739ef",
+      "base64": "AgAAAEhUVFBFUi8xLjEgMjAwIE9LDQoNCg0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 4 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-17-request-method-05.http": {
+      "sha256": "05da2dab550c3d125d78a97a0effad7381ff9f48381d50b439b10ad9a40cd181",
+      "base64": "BAAAAE0tU0VBUkNIICogSFRUUC8xLjENCkhPU1Q6IDIzOS4yNTUuMjU1LjI1MDoxOTAwDQpNQU46ICJzc2RwOmRpc2NvdmVyIg0KU1Q6ICJzc2RwOmFsbCINCg0KDQo=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 5 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-18-request-sample-05.http": {
+      "sha256": "e9d2616941a2e344a1d1d1b2528e866fc36b4fb2adf3091868b271c8cf20db0d",
+      "base64": "BAAAAEdFVCAvZHVtYnBhY2sgSFRUUC8xLjENCmFhYWFhYWFhYWFhYWE6KysrKysrKysrKw0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 5 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-19-request-connection-05.http": {
+      "sha256": "0624ea8927e47ac9a0931482936bbb6c31f96f08063674630c84eb303f663418",
+      "base64": "BAAAAFBPU1QgLyBIVFRQLzEuMQ0KSG9zdDogd3d3LmV4YW1wbGUuY29tDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL3gtd3d3LWZvcm0tdXJsZW5jb2RlZA0KQ29udGVudC1MZW5ndGg6IDQNCg0KcT00Mg0KDQpHRVQgLyBIVFRQLzEuMQ0K",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 5 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-20-response-sample-05.http": {
+      "sha256": "3edae67c2a469af080b85758317714529566ad32b7c3dfa4aafbf34df08c3ecf",
+      "base64": "AgAAAEhUVFAvMS4xIDIwMCBPSw0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 5 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-21-request-method-06.http": {
+      "sha256": "a69385a302efb337bc4bfce4b10f99c881e2526f4d27924e9974eb0c8cebaad1",
+      "base64": "BAAAAFBBVENIIC9maWxlLnR4dCBIVFRQLzEuMQ0KSG9zdDogd3d3LmV4YW1wbGUuY29tDQpDb250ZW50LVR5cGU6IGFwcGxpY2F0aW9uL2V4YW1wbGUNCklmLU1hdGNoOiAiZTAwMjNhYTRlIg0KQ29udGVudC1MZW5ndGg6IDEwDQoNCmNjY2NjY2NjY2MNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/method.md",
+            "sha256": "5f797f7e06a111f46a9d45dbb5220a8f7a5bcfe0e908421778dc69d9ccac6041"
+          }
+        ],
+        "derivation": "HTTP example 6 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-22-request-sample-06.http": {
+      "sha256": "c581a54a98b4a1c031e45020a998d0c58f20aad6caa61a7050872fc8a8489243",
+      "base64": "BAAAAEdFVCAvZ2V0X25vX2hlYWRlcnNfbm9fYm9keS93b3JsZCBIVFRQLzEuMQ0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/sample.md",
+            "sha256": "385a56ab78354efaab2ee752e90251a86565ebf988e2cf4e144cf302e0809c73"
+          }
+        ],
+        "derivation": "HTTP example 6 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-23-request-connection-06.http": {
+      "sha256": "3e07212831746c63dd4b064d55f5d03f4c34ebd9d9eee47896253dbf02986c96",
+      "base64": "BAAAAFBVVCAvdXJsIEhUVFAvMS4xDQpDb25uZWN0aW9uOiBrZWVwXHJhbGl2ZQ0KDQoNCg==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/request/connection.md",
+            "sha256": "5d8711f1974be9ef20fe107ea5cfbad177cd65ae35f46a79fb1f1b89e1442d61"
+          }
+        ],
+        "derivation": "HTTP example 6 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    },
+    "seed-24-response-sample-06.http": {
+      "sha256": "11fc90e258511c1fcb43faab1f0f4fe8442d1bfafd8be170f3313cb73e5a8811",
+      "base64": "AgAAAEhUVFAvMS4xIDMwMSBNb3ZlZCBQZXJtYW5lbnRseQ0KTG9jYXRpb246IGh0dHA6Ly93d3cuZ29vZ2xlLmNvbS8NCkNvbnRlbnQtVHlwZTogdGV4dC9odG1sOyBjaGFyc2V0PVVURi04DQpEYXRlOiBTdW4sIDI2IEFwciAyMDA5IDExOjExOjQ5IEdNVA0KRXhwaXJlczogVHVlLCAyNiBNYXkgMjAwOSAxMToxMTo0OSBHTVQNClgtJFByb3RvdHlwZUJJLVZlcnNpb246IDEuNi4wLjMNCkNhY2hlLUNvbnRyb2w6IHB1YmxpYywgbWF4LWFnZT0yNTkyMDAwDQpTZXJ2ZXI6IGd3cw0KQ29udGVudC1MZW5ndGg6ICAyMTkgIA0KDQo8SFRNTD48SEVBRD48bWV0YSBodHRwLWVxdWl2PWNvbnRlbnQtdHlwZSBjb250ZW50PXRleHQvaHRtbDtjaGFyc2V0PXV0Zi04PlxuXA0KPFRJVExFPjMwMSBNb3ZlZDwvVElUTEU+PC9IRUFEPjxCT0RZPlxuXA0KPEgxPjMwMSBNb3ZlZDwvSDE+XG5cDQpUaGUgZG9jdW1lbnQgaGFzIG1vdmVkXG5cDQo8QSBIUkVGPSJodHRwOi8vd3d3Lmdvb2dsZS5jb20vIj5oZXJlPC9BPi4NCjwvQk9EWT48L0hUTUw+DQo=",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "llhttp-git-tag/test/response/sample.md",
+            "sha256": "be1f22a4f6f4fcda3f8db6a89fbf833d8af1d2e09cde3fa8d6c255cb243e72c4"
+          }
+        ],
+        "derivation": "HTTP example 6 from the Markdown file, with CRLF and a four-byte fuzz-target settings prefix."
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-request-method-01.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-01-request-method-01.http"
+      ],
+      "inputs": {
+        "seed-01-request-method-01.http": "f6f7432ffbe6adaf5c45f5d2c0d87170ed5bb9cd974560660f243aa833546459"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-02-request-sample-01.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-02-request-sample-01.http"
+      ],
+      "inputs": {
+        "seed-02-request-sample-01.http": "43638f4716fcd1fb031226094c55dfe413eaadb7c23a424b4bc80f750e018dab"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-03-request-connection-01.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-03-request-connection-01.http"
+      ],
+      "inputs": {
+        "seed-03-request-connection-01.http": "da01354aea97349c84241dcb2f89e5f863a55f9e7f9338fead0e114ed13a8089"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-04-response-sample-01.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-04-response-sample-01.http"
+      ],
+      "inputs": {
+        "seed-04-response-sample-01.http": "9c5284571d5ceede7ded1d56ce669adbb3b0e10cb027ee37355f6041d019f200"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-05-request-method-02.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-05-request-method-02.http"
+      ],
+      "inputs": {
+        "seed-05-request-method-02.http": "fd0fb6d634053b158330a4c118a953047dfe13a29ca69bbe2bafb6f8b9cd294a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-06-request-sample-02.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-06-request-sample-02.http"
+      ],
+      "inputs": {
+        "seed-06-request-sample-02.http": "c6669ae92b2a59aa3f6ac6dc54371fc4f726e459ebb5a6be745ddfcfc601aeda"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-07-request-connection-02.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-07-request-connection-02.http"
+      ],
+      "inputs": {
+        "seed-07-request-connection-02.http": "90bfb95f4799b9f5d69aba38a4f18d80f4266453119daee6676fc08e515a5888"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-08-response-sample-02.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-08-response-sample-02.http"
+      ],
+      "inputs": {
+        "seed-08-response-sample-02.http": "999a6a0ce6138d7e2f4d6159c227ed9e8aa6a39ba7e4c1ed3495619fa84acee0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-09-request-method-03.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-09-request-method-03.http"
+      ],
+      "inputs": {
+        "seed-09-request-method-03.http": "dce7a9c2c6e174c46ae7df5b3654d5dc492e3a4292a9c36b210659ad6068982e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-10-request-sample-03.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-10-request-sample-03.http"
+      ],
+      "inputs": {
+        "seed-10-request-sample-03.http": "c8e1f2b201f1a44d5cfb6a946afc63e5a3f6c36b0b42c9f3493f2246cbb7f8a9"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-11-request-connection-03.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-11-request-connection-03.http"
+      ],
+      "inputs": {
+        "seed-11-request-connection-03.http": "5ae6a5acbe249ec20f069487da3804535241f4d283aa75522959a2445e6b254c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-12-response-sample-03.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-12-response-sample-03.http"
+      ],
+      "inputs": {
+        "seed-12-response-sample-03.http": "eae6f39d07f2c68c88ee544c9acdf96957f54c1dcfd4b875ff58e08e96d13579"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-13-request-method-04.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-13-request-method-04.http"
+      ],
+      "inputs": {
+        "seed-13-request-method-04.http": "fb036cfbea3784b53218fc2b4d605fa8f75b33e8b386b1eaead3bf5a3d997c43"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-14-request-sample-04.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-14-request-sample-04.http"
+      ],
+      "inputs": {
+        "seed-14-request-sample-04.http": "567fbc6a9de8e31e822bec4f091db28086a16d4dfcadcb26c8b599bd2e4070c6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-15-request-connection-04.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-15-request-connection-04.http"
+      ],
+      "inputs": {
+        "seed-15-request-connection-04.http": "c6da7790c7a5539107ce7a26c295f0a987a679b4c9625e27d0830b43c6c55a4a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-16-response-sample-04.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-16-response-sample-04.http"
+      ],
+      "inputs": {
+        "seed-16-response-sample-04.http": "33ba201cb4b616de7ec7f618c798a13707d9091dcb7e08ff225b890d892739ef"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-17-request-method-05.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-17-request-method-05.http"
+      ],
+      "inputs": {
+        "seed-17-request-method-05.http": "05da2dab550c3d125d78a97a0effad7381ff9f48381d50b439b10ad9a40cd181"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-18-request-sample-05.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-18-request-sample-05.http"
+      ],
+      "inputs": {
+        "seed-18-request-sample-05.http": "e9d2616941a2e344a1d1d1b2528e866fc36b4fb2adf3091868b271c8cf20db0d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-19-request-connection-05.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-19-request-connection-05.http"
+      ],
+      "inputs": {
+        "seed-19-request-connection-05.http": "0624ea8927e47ac9a0931482936bbb6c31f96f08063674630c84eb303f663418"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-20-response-sample-05.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-20-response-sample-05.http"
+      ],
+      "inputs": {
+        "seed-20-response-sample-05.http": "3edae67c2a469af080b85758317714529566ad32b7c3dfa4aafbf34df08c3ecf"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-21-request-method-06.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-21-request-method-06.http"
+      ],
+      "inputs": {
+        "seed-21-request-method-06.http": "a69385a302efb337bc4bfce4b10f99c881e2526f4d27924e9974eb0c8cebaad1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-22-request-sample-06.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-22-request-sample-06.http"
+      ],
+      "inputs": {
+        "seed-22-request-sample-06.http": "c581a54a98b4a1c031e45020a998d0c58f20aad6caa61a7050872fc8a8489243"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-23-request-connection-06.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-23-request-connection-06.http"
+      ],
+      "inputs": {
+        "seed-23-request-connection-06.http": "3e07212831746c63dd4b064d55f5d03f4c34ebd9d9eee47896253dbf02986c96"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-24-response-sample-06.http",
+      "driver": "llhttp-parser-fuzz",
+      "argv": [
+        "@seed-24-response-sample-06.http"
+      ],
+      "inputs": {
+        "seed-24-response-sample-06.http": "11fc90e258511c1fcb43faab1f0f4fe8442d1bfafd8be170f3313cb73e5a8811"
+      },
+      "output_files": []
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "name": "quickjs",
+  "source": {
+    "url": "https://bellard.org/quickjs/quickjs-2026-06-04.tar.xz",
+    "version": "2026-06-04",
+    "tag": "2026-06-04",
+    "commit": "3d5e064e9dd67c70f7962836505a7fa067bf0a4e",
+    "sha256": "b376e839b322978313d929fd20663b11ba58b75df5a46c126dd19ea2fa70ad2a",
+    "archive": "quickjs.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-06-04",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://bellard.org/quickjs/",
+    "release_listing": "https://bellard.org/quickjs/"
+  },
+  "ubuntu": {
+    "package": "quickjs",
+    "version": "2021.03.27-1",
+    "component": "universe",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/universe/source/Sources.xz",
+    "source_index_sha256": "796c4253df46fe9d0b468c5b18259f8d5172bf6c8b3b17451ba98ffc1781f682",
+    "url": "https://launchpad.net/ubuntu/noble/+source/quickjs",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/q/quickjs/quickjs_2021.03.27-1.debian.tar.xz",
+      "archive_sha256": "ea2d40b618b9bb967fcb9aa9b34240f4766950e6b2666dc4d14fa50c0fcbca0c",
+      "rules_sha256": "7e27c0aae6cf0aa750de61058da88e990bc9d8cfc29e7c20b3979d91094067b1",
+      "version": "2021.03.27-1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all",
+        "include /usr/share/dpkg/buildflags.mk",
+        "export CFLAGS += $(CPPFLAGS)"
+      ]
+    }
+  },
+  "workload": "JavaScript source execution in an embedding process.",
+  "structures": [
+    "static"
+  ],
+  "static_reason": "The upstream Makefile builds the engine as libquickjs.a. Its shared example modules are plugins.",
+  "deviations": [
+    {
+      "setting": "Register the attribute-aware QuickJS fuzzer loader",
+      "classification": "a",
+      "reason": "The tag fuzzer passes its four-argument loader to the three-argument callback type, which Clang rejects. The driver helper now calls JS_SetModuleLoaderFunc2 as the same tag’s qjs does. The engine archive uses the upstream build."
+    }
+  ],
+  "drivers": {
+    "quickjs-fuzz-eval": {
+      "sources": [
+        "{work}/release-tag/fuzz/fuzz_eval.c",
+        "{work}/release-tag/fuzz/fuzz_common.c"
+      ],
+      "paths": {
+        "component": "{bin}/quickjs-fuzz-eval",
+        "static": "{bin}/quickjs-fuzz-eval"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-I{work}/release-tag",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/release-tag/fuzz/fuzz_eval.c",
+            "{work}/release-tag/fuzz/fuzz_common.c",
+            "{build}/libquickjs.so.0",
+            "-o",
+            "{bin}/quickjs-fuzz-eval"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-I{work}/release-tag",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/release-tag/fuzz/fuzz_eval.c",
+            "{work}/release-tag/fuzz/fuzz_common.c",
+            "{source}/libquickjs.a",
+            "-lm",
+            "-ldl",
+            "-pthread",
+            "-o",
+            "{bin}/quickjs-fuzz-eval"
+          ]
+        }
+      },
+      "reason": "Exact engine commit’s upstream eval target. Its helper registers the attribute-aware loader with the same API call as the release qjs. Seeds exercise the language without invoking worker APIs."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libquickjs.so.*",
+        "soname": "libquickjs.so.0",
+        "aliases": [
+          "libquickjs.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{source}/libquickjs.a"
+      }
+    ]
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/quickjs.json",
+      "sha256": "de754ba4388d27a3fc29e731bab49e029418fc4caa4bd2e7c49cbc5db9622e0a",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/quickjs-corpus.json",
+      "sha256": "2b7a1c9b1405aba2674833e2f48deb6d355aa80868bc883de1dca306139b4626"
+    }
+  },
+  "build": {
+    "system": "GNU Make",
+    "optimize_if_unset": false,
+    "configure": [],
+    "install": [],
+    "variables": {
+      "component": {}
+    },
+    "component": {
+      "build": [
+        {
+          "argv": [
+            "make",
+            "-j{jobs}",
+            "V=1",
+            "CC={cc}",
+            "AR={prefix}ar",
+            "libquickjs.a",
+            "-f",
+            "Makefile",
+            "-f",
+            "{work}/component.mk"
+          ],
+          "cwd": "{source}"
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-shared",
+            "-Wl,-soname,libquickjs.so.0",
+            "-Wl,--whole-archive",
+            "{source}/libquickjs.a",
+            "-Wl,--no-whole-archive",
+            "-lm",
+            "-ldl",
+            "-pthread",
+            "-o",
+            "{build}/libquickjs.so.0"
+          ]
+        }
+      ]
+    },
+    "static": {
+      "build": [
+        {
+          "argv": [
+            "make",
+            "-j{jobs}",
+            "V=1",
+            "CC={cc}",
+            "AR={prefix}ar",
+            "libquickjs.a"
+          ],
+          "cwd": "{source}"
+        }
+      ]
+    },
+    "driver": [
+      {
+        "argv": [
+          "sed",
+          "-i",
+          "s/JS_SetModuleLoaderFunc(rt, NULL, js_module_loader, NULL);/JS_SetModuleLoaderFunc2(rt, NULL, js_module_loader, js_module_check_attributes, NULL);/",
+          "{work}/release-tag/fuzz/fuzz_common.c"
+        ]
+      }
+    ]
+  },
+  "generated": {
+    "component.mk": "CFLAGS_OPT += -fPIC\n",
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "dependencies": {
+    "release-tag": {
+      "store": "releases",
+      "archive": "quickjs-tag.tar.gz",
+      "url": "https://codeload.github.com/bellard/quickjs/tar.gz/3d5e064e9dd67c70f7962836505a7fa067bf0a4e",
+      "sha256": "afccd11533e21a4e49af43e6909fc7236ed0b92f25e01e1061ceb0b47e15e05d",
+      "strip": 1
+    }
+  },
+  "default_build": {
+    "system": "GNU Make",
+    "product": "Engine archive",
+    "evidence": "Makefile builds libquickjs.a and qjs. The shared example files are loadable plug-ins."
+  }
+}

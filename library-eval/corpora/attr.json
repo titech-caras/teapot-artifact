@@ -1,0 +1,390 @@
+{
+  "fixtures": {
+    "attr-00.txt": {
+      "sha256": "097687855b01871ba19f20398484816bcf128bdae3620266688b8c76b406ca59",
+      "base64": "dXNlci5maXh0dXJlLTAw",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-01.txt": {
+      "sha256": "fc3643e1abbf810072a4a79fd05d69507c19f0db6520288cf2880b2d64646e69",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0wMQ==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-02.txt": {
+      "sha256": "c220c5eb032c9c540b378c6bf06c682f4c51ae86b38cbd8933ccb29e0d6e0f8b",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMDI=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-03.txt": {
+      "sha256": "5d787b787bf010f1d467580ab5a26ea6de1903a94424a3cdd6e4d7baa8984131",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTAz",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-04.txt": {
+      "sha256": "371bbc5ba332f96db898deb4756e2df9be51d96f587901faa88641910b1e4e5f",
+      "base64": "dXNlci5maXh0dXJlLTA0",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-05.txt": {
+      "sha256": "886e71612ac8fb1f6801a4d9b202e19a5d7c458e36d24ac9a28ba8c513bb42db",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0wNQ==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-06.txt": {
+      "sha256": "b918996633ec09f945fc4dda5483478a9a47681913ab66c33c8ba4a71b11f844",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMDY=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-07.txt": {
+      "sha256": "5caee64fb4a1536d5e73fc3f04e04e2efd757efe9c14138abccff45e08d802d6",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTA3",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-08.txt": {
+      "sha256": "2a18fe345f0c9293abcac8e5d86a168fc296c900266dbef5364e2b8d86202278",
+      "base64": "dXNlci5maXh0dXJlLTA4",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-09.txt": {
+      "sha256": "0bc2ad472bf0eaf8be8f9f9cb254e3f176e4a11923ec6a6d8068fc33c543172f",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0wOQ==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-10.txt": {
+      "sha256": "109f043300c523fa6c78686843c57b17bae33ae230ac5398505aedbd5138244b",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMTA=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-11.txt": {
+      "sha256": "9a5cf98ad2276f0f43587add0ee69f7a52a483ee494b9aebe3337ab4afff5d96",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTEx",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-12.txt": {
+      "sha256": "fe1c5c53b711bbe0ab84c8e61b963d574ea2e8d9cbbbc9619ff5218069f2f895",
+      "base64": "dXNlci5maXh0dXJlLTEy",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-13.txt": {
+      "sha256": "d9c540b4d1a59fe3f448bcdd2009b34e75d4d806d1978804d89850e757e42a25",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0xMw==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-14.txt": {
+      "sha256": "28fe90ed44ca75fc0adf5f4adff64af14467eaca6212b451d3c30df6fa78eb0b",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMTQ=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-15.txt": {
+      "sha256": "8e9de1070b28b7cc095b7b5b4970e2dfa8489991bfc2b286e92ff015b779867b",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTE1",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-16.txt": {
+      "sha256": "882f0dd92b238787a8a84afed4f3fd90c4d8488f4e92cba1ff1cc85a811ace66",
+      "base64": "dXNlci5maXh0dXJlLTE2",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-17.txt": {
+      "sha256": "2da45da25614447b1e3d5bed4d361c614adac6014c58a361482b2816fce4c992",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0xNw==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-18.txt": {
+      "sha256": "55c82ef4f72456e1d73cbffa051d8345b6c17cb6a4f2842fb74c3e932a7bc6c4",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMTg=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-19.txt": {
+      "sha256": "2fe7f577f9cf8adbc7c87b22553f05d3ce6c934b32b17a0a17141c48471bfd5a",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTE5",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-20.txt": {
+      "sha256": "31385d1cc0f44006c9cd1fce9f396fa17193d6126a277913954ab547efa46591",
+      "base64": "dXNlci5maXh0dXJlLTIw",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-21.txt": {
+      "sha256": "74801e7e4e7dd4c2b97579aba1ac6fed150c637d36211a9e173df81188d10687",
+      "base64": "c2VjdXJpdHkuZml4dHVyZS0yMQ==",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-22.txt": {
+      "sha256": "5f1116d1cf2f107182a9479fb2a5e9535b582a366ba52b793e0539b36b6846af",
+      "base64": "c3lzdGVtLmZpeHR1cmUtMjI=",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    },
+    "attr-23.txt": {
+      "sha256": "f2e4342b980e144ebcae5495c09533f3c00d5dfead74711a0d0a883d1b5d9126",
+      "base64": "dHJ1c3RlZC5maXh0dXJlLTIz",
+      "provenance": "Generated xattr name following Linux namespaces documented by the tagged source."
+    }
+  },
+  "items": [
+    {
+      "id": "attr-00.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-00.txt"
+      ],
+      "inputs": {
+        "attr-00.txt": "097687855b01871ba19f20398484816bcf128bdae3620266688b8c76b406ca59"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-01.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-01.txt"
+      ],
+      "inputs": {
+        "attr-01.txt": "fc3643e1abbf810072a4a79fd05d69507c19f0db6520288cf2880b2d64646e69"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-02.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-02.txt"
+      ],
+      "inputs": {
+        "attr-02.txt": "c220c5eb032c9c540b378c6bf06c682f4c51ae86b38cbd8933ccb29e0d6e0f8b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-03.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-03.txt"
+      ],
+      "inputs": {
+        "attr-03.txt": "5d787b787bf010f1d467580ab5a26ea6de1903a94424a3cdd6e4d7baa8984131"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-04.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-04.txt"
+      ],
+      "inputs": {
+        "attr-04.txt": "371bbc5ba332f96db898deb4756e2df9be51d96f587901faa88641910b1e4e5f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-05.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-05.txt"
+      ],
+      "inputs": {
+        "attr-05.txt": "886e71612ac8fb1f6801a4d9b202e19a5d7c458e36d24ac9a28ba8c513bb42db"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-06.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-06.txt"
+      ],
+      "inputs": {
+        "attr-06.txt": "b918996633ec09f945fc4dda5483478a9a47681913ab66c33c8ba4a71b11f844"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-07.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-07.txt"
+      ],
+      "inputs": {
+        "attr-07.txt": "5caee64fb4a1536d5e73fc3f04e04e2efd757efe9c14138abccff45e08d802d6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-08.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-08.txt"
+      ],
+      "inputs": {
+        "attr-08.txt": "2a18fe345f0c9293abcac8e5d86a168fc296c900266dbef5364e2b8d86202278"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-09.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-09.txt"
+      ],
+      "inputs": {
+        "attr-09.txt": "0bc2ad472bf0eaf8be8f9f9cb254e3f176e4a11923ec6a6d8068fc33c543172f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-10.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-10.txt"
+      ],
+      "inputs": {
+        "attr-10.txt": "109f043300c523fa6c78686843c57b17bae33ae230ac5398505aedbd5138244b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-11.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-11.txt"
+      ],
+      "inputs": {
+        "attr-11.txt": "9a5cf98ad2276f0f43587add0ee69f7a52a483ee494b9aebe3337ab4afff5d96"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-12.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-12.txt"
+      ],
+      "inputs": {
+        "attr-12.txt": "fe1c5c53b711bbe0ab84c8e61b963d574ea2e8d9cbbbc9619ff5218069f2f895"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-13.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-13.txt"
+      ],
+      "inputs": {
+        "attr-13.txt": "d9c540b4d1a59fe3f448bcdd2009b34e75d4d806d1978804d89850e757e42a25"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-14.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-14.txt"
+      ],
+      "inputs": {
+        "attr-14.txt": "28fe90ed44ca75fc0adf5f4adff64af14467eaca6212b451d3c30df6fa78eb0b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-15.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-15.txt"
+      ],
+      "inputs": {
+        "attr-15.txt": "8e9de1070b28b7cc095b7b5b4970e2dfa8489991bfc2b286e92ff015b779867b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-16.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-16.txt"
+      ],
+      "inputs": {
+        "attr-16.txt": "882f0dd92b238787a8a84afed4f3fd90c4d8488f4e92cba1ff1cc85a811ace66"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-17.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-17.txt"
+      ],
+      "inputs": {
+        "attr-17.txt": "2da45da25614447b1e3d5bed4d361c614adac6014c58a361482b2816fce4c992"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-18.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-18.txt"
+      ],
+      "inputs": {
+        "attr-18.txt": "55c82ef4f72456e1d73cbffa051d8345b6c17cb6a4f2842fb74c3e932a7bc6c4"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-19.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-19.txt"
+      ],
+      "inputs": {
+        "attr-19.txt": "2fe7f577f9cf8adbc7c87b22553f05d3ce6c934b32b17a0a17141c48471bfd5a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-20.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-20.txt"
+      ],
+      "inputs": {
+        "attr-20.txt": "31385d1cc0f44006c9cd1fce9f396fa17193d6126a277913954ab547efa46591"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-21.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-21.txt"
+      ],
+      "inputs": {
+        "attr-21.txt": "74801e7e4e7dd4c2b97579aba1ac6fed150c637d36211a9e173df81188d10687"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-22.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-22.txt"
+      ],
+      "inputs": {
+        "attr-22.txt": "5f1116d1cf2f107182a9479fb2a5e9535b582a366ba52b793e0539b36b6846af"
+      },
+      "output_files": []
+    },
+    {
+      "id": "attr-23.txt",
+      "driver": "attr-text",
+      "argv": [
+        "@attr-23.txt"
+      ],
+      "inputs": {
+        "attr-23.txt": "f2e4342b980e144ebcae5495c09533f3c00d5dfead74711a0d0a883d1b5d9126"
+      },
+      "output_files": []
+    }
+  ]
+}

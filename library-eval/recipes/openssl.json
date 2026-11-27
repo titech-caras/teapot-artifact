@@ -1,0 +1,211 @@
+{
+  "name": "openssl",
+  "source": {
+    "release_date": "2026-10-23",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://openssl-library.org/source/",
+    "release_listing": "https://openssl-library.org/source/",
+    "url": "https://github.com/openssl/openssl/releases/download/openssl-4.1.0/openssl-4.1.0.tar.gz",
+    "store": "releases",
+    "archive": "openssl-4.1.0.tar",
+    "strip": 1,
+    "sha256": "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
+    "tag": "openssl-4.1.0",
+    "version": "4.1.0",
+    "commit": "2f4e3a5fec05394068cfa7379890ab552483a8a6",
+    "supersedes": {
+      "version": "3.0.0 (vendored)",
+      "commit": "eddfd261a78affa0a9b47713d45d12e841a5984f",
+      "sha256": "60d298973685d40aed0057e3cf3157767a53e1b4b31da14c112b3a07f387a5c6"
+    }
+  },
+  "ubuntu": {
+    "package": "openssl",
+    "version": "3.0.13-0ubuntu3",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/openssl",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/o/openssl/openssl_3.0.13-0ubuntu3.debian.tar.xz",
+      "archive_sha256": "c7b179393d5f6d3c0f187b9aac4ed7b11f7df5d09fdeb5838775c96422e48fbf",
+      "rules_sha256": "13fe104174eb4249a08e1e8399bdf75fd7bbdf9d370104176887ed2bca4d47a8",
+      "version": "3.0.13-0ubuntu3",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all future=+lfs optimize=-lto"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "The upstream Linux configuration produces shared libraries. Evaluation uses the component and records the runtime-symbol-lookup policy.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "openssl-03/MANIFEST.json",
+        "sha256": "eeefea81a44b490a01492a8b6dc5827322961361d88d39d7e01d253349a54a7a"
+      }
+    ],
+    "expected_count": 20,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/openssl-03",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "release_oracle": {
+      "path": "oracles/openssl.json",
+      "sha256": "b8b55ecc4ae337f3f9382b4a5a812c217c22f4b2dad6a91da85a24d2cbec5787",
+      "scope": {
+        "source_sha256": "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
+        "isa": "x64",
+        "structure": "component"
+      },
+      "notes": "20 cases now require empty stdout and check the corpus diagnostic on stderr. Only the numeric value of the final timing line is canonicalized."
+    }
+  },
+  "deviations": [
+    {
+      "setting": "OpenSSL built with no-asm (Lin 11-23)",
+      "classification": "c",
+      "reason": "The assembly paths (x64 AVX-IFMA/SM4, AArch64 SVE, RV64 Zvk/unwind) cannot be rewritten by the frontend/Teapot; pure-C code paths."
+    },
+    {
+      "setting": "Runtime-symbol-lookup override",
+      "classification": "b",
+      "reason": "Record the established component policy for a future Teapot run."
+    },
+    {
+      "setting": "OpenSSL 4 server-test build inputs and SONAME",
+      "reason": "Use the same upstream server-test target and corpus. Its release build adds the upstream mfail helper and links the version 4 shared libraries.",
+      "classification": "a"
+    },
+    {
+      "setting": "Relink upstream server-test objects to the 4.1.0 DSOs",
+      "classification": "b",
+      "reason": "OpenSSL 4.1.0 links this target to archives by default. Replace those two linker inputs with the same-build shared libraries to retain the component structure."
+    }
+  ],
+  "build": {
+    "system": "OpenSSL Configure and GNU Make",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "perl",
+          "{source}/Configure",
+          "{openssl_target}",
+          "shared",
+          "no-asm",
+          "--prefix={install}"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "build_libs"
+        ],
+        "cwd": "{build}"
+      },
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "fuzz/server-test"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [],
+    "targets": {
+      "x64": "linux-x86_64",
+      "aarch64": "linux-aarch64",
+      "riscv64": "linux64-riscv64"
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libcrypto.so.*",
+        "soname": "libcrypto.so.4",
+        "aliases": [
+          "libcrypto.so"
+        ]
+      },
+      {
+        "path": "{build}/libssl.so.*",
+        "soname": "libssl.so.4",
+        "aliases": [
+          "libssl.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libcrypto.a"
+      },
+      {
+        "path": "{build}/libssl.a"
+      }
+    ]
+  },
+  "drivers": {
+    "server-test": {
+      "sources": [
+        "fuzz/server.c",
+        "fuzz/test-corpus.c",
+        "fuzz/fuzz_rand.c",
+        "test/mfail/mfail.c"
+      ],
+      "paths": {
+        "component": "{bin}/server-test"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "python3",
+            "{package}/relink.py",
+            "{work}/compiler.jsonl",
+            "server-test",
+            "{bin}/server-test",
+            "libssl.a",
+            "{build}/libssl.so.4",
+            "libcrypto.a",
+            "{build}/libcrypto.so.4"
+          ]
+        }
+      }
+    }
+  },
+  "default_build": {
+    "system": "Configure / GNU Make",
+    "product": "Shared",
+    "evidence": "Configure enables shared libraries on supported Linux targets unless the no-shared option is set."
+  },
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/include",
+        "pattern": "openssl/*.h",
+        "into": ""
+      },
+      {
+        "directory": "{build}/include",
+        "pattern": "openssl/*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "openssl": {
+        "libs": "-lssl -lcrypto",
+        "cflags": ""
+      }
+    }
+  }
+}

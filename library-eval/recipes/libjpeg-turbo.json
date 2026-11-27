@@ -1,0 +1,174 @@
+{
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DENABLE_SHARED=ON",
+          "-DENABLE_STATIC=OFF",
+          "-DWITH_SIMD={simd}",
+          "-DWITH_TURBOJPEG=OFF",
+          "-DWITH_TOOLS=OFF"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "jpeg"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [],
+    "isa_variables": {
+      "x64": {
+        "simd": "1"
+      },
+      "aarch64": {
+        "simd": "1"
+      },
+      "riscv64": {
+        "simd": "0"
+      }
+    }
+  },
+  "drivers": {
+    "jpeg-decode": {
+      "sources": [
+        "{source}/fuzz/decompress_libjpeg.cc"
+      ],
+      "paths": {
+        "component": "{bin}/jpeg-decode"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cxx}",
+            "-I{source}/src",
+            "-I{build}",
+            "-I{package}",
+            "{work}/fixture_main.cc",
+            "{source}/fuzz/decompress_libjpeg.cc",
+            "{build}/libjpeg.so",
+            "-o",
+            "{bin}/jpeg-decode"
+          ]
+        }
+      }
+    }
+  },
+  "generated": {
+    "fixture_main.cc": "#include \"fixture_main.h\"\n"
+  },
+  "component_dependencies": [],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/src",
+        "pattern": "j*.h",
+        "into": ""
+      },
+      {
+        "directory": "{build}",
+        "pattern": "jconfig.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libjpeg": {
+        "libs": "-ljpeg"
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libjpeg.so.62.*",
+        "soname": "libjpeg.so.62",
+        "aliases": [
+          "libjpeg.so"
+        ]
+      }
+    ],
+    "static": []
+  },
+  "name": "libjpeg-turbo",
+  "source": {
+    "store": "releases",
+    "archive": "libjpeg-turbo-closure.tar",
+    "strip": 1,
+    "version": "3.2.1",
+    "tag": "3.2.1",
+    "url": "https://codeload.github.com/libjpeg-turbo/libjpeg-turbo/tar.gz/refs/tags/3.2.1",
+    "release_url": "https://github.com/libjpeg-turbo/libjpeg-turbo/releases/tag/3.2.1",
+    "release_date": "2026-10-27",
+    "release_checked_on": "2026-11-22",
+    "sha256": "6f5819c51649bce2571a23b1b0cd41eae2f57fc3f8908c7ec9e7047efb65ca13"
+  },
+  "ubuntu": {
+    "package": "libjpeg-turbo",
+    "version": "2.1.5-2ubuntu2"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the source dependency set.",
+  "default_build": {
+    "system": "CMake",
+    "product": "Shared",
+    "evidence": "Upstream shared-library target."
+  },
+  "deviations": [
+    {
+      "setting": "RV64 built with WITH_SIMD=0 (Lin 11-27)",
+      "classification": "c",
+      "reason": "Teapot's RV64 checkpoint and DIFT save and track no vector registers, so RISC-V vector SIMD code could corrupt rollback state. x64 and AArch64 keep upstream SIMD because Teapot supports both."
+    },
+    {
+      "setting": "-DWITH_TURBOJPEG=OFF",
+      "classification": "a",
+      "reason": "Evaluate the libjpeg ABI used by the WebP driver. The separate TurboJPEG target also builds its image-file utilities."
+    }
+  ],
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/libjpeg-turbo.json",
+      "sha256": "03848abc994a58378ae84ad1ccbf2314f87f2bf14ca3a84afd62ddb6ad7cd4f8",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/libjpeg-turbo-corpus.json",
+      "sha256": "6e3bd4d6a14398245f163b70cbdb53b335b4fc96b9462f6bca6a1e79c71760a3"
+    }
+  }
+}

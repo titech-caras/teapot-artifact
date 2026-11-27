@@ -1,0 +1,199 @@
+{
+  "source_sha256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1",
+  "structure": "component",
+  "corpus_sha256": "9388107cf4d4500c856aed2325a32cba8e3204726231d2b9ced7f818cb298485",
+  "cases": {
+    "seed-01-opus-profile-01.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "d87c0b115d18c0c1d168c82a2234e80b2e0a7964f927a71ff8440de6274ccbc2"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "9ca397aa3d2a268fac8ab118dd566361a44de805b5ff4d5013c4ca8ec2dfed46"
+    },
+    "seed-02-opus-profile-02.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "e573f562c35c48e128094c080261b456a12ff9d0ec437f01eab3b5a5e8314955"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "320c2316aacbfb659eb32de8043130acfb588c4a52b594ee0145e346e0560d86"
+    },
+    "seed-03-opus-profile-03.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "009200ce6c6cd4fe08086577e7a3bbcadcecab9d0026ec5962dac3ac11def1a8"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "144a6797aa85136d08b4a0930d0c296ecf0fa4a354b13f53396489c7c85a0fac"
+    },
+    "seed-04-opus-profile-04.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "6652d4c5fee440d6f91ed352311625fe6104aaa3cdc4bc44ee8630e9342f81f8"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "a6b2c9b0224fb51d84a51cf11007a3073702136e4c1d5cd2c094aa75a993f799"
+    },
+    "seed-05-opus-profile-05.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "1ad8128435d36ad9d2a03eeb6c8644e8f70fa90c2fd771369d1e13f4fff755f5"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f8984f068aa3e6f2f73265d90f2f9bd33deed2a622aadd4952fe669d378a652c"
+    },
+    "seed-06-opus-profile-06.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "79615aac57020f9fe871e71f14a24a0c6488d2d2a695e3a8214550c36dd22e5d"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "de79f33f6c09ad469719105c828ffc389bcc7298f83b4befac17a875027a44e7"
+    },
+    "seed-07-opus-profile-07.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "ed2ea7d5321b024402d10f614bc49181fcb420f7bfb18d555d41bb9a1754841a"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "381ae54f8d50cd68082d3701dac925ad14ee04833770a6fd9152d411b89c0ede"
+    },
+    "seed-08-opus-profile-08.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "7efc79c499d0216a65557ae54fcbcbfe535e19848513e4c1eb82cc8a55ae9c44"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ca84ee7f85bc3b19d93a34d146a59e2c3b05763e1c9d8b294a5b942d3b429211"
+    },
+    "seed-09-opus-profile-09.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "28ca83b1339089c5a9fc541a8d77ef5e3e30d7ea8964b4e5f3a2401d64f5eb5c"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "de79f33f6c09ad469719105c828ffc389bcc7298f83b4befac17a875027a44e7"
+    },
+    "seed-10-opus-profile-10.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "9b9aab3556366f81ed3c1100bf84cbc6ec71a45f5b01974299eeef474ea2aee1"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8d83318efe72b7d685130f09fd333e90fa63facf48b2e40e3a76b4d4655365bb"
+    },
+    "seed-11-opus-profile-11.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "e6a5078267c4e04c29343f17eba462c176218e80f0613e0144948d4215a91d10"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ca84ee7f85bc3b19d93a34d146a59e2c3b05763e1c9d8b294a5b942d3b429211"
+    },
+    "seed-12-opus-profile-12.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "b199dee8f5c0b89c26a89520781cd2786c2596e60d06fa2471aeed14dee8c992"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "de79f33f6c09ad469719105c828ffc389bcc7298f83b4befac17a875027a44e7"
+    },
+    "seed-13-opus-profile-13.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "ce9e3318ff81e7e0fb8961808e6b4f041a5b6cca2bf76542be28a99196ea2261"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "8d83318efe72b7d685130f09fd333e90fa63facf48b2e40e3a76b4d4655365bb"
+    },
+    "seed-14-opus-profile-14.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "07db5034a7e296ecfab17ac7bb71196141e99f6949c72c8dffc8a7e387989a4a"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "f8984f068aa3e6f2f73265d90f2f9bd33deed2a622aadd4952fe669d378a652c"
+    },
+    "seed-15-opus-profile-15.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "4607ac02f28d89a432e0c81bf506a576cdc02dc4dd2e90a95922e3229fd0520a"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "144a6797aa85136d08b4a0930d0c296ecf0fa4a354b13f53396489c7c85a0fac"
+    },
+    "seed-16-opus-profile-16.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "3d8d20de2996f860ecd830de256e24d427280038e457ae0d1126bf0970649acc"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "9ca397aa3d2a268fac8ab118dd566361a44de805b5ff4d5013c4ca8ec2dfed46"
+    },
+    "seed-17-opus-profile-17.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "2e0e0dddc9c4e7f38bb77f4cf13beb830249f8a76c9672d2dae1a49700f4c489"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "125beeacb87f3665446635c187642ad546d99864a73903f810656b79cc473691"
+    },
+    "seed-18-opus-profile-18.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "d4138eb379f6e00dab1adbd77d54d01f4ac9aafea73be9100c54c0b37a1a8cfb"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "b3acb67c7a582a250493d69a576045c5ca83fa2fb16ef4b1a8afbcbda728c264"
+    },
+    "seed-19-opus-profile-19.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "4a0582d58971a8ef8d64c36de1384fa50678b6fdef57bc0bf7b998291fd6a5cc"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "0c6cd091e39df952f476b3efc66e92df6f460f76fcd6a30fe5cc78d7bd2200ad"
+    },
+    "seed-20-opus-profile-20.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "1f6bc62553a861faedd1d3c2cef6d3aa0be01505af6a0d8f5ad1c78e5a76ec97"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "79fd09942616a0981f8c10dae48d89560d63e38761e5274664be001ec46b2af9"
+    },
+    "seed-21-opus-profile-21.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "703f6340106bb399b70dfd3f327f942ddb4981e248441fc3d5486d60d2a81b34"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "de79f33f6c09ad469719105c828ffc389bcc7298f83b4befac17a875027a44e7"
+    },
+    "seed-22-opus-profile-22.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "32ff04164f25a61dcc7fe7c56f43855c241ac2e3ade55df63d923d309eaf84e9"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "cf1fa33ea40fd39a73e2b4e1509d610c0348f5daff8444cda65fd2b7cfb8603c"
+    },
+    "seed-23-opus-profile-23.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "c52a6180cfa8e85c7085d88cbd54cfd470528f817f85c14a2b44558876e248d9"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "ca84ee7f85bc3b19d93a34d146a59e2c3b05763e1c9d8b294a5b942d3b429211"
+    },
+    "seed-24-opus-profile-24.opus-demo": {
+      "exit": 0,
+      "files": {
+        "seed.pcm": "1ff2b8e0c46d21c88cf1933c44b0cf6a808c64acac5912882a42f4379b015401"
+      },
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stderr_sha256": "de79f33f6c09ad469719105c828ffc389bcc7298f83b4befac17a875027a44e7"
+    }
+  }
+}

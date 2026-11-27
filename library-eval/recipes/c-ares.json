@@ -1,0 +1,173 @@
+{
+  "name": "c-ares",
+  "source": {
+    "url": "https://codeload.github.com/c-ares/c-ares/tar.gz/bc91829cce983a35ec01f5dbc05465858a3df469",
+    "version": "1.34.9",
+    "tag": "v1.34.9",
+    "commit": "bc91829cce983a35ec01f5dbc05465858a3df469",
+    "sha256": "35a5dea65375c6050695cbea5c670f13f215af13c06b9d3918b99ac7a8ea9fa7",
+    "archive": "c-ares.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-10-20",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/c-ares/c-ares/releases/tag/v1.34.9",
+    "release_listing": "https://github.com/c-ares/c-ares/releases"
+  },
+  "ubuntu": {
+    "package": "c-ares",
+    "version": "1.27.0-1.0ubuntu1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/c-ares",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/c/c-ares/c-ares_1.27.0-1.0ubuntu1.debian.tar.xz",
+      "archive_sha256": "74944cf8af6c7bcb26c8031f2771c90155e33159e7200cec3e91f025ab706bc0",
+      "rules_sha256": "4be6be58ad48645e51ed5e59ea163b0c6682b0c09c85667582c75983ff09f566",
+      "version": "1.27.0-1.0ubuntu1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all reproducible=+all",
+        "dh $@ --buildsystem=cmake+ninja"
+      ]
+    }
+  },
+  "workload": "DNS wire-format responses delivered to the resolver.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [],
+  "drivers": {
+    "cares-dns": {
+      "sources": [
+        "{source}/test/ares-test-fuzz.c"
+      ],
+      "paths": {
+        "component": "{bin}/cares-dns"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{source}/src/lib",
+            "-I{build}",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{source}/test/ares-test-fuzz.c",
+            "{build}/lib/libcares.so",
+            "-o",
+            "{bin}/cares-dns"
+          ]
+        }
+      },
+      "reason": "Keep the in-tree DNS response target because the release ships its matching response corpus."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/lib/libcares.so.*",
+        "soname": "libcares.so.2",
+        "aliases": [
+          "libcares.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/lib/libcares.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "a.dns": {
+      "sha256": "91ee7ccd85d153f0147a8c0061eae0a05c6e9d4d88d5cf2a75d2b5a9884f3e72",
+      "base64": "EjSBgAABAAEAAAAAB2V4YW1wbGUDb3JnAAABAAHADAABAAEAAAA8AATAAAIB"
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 25,
+    "items": [
+      {
+        "id": "a-response",
+        "driver": "cares-dns",
+        "argv": [
+          "@a.dns"
+        ],
+        "inputs": {
+          "a.dns": "91ee7ccd85d153f0147a8c0061eae0a05c6e9d4d88d5cf2a75d2b5a9884f3e72"
+        },
+        "oracle": {
+          "exit": 0
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/c-ares.json",
+      "sha256": "4ada6e2abb55f961200609a25389e4447d99557dd35d6259d222ffd940b48960",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/c-ares-corpus.json",
+      "sha256": "87e9e3e6ded0369aa10da48d1ae5789fec4fec6e8b6b984dc148c38a5056345a"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DCARES_SHARED=ON",
+          "-DCARES_STATIC=OFF",
+          "-DCARES_BUILD_TOOLS=OFF",
+          "-DCARES_BUILD_TESTS=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "c-ares"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "configure.ac initializes Libtool and src/lib/Makefile.am installs libcares.la. CMake also defaults CARES_SHARED to ON."
+  }
+}

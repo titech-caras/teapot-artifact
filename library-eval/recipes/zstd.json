@@ -1,0 +1,168 @@
+{
+  "name": "zstd",
+  "source": {
+    "release_date": "2025-02-19",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/meta/zstd/releases/tag/v1.5.7",
+    "release_listing": "https://github.com/meta/zstd/releases",
+    "url": "https://github.com/meta/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+    "store": "releases",
+    "archive": "zstd-1.5.7.tar",
+    "strip": 1,
+    "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+    "tag": "v1.5.7",
+    "version": "1.5.7",
+    "commit": "f8745da6ff1ad1e7bab384bd1f9d742439278e99",
+    "supersedes": {
+      "version": "1.6.0 (development commit)",
+      "commit": "01b7154f1172432f8abe9b3bb9909e14a1176b7d",
+      "sha256": "1b338970d813ac23053f3c017f4391be88e705571489916f5d26a917db04088f"
+    }
+  },
+  "ubuntu": {
+    "package": "libzstd",
+    "version": "1.5.5+dfsg2-2build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libzstd",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libz/libzstd/libzstd_1.5.5+dfsg2-2build1.debian.tar.xz",
+      "archive_sha256": "066892bfe12739ba832dc0c8dbd5e357af79151f6596c224366ed68a8f1a60f4",
+      "rules_sha256": "e2f5e720bd95602fb65f56b351653f27514da90df031bc73dcfe5c4c14a4613d",
+      "version": "1.5.5+dfsg2-2build1",
+      "settings": [
+        "include /usr/share/dpkg/default.mk",
+        "export DEB_BUILD_MAINT_OPTIONS=hardening=+all",
+        "--buildsystem=cmake \\",
+        "--sourcedir=$(CURDIR)/build/cmake",
+        "--buildsystem=cmake \\",
+        "--sourcedir=$(CURDIR)/build/cmake \\"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "zstd-03/MANIFEST.json",
+        "sha256": "e01b0271ab332dbf701305ee5c6d6fd95023a6871a4778bc2e6007a475698d45"
+      }
+    ],
+    "expected_count": 76,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/zstd-03",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger."
+  },
+  "deviations": [
+    {
+      "setting": "Architecture-selected decoder assembly",
+      "classification": "c",
+      "reason": "Keep upstream ISA detection and assembly defaults."
+    },
+    {
+      "setting": "--no-asyncio and --single-thread on compression cases",
+      "classification": "b",
+      "reason": "Keeps each accepted case on its single-threaded path."
+    }
+  ],
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}/build/cmake",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DZSTD_PROGRAMS_LINK_SHARED={shared}",
+          "-DZSTD_BUILD_SHARED={shared}",
+          "-DZSTD_BUILD_STATIC={static}"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "zstd"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/lib/libzstd.so.*",
+        "soname": "libzstd.so.1",
+        "aliases": [
+          "libzstd.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/lib/libzstd.a"
+      }
+    ]
+  },
+  "drivers": {
+    "zstd": {
+      "sources": [
+        "programs/zstdcli.c",
+        "upstream zstd target and weak callbacks"
+      ],
+      "paths": {
+        "component": "{build}/programs/zstd",
+        "static": "{build}/programs/zstd"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "default_build": {
+    "system": "GNU Make",
+    "product": "Shared",
+    "evidence": "Makefile defaults to lib-release, which builds the shared libzstd from lib/Makefile."
+  },
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/lib",
+        "pattern": "zstd*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libzstd": {
+        "libs": "-lzstd",
+        "cflags": ""
+      }
+    }
+  }
+}

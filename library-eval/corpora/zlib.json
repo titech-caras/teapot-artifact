@@ -1,0 +1,390 @@
+{
+  "fixtures": {
+    "zlib-00.input": {
+      "sha256": "198e1783148d8336811d55b2d3eae26e73e4ea2e7b734abde187c9775f21546e",
+      "base64": "eJzjUkADABG7Ags=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 0 with length 17, repeated 1 times."
+    },
+    "zlib-01.input": {
+      "sha256": "5b2979e6482a605c79fc9ce7517d44b83b8afefe024be44ac490310dd5f749dd",
+      "base64": "eJxLzEtP9clPV0jLzElVSMsvUqhKxBABAPKoDP0=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 19 with length 18, repeated 2 times."
+    },
+    "zlib-02.input": {
+      "sha256": "86d1d51e28c2f7d1e808af35b9d717d121bf3cd0ab06e04b95f288bea28f1bea",
+      "base64": "eJzLTOLics5IzEtPLVbIzFMw1DNRyCRKCADeFBAn",
+      "provenance": "Compressed tagged ChangeLog byte slice at 38 with length 19, repeated 3 times."
+    },
+    "zlib-03.input": {
+      "sha256": "b4412e19b3885e63134f071a776295d6ff43f24bcf042091201e44d60b08e588",
+      "base64": "eJzTMFHwyy9TMDIwMtPk0lVwzkjMSwcAMDUE+w==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 57 with length 20, repeated 1 times."
+    },
+    "zlib-04.input": {
+      "sha256": "f82ec1e08353e3e02c9032f7c61123560d2b1ac5ffd593fa376a445d7e129924",
+      "base64": "eJxLT1Vw9k3MTlXIyUwqSiyqVMhLzE1NxyYIADxADwc=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 76 with length 21, repeated 2 times."
+    },
+    "zlib-05.input": {
+      "sha256": "a08c0f558cad16dfffd8d15bd505c0e9480bf93bfb5579584ebece11b01f8ea0",
+      "base64": "eJzLTS1WyM9T8A0Oc+bSVQhKLSktylOoyiVBFADB0hUl",
+      "provenance": "Compressed tagged ChangeLog byte slice at 95 with length 22, repeated 3 times."
+    },
+    "zlib-06.input": {
+      "sha256": "d274b7a22f5b9ac9a71d6d4bdeeb34eb1adbe095e35d67780a327b3782bf1539",
+      "base64": "eJzLU6iKz09Liy9RSElNSyzNKVEoyVfIyQcAZd4IeQ==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 114 with length 23, repeated 1 times."
+    },
+    "zlib-07.input": {
+      "sha256": "0066b76eb0554ddc509314b59cc82beaab7a54f45fd63c7636d8e3f845a5c944",
+      "base64": "eJzLV8jJz0tXSMsvUijILypJTMrMySyp5NLNxyEOAKzNEWE=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 133 with length 24, repeated 2 times."
+    },
+    "zlib-08.input": {
+      "sha256": "7ae822d248878534adc2b3bd45175b940d80f0ab1c9b351d6162867cf92a95ef",
+      "base64": "eJzLLKnk0lVwS8zMUUivyi9IzdPQVCjPLMlQyCRZAgChlxh8",
+      "provenance": "Compressed tagged ChangeLog byte slice at 152 with length 25, repeated 3 times."
+    },
+    "zlib-09.input": {
+      "sha256": "e300a57f9d2937ec47e6e9c0d5cf254c39e1da30c3304fcf40748aac40d5fb57",
+      "base64": "eJxTKM8syVBQqlBSyExT8I93jXD2UcjLL1FILAMAacsICg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 171 with length 26, repeated 1 times."
+    },
+    "zlib-10.input": {
+      "sha256": "54c485e1960b64794fe3888af6679fbff34cba2cace41acfad625fd01a38d7ba",
+      "base64": "eJxTyMsvUUgsS8zMSUzKSeXSVXBJzcksSy1SSMxRwC0FAPw8EoM=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 190 with length 27, repeated 2 times."
+    },
+    "zlib-11.input": {
+      "sha256": "f9609f748cba8439712fef3f185325a5b5042cb58a40dc5cfc1eac53fbb94c71",
+      "base64": "eJzLySxLLVJIzMlRSK/KLFBISSxJVEhKTcsvSlUoyiFTDgAb9B6d",
+      "provenance": "Compressed tagged ChangeLog byte slice at 209 with length 28, repeated 3 times."
+    },
+    "zlib-12.input": {
+      "sha256": "9f8dd90e7aa221e8e54d1415355d993fa25f81492f6525a9638aa2be4e258259",
+      "base64": "eJxTSEpNyy9KVShKLcgvKsnMS1dILSrKL+LSVXDLrAAAnwIKVg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 228 with length 29, repeated 1 times."
+    },
+    "zlib-13.input": {
+      "sha256": "456ae10c65ca5afa478d3a70be7ec01a79df54bb7ce06b7b9a0d739ceb474b62",
+      "base64": "eJwrKsov4tJVcMusUEivKi/KLEnV0FRIKk1LSy1SyC8rwisLAHN+FL8=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 247 with length 30, repeated 2 times."
+    },
+    "zlib-14.input": {
+      "sha256": "5e5431cf01f9113ef264f3b720fc9f4805127f346be9b97a6d3cfa636ae89d01",
+      "base64": "eJzTVEgqTUtLLVLIL0stSsvJL1fQcA5z1TUyMDLTtTA10KRIGgBE/hu7",
+      "provenance": "Compressed tagged ChangeLog byte slice at 266 with length 31, repeated 3 times."
+    },
+    "zlib-15.input": {
+      "sha256": "7be7df8164e01f06cf6084caa16652bc466fb443476761b7ccb7cb2eca1945d7",
+      "base64": "eJxzDnPVNTIwMtO1MDWwNNTk0lVwy6xQyMxLy0ksSXVPLQEAfYII1A==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 285 with length 32, repeated 1 times."
+    },
+    "zlib-16.input": {
+      "sha256": "dd9705f9aa26521db3e36c957305b2f58e0d3358b3dbbf3104fa6c92364388ea",
+      "base64": "eJzLrFDIzEvLSSxJdU8tcclMLsnMz0ssqtTQVCgvyixJVSjIJKQAAD9RGI0=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 304 with length 33, repeated 2 times."
+    },
+    "zlib-17.input": {
+      "sha256": "d0f9ff24227c8d1b5dce25660fc3a12c3e5b5579433119f9a409776b0bc463fa",
+      "base64": "eJzLSyyq1NBUKC/KLElVKEgsLlFIKk1LSy1SyM9TyMwrS8zJzKOCCgBx0iU5",
+      "provenance": "Compressed tagged ChangeLog byte slice at 323 with length 34, repeated 3 times."
+    },
+    "zlib-18.input": {
+      "sha256": "db5f80ed7077493535ec41bcd7392aa3e7a36a1b07ffed8b6efe27059ddf6d4f",
+      "base64": "eJwrTUtLLVLIz1PIzCtLzMlMUSjPzEvJL1cozqxK5dJVcMusUAAA6cUMTg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 342 with length 35, repeated 1 times."
+    },
+    "zlib-19.input": {
+      "sha256": "925ac7da9bfc39cacd47a28f6dddff7b883a373fc156e948dd4d434c30f5eeb6",
+      "base64": "eJzLS8kvVyjOrErl0lVwy6xQKM/MA4mUF2WWpCrkl6UWFZXm5RGhBgC22RqL",
+      "provenance": "Compressed tagged ChangeLog byte slice at 361 with length 36, repeated 2 times."
+    },
+    "zlib-20.input": {
+      "sha256": "cf9e527ac4768c2f6a7992b9eecd6ab2495bd2a46d7e118798c7fef583093a0c",
+      "base64": "eJxLyS9XKC/KLElVyC9LLSoqzVNITCtJLVLIzEvLSSxJDa7MS9bQTKGaIgA1iCm8",
+      "provenance": "Compressed tagged ChangeLog byte slice at 380 with length 37, repeated 3 times."
+    },
+    "zlib-21.input": {
+      "sha256": "d822105effcd00096a49b45b1cb4f7ee5a752449cd009195a7f10489bbd2834b",
+      "base64": "eJxLK0ktUsjMS8tJLEkNrsxL1tDk0lVwy6xQKEpNTFFISk3LL0pVKAAAAyYNAA==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 399 with length 38, repeated 1 times."
+    },
+    "zlib-22.input": {
+      "sha256": "9e16a3b027681aea49ada569149d3b9a7c4e46d1dbe13348ba6621791fe448bd",
+      "base64": "eJzTVXDLrFAoSk1MUUhKTcsvSlUoKMovy0xJTVFISSxJVEhMK0ktUijSJU4ZACzqG30=",
+      "provenance": "Compressed tagged ChangeLog byte slice at 418 with length 39, repeated 2 times."
+    },
+    "zlib-23.input": {
+      "sha256": "349969bc6f98d2132a485ffef07e2ecf6916b11e806494dd945f58197091dc3f",
+      "base64": "eJwryi/LTElNUUhJLElUSEwrSS1SKEotSE0sAYpl5qXlABkBRZm5qUVUVgcAzDItyg==",
+      "provenance": "Compressed tagged ChangeLog byte slice at 437 with length 40, repeated 3 times."
+    }
+  },
+  "items": [
+    {
+      "id": "zlib-00.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-00.input"
+      ],
+      "inputs": {
+        "zlib-00.input": "198e1783148d8336811d55b2d3eae26e73e4ea2e7b734abde187c9775f21546e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-01.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-01.input"
+      ],
+      "inputs": {
+        "zlib-01.input": "5b2979e6482a605c79fc9ce7517d44b83b8afefe024be44ac490310dd5f749dd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-02.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-02.input"
+      ],
+      "inputs": {
+        "zlib-02.input": "86d1d51e28c2f7d1e808af35b9d717d121bf3cd0ab06e04b95f288bea28f1bea"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-03.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-03.input"
+      ],
+      "inputs": {
+        "zlib-03.input": "b4412e19b3885e63134f071a776295d6ff43f24bcf042091201e44d60b08e588"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-04.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-04.input"
+      ],
+      "inputs": {
+        "zlib-04.input": "f82ec1e08353e3e02c9032f7c61123560d2b1ac5ffd593fa376a445d7e129924"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-05.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-05.input"
+      ],
+      "inputs": {
+        "zlib-05.input": "a08c0f558cad16dfffd8d15bd505c0e9480bf93bfb5579584ebece11b01f8ea0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-06.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-06.input"
+      ],
+      "inputs": {
+        "zlib-06.input": "d274b7a22f5b9ac9a71d6d4bdeeb34eb1adbe095e35d67780a327b3782bf1539"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-07.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-07.input"
+      ],
+      "inputs": {
+        "zlib-07.input": "0066b76eb0554ddc509314b59cc82beaab7a54f45fd63c7636d8e3f845a5c944"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-08.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-08.input"
+      ],
+      "inputs": {
+        "zlib-08.input": "7ae822d248878534adc2b3bd45175b940d80f0ab1c9b351d6162867cf92a95ef"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-09.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-09.input"
+      ],
+      "inputs": {
+        "zlib-09.input": "e300a57f9d2937ec47e6e9c0d5cf254c39e1da30c3304fcf40748aac40d5fb57"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-10.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-10.input"
+      ],
+      "inputs": {
+        "zlib-10.input": "54c485e1960b64794fe3888af6679fbff34cba2cace41acfad625fd01a38d7ba"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-11.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-11.input"
+      ],
+      "inputs": {
+        "zlib-11.input": "f9609f748cba8439712fef3f185325a5b5042cb58a40dc5cfc1eac53fbb94c71"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-12.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-12.input"
+      ],
+      "inputs": {
+        "zlib-12.input": "9f8dd90e7aa221e8e54d1415355d993fa25f81492f6525a9638aa2be4e258259"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-13.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-13.input"
+      ],
+      "inputs": {
+        "zlib-13.input": "456ae10c65ca5afa478d3a70be7ec01a79df54bb7ce06b7b9a0d739ceb474b62"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-14.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-14.input"
+      ],
+      "inputs": {
+        "zlib-14.input": "5e5431cf01f9113ef264f3b720fc9f4805127f346be9b97a6d3cfa636ae89d01"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-15.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-15.input"
+      ],
+      "inputs": {
+        "zlib-15.input": "7be7df8164e01f06cf6084caa16652bc466fb443476761b7ccb7cb2eca1945d7"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-16.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-16.input"
+      ],
+      "inputs": {
+        "zlib-16.input": "dd9705f9aa26521db3e36c957305b2f58e0d3358b3dbbf3104fa6c92364388ea"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-17.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-17.input"
+      ],
+      "inputs": {
+        "zlib-17.input": "d0f9ff24227c8d1b5dce25660fc3a12c3e5b5579433119f9a409776b0bc463fa"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-18.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-18.input"
+      ],
+      "inputs": {
+        "zlib-18.input": "db5f80ed7077493535ec41bcd7392aa3e7a36a1b07ffed8b6efe27059ddf6d4f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-19.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-19.input"
+      ],
+      "inputs": {
+        "zlib-19.input": "925ac7da9bfc39cacd47a28f6dddff7b883a373fc156e948dd4d434c30f5eeb6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-20.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-20.input"
+      ],
+      "inputs": {
+        "zlib-20.input": "cf9e527ac4768c2f6a7992b9eecd6ab2495bd2a46d7e118798c7fef583093a0c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-21.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-21.input"
+      ],
+      "inputs": {
+        "zlib-21.input": "d822105effcd00096a49b45b1cb4f7ee5a752449cd009195a7f10489bbd2834b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-22.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-22.input"
+      ],
+      "inputs": {
+        "zlib-22.input": "9e16a3b027681aea49ada569149d3b9a7c4e46d1dbe13348ba6621791fe448bd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "zlib-23.input",
+      "driver": "zlib-inflate",
+      "argv": [
+        "@zlib-23.input"
+      ],
+      "inputs": {
+        "zlib-23.input": "349969bc6f98d2132a485ffef07e2ecf6916b11e806494dd945f58197091dc3f"
+      },
+      "output_files": []
+    }
+  ]
+}

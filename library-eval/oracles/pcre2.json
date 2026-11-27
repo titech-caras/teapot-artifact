@@ -1,0 +1,14 @@
+{
+  "cases": {
+    "pcre2test-testinput24": {
+      "sha256": {
+        "stdout": "8de76a701c937a80cd9b2bcb9fb086cda1878ff9753ee480ec6da3726f7221e4"
+      }
+    }
+  },
+  "scope": {
+    "isa": "x64",
+    "source_sha256": "53c156e1ba416a20da8e65395daa132da0d80e76910424caca3fcdae7831d384",
+    "structure": "component"
+  }
+}

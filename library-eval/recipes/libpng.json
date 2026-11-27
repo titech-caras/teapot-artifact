@@ -1,0 +1,199 @@
+{
+  "name": "libpng",
+  "source": {
+    "release_date": "2026-09-28",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://libpng.sourceforge.io/",
+    "release_listing": "https://libpng.sourceforge.io/",
+    "url": "https://codeload.github.com/pnggroup/libpng/tar.gz/cd952f49f95bb27154ae77dbb103032d95f6e580",
+    "store": "releases",
+    "archive": "libpng-1.6.59.tar",
+    "strip": 1,
+    "sha256": "ef1bccad2b2a58eb3c09e06ffe3b72b8604abda8b5011e4c4bb5391989040f26",
+    "tag": "v1.6.59",
+    "version": "1.6.59",
+    "commit": "cd952f49f95bb27154ae77dbb103032d95f6e580",
+    "supersedes": {
+      "version": "1.8.0git",
+      "commit": "964b4135949703b705fc760fc3fb546b86e5ab47",
+      "sha256": "74f1c3360dac24a95e86c3482d8cf7391571889fd2f0a2d79505f880ac44c6c4"
+    }
+  },
+  "ubuntu": {
+    "package": "libpng1.6",
+    "version": "1.6.43-5build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libpng1.6",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libp/libpng1.6/libpng1.6_1.6.43-5build1.debian.tar.xz",
+      "archive_sha256": "65f4b5c47f134f02d2fb7dd4d2d522d7e648ae4033ffbf4d97ed18fbdf6bf5b0",
+      "rules_sha256": "b6449b1e34193279ba3ff9bc811ca023bf76a3da1ab7f1f183f6a9362f0680ae",
+      "version": "1.6.43-5build1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS   := hardening=+all",
+        "export DEB_CFLAGS_MAINT_APPEND   := $(shell dpkg-buildflags --get CPPFLAGS)",
+        "export DEB_CXXFLAGS_MAINT_APPEND := $(shell dpkg-buildflags --get CPPFLAGS)",
+        "$(CC) $(CFLAGS) $(CPPFLAGS) -Wall -g -O2 -c -o pngtest.o pngtest.c",
+        "$(CC) $(CFLAGS) $(CPPFLAGS) $(LDFLAGS) -o pngtest-static -Wall -g -O2  pngtest.o .libs/libpng16.a -lz -lm"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "libpng-03/MANIFEST.json",
+        "sha256": "556c962f33a46f04a531da11bb040455f69a1c55db89c7f79e37fca3ac6f1ffa"
+      }
+    ],
+    "expected_count": 55,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/libpng-03",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "side_ledger": [
+      "roundtrip_outputs",
+      "roundtrip.png"
+    ],
+    "release_oracle": {
+      "path": "oracles/libpng.json",
+      "sha256": "95a29ced929e5ac9fe7bbd618574b690d8662b59f46ac64b461bbb9b3f472c82",
+      "scope": {
+        "source_sha256": "ef1bccad2b2a58eb3c09e06ffe3b72b8604abda8b5011e4c4bb5391989040f26",
+        "isa": "x64",
+        "structure": "component"
+      },
+      "notes": "55 stdout expectations include the zlib 1.4 banner. Only the two zlib version spellings changed from the previous 1.3.2.1-motley expectation; exit, stderr and round-trip PNG hashes are unchanged."
+    }
+  },
+  "deviations": [
+    {
+      "setting": "Architecture-selected intrinsics",
+      "classification": "c",
+      "reason": "Use the Autotools hardware defaults. Its x86 build leaves the Intel SSE2 filters disabled."
+    },
+    {
+      "setting": "Autoconf feenableexcept probe",
+      "reason": "Restore upstream discovery. This pngvalid-only probe still differs by target libc exposure and is outside the evaluated pngtest.",
+      "classification": "a"
+    }
+  ],
+  "dependencies": {},
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "{shared_switch}",
+          "{static_switch}"
+        ],
+        "cwd": "{build}",
+        "env": {}
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "pngtest"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [],
+    "variables": {
+      "component": {
+        "zlib_link": "libz.so"
+      },
+      "static": {
+        "zlib_link": "libz.a"
+      }
+    },
+    "static": {
+      "build": []
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/.libs/libpng16.so.*",
+        "soname": "libpng16.so.16",
+        "aliases": [
+          "libpng16.so",
+          "libpng.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/.libs/libpng16.a"
+      },
+      {
+        "path": "{work}/zinstall/lib/libz.a"
+      }
+    ]
+  },
+  "drivers": {
+    "pngtest": {
+      "sources": [
+        "pngtest.c"
+      ],
+      "paths": {
+        "component": "{build}/.libs/pngtest",
+        "static": "{build}/pngtest"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "configure.ac initializes Libtool and Makefile.am installs libpng16.la."
+  },
+  "component_dependencies": [
+    "zlib"
+  ],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}",
+        "pattern": "png.h",
+        "into": ""
+      },
+      {
+        "directory": "{source}",
+        "pattern": "pngconf.h",
+        "into": ""
+      },
+      {
+        "directory": "{build}",
+        "pattern": "pnglibconf.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libpng": {
+        "libs": "-lpng16",
+        "cflags": ""
+      },
+      "libpng16": {
+        "libs": "-lpng16",
+        "cflags": ""
+      }
+    }
+  }
+}

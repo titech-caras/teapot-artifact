@@ -1,0 +1,171 @@
+{
+  "name": "harfbuzz",
+  "source": {
+    "release_date": "2026-11-19",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/harfbuzz/harfbuzz/releases/tag/15.2.0",
+    "release_listing": "https://github.com/harfbuzz/harfbuzz/releases",
+    "store": "releases",
+    "archive": "harfbuzz-15.2.0.tar",
+    "strip": 1,
+    "sha256": "e427eb8c7ca5f0911dc008273b59257fa1bc718f00c296daf163b5c763f38d62",
+    "url": "https://codeload.github.com/harfbuzz/harfbuzz/tar.gz/ed51d202cfd0c29372d3ee056eb0dc715688a410",
+    "tag": "15.2.0",
+    "version": "15.2.0",
+    "commit": "ed51d202cfd0c29372d3ee056eb0dc715688a410",
+    "supersedes": {
+      "version": "15.1.0",
+      "commit": "3df40d9b98d6b32f0e4288d4ecfbb158ddb3a372",
+      "sha256": "ae2c028546880de8ac2a4616a3d437ecfc50140b31eace909aa61a29d0623cdd"
+    }
+  },
+  "ubuntu": {
+    "package": "harfbuzz",
+    "version": "8.3.0-2build2",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/harfbuzz",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/h/harfbuzz/harfbuzz_8.3.0-2build2.debian.tar.xz",
+      "archive_sha256": "cc8df8c8bf0301e1067c7a63a7f7384933935f13cdace4451aa3c8239fca40aa",
+      "rules_sha256": "572bf174a098ad81fbbb99f9eab7a665cab83e299e575f2e1e99c7300c07eba2",
+      "version": "8.3.0-2build2",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all",
+        "export DEB_LDFLAGS_MAINT_APPEND = -Wl,-O1 -Wl,-z,defs",
+        "dh_auto_configure --builddir build-main -- -Dauto_features=enabled -Dgraphite2=enabled",
+        "dh_auto_configure --builddir build-udeb -- -Dauto_features=enabled -Dgraphite2=disabled -Dchafa=disabled"
+      ]
+    }
+  },
+  "workload": "OpenType font data used by the text-shaping engine.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "-DHB_HAVE_FREETYPE=ON",
+      "reason": "Build the Ubuntu cycle direction, with the selected FreeType SDK.",
+      "classification": "a"
+    }
+  ],
+  "drivers": {
+    "hb-shape-fuzz": {
+      "sources": [
+        "{source}/test/fuzzing/hb-shape-fuzzer.cc"
+      ],
+      "paths": {
+        "component": "{bin}/hb-shape-fuzz"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cxx}",
+            "-std=c++17",
+            "-I{source}/src",
+            "-I{build}/src",
+            "-I{package}",
+            "{work}/fixture_main.cc",
+            "{source}/test/fuzzing/hb-shape-fuzzer.cc",
+            "{build}/libharfbuzz.so",
+            "-o",
+            "{bin}/hb-shape-fuzz"
+          ]
+        }
+      },
+      "reason": "In-tree shaping fuzz target and test helper. Its ordinary standalone mode leaves the fuzz allocator disabled."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libharfbuzz.so",
+        "soname": "libharfbuzz.so",
+        "aliases": [
+          "libharfbuzz.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libharfbuzz.a"
+      }
+    ]
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/harfbuzz.json",
+      "sha256": "cd3ace4f0565787a10340078f77085c8a0ea5e138dcfea50b6d9d9849050999c",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/harfbuzz-corpus.json",
+      "sha256": "0d57395468ce76e8b4485fde941562c774e80d5e17a6602bcc270b8842e5266d"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DHB_BUILD_SUBSET=OFF",
+          "-DHB_BUILD_RASTER=OFF",
+          "-DHB_BUILD_VECTOR=OFF",
+          "-DHB_BUILD_GPU=OFF",
+          "-DHB_HAVE_FREETYPE=ON"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "harfbuzz"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.cc": "#include \"fixture_main.h\"\n"
+  },
+  "default_build": {
+    "system": "Meson",
+    "product": "Shared",
+    "evidence": "src/meson.build declares library('harfbuzz') and does not override Meson’s shared-library default."
+  },
+  "component_dependencies": [
+    "freetype"
+  ]
+}

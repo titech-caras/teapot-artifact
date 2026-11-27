@@ -1,0 +1,105 @@
+{
+  "cases": {
+    "run-parser-anchors": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "2eb250180ebfddae15e808ba29b3f16178c9d5dc367c9f9984ce9e1aaf41c00b"
+      }
+    },
+    "run-parser-array": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "1316c2ff0568f0ebefb6d223464ea82d69af43ba566ad8c780f9467b118edc7a"
+      }
+    },
+    "run-parser-empty": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "4ba872660c74dee1b4dcc7299c92a5f4706198aaa5f9d96585645e3df4c95f58"
+      }
+    },
+    "run-parser-global-tag": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "f85b1e04e363deabf35e122f26c7832aa927bb798a3957d80ddd3b95f8b5846b"
+      }
+    },
+    "run-parser-invalid-utf8": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "46d90d281dd2dc8e5285868ad5d3040f36327e68fff412afa11d9d555da49c96"
+      }
+    },
+    "run-parser-json": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "7da33d7c610f62651f8fdc92061e0ee576c673672dcf272b8fb958ba0c02a5e3"
+      }
+    },
+    "run-parser-mapping": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "e02b4fa8b96bef9417fccd05a723600c8c65acacf1f1a568c689c5396e6313ae"
+      }
+    },
+    "run-parser-numbers": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "2049c713b3d42e35a282fec7e444762ed3d1fe5ec45168aeab0089b3b55f7d55"
+      }
+    },
+    "run-parser-strings": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "ba895298cf2b70515509cfb3ce1ac37b91e26fc98e0e4fe238bf6ea275cb11bf"
+      }
+    },
+    "run-parser-tags": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "cb9a804954b4b03239e3b0ee50b18d2fa55bc569fe1b75bc3679be91da68685c"
+      }
+    },
+    "run-parser-unicode-scalar": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "df00114f2f29d388557705c495ed93c4f3c2211c98cda8d06cc56a447c53f7f5"
+      }
+    },
+    "run-parser-yaml-version": {
+      "normalize": {
+        "stdout": "libyaml-parser-argv0"
+      },
+      "sha256": {
+        "stdout": "9db99a48af51248bf5dcd1e9f28ccd842e0a164f1d66679425701e0980de23e1"
+      }
+    }
+  },
+  "scope": {
+    "isa": "x64",
+    "source_sha256": "43b393a117bd4fe39812fddc94e3d654359a3ae05653dcf0110a1122d1747e61",
+    "structure": "component"
+  }
+}

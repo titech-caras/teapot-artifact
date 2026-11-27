@@ -1,0 +1,240 @@
+{
+  "name": "libyaml",
+  "source": {
+    "release_date": "2026-11-20",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/yaml/libyaml/releases/tag/0.2.6",
+    "release_listing": "https://github.com/yaml/libyaml/releases",
+    "url": "https://github.com/yaml/libyaml/releases/download/0.2.6/yaml-0.2.6.tar.gz",
+    "store": "releases",
+    "archive": "libyaml-0.2.6.tar",
+    "strip": 1,
+    "sha256": "43b393a117bd4fe39812fddc94e3d654359a3ae05653dcf0110a1122d1747e61",
+    "tag": "0.2.6",
+    "version": "0.2.6",
+    "commit": "fc96aa689026e314f2177e69a2903ef045aec571",
+    "supersedes": {
+      "version": "0.2.2 (vendored)",
+      "commit": "eddfd261a78affa0a9b47713d45d12e841a5984f",
+      "sha256": "586a5595949c4635a85f646889e011b90f2f7af31fa987a7d55ba3d32524a449"
+    }
+  },
+  "ubuntu": {
+    "package": "libyaml",
+    "version": "0.2.5-1build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libyaml",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/liby/libyaml/libyaml_0.2.5-1build1.debian.tar.xz",
+      "archive_sha256": "25900e2d8a63429002b4a9bdeb5994c7d890f5b330420dfaad821f8403763192",
+      "rules_sha256": "9980772db4220a972a10192ec9374af6c2b894a25a6b4376f5a65b044dc4ce46",
+      "version": "0.2.5-1build1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "yaml-02/MANIFEST.json",
+        "sha256": "c6e4e8e743b385c6abb46f957397b1759e5d12454808ca398a5cc34193417163"
+      },
+      {
+        "store": "accepted",
+        "path": "yaml-02/CASES-02.json",
+        "sha256": "f6bce1fc614141c73f94bf0e47a9a5f20946284105d52baed21125d74fb14aa6"
+      }
+    ],
+    "expected_count": 74,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/yaml-02",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "release_oracle": {
+      "path": "oracles/libyaml.json",
+      "sha256": "1aa8e12d1fb28abd1cdabb17f82a04d505dfca288926540b962fcbabd216a1ed",
+      "scope": {
+        "source_sha256": "43b393a117bd4fe39812fddc94e3d654359a3ae05653dcf0110a1122d1747e61",
+        "isa": "x64",
+        "structure": "component"
+      },
+      "notes": "12 run-parser stdout expectations include the new argv[0] parsing diagnostic. Only the absolute executable path in that line is canonicalized."
+    }
+  },
+  "deviations": [
+    {
+      "setting": "Upstream LibYAML SONAME",
+      "classification": "b",
+      "reason": "The official 0.2.6 release produces libyaml-0.so.1. Update the component metadata to match the built DSO."
+    }
+  ],
+  "build": {
+    "system": "Autotools with upstream release templates",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--host={target}",
+          "{shared_switch}",
+          "{static_switch}",
+          "--prefix={install}"
+        ],
+        "cwd": "{build}",
+        "env": {
+          "CPPFLAGS": "-I{source}"
+        }
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "-C",
+          "src",
+          "ACLOCAL=true",
+          "AUTOCONF=true",
+          "AUTOMAKE=true",
+          "AUTOHEADER=true"
+        ],
+        "cwd": "{build}"
+      },
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "-C",
+          "tests",
+          "ACLOCAL=true",
+          "AUTOCONF=true",
+          "AUTOMAKE=true",
+          "AUTOHEADER=true",
+          "test-version",
+          "test-reader",
+          "run-scanner",
+          "run-parser",
+          "run-loader",
+          "run-emitter",
+          "run-dumper",
+          "run-parser-test-suite"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": []
+  },
+  "drivers": {
+    "test-version": {
+      "sources": [
+        "tests/test-version.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/test-version",
+        "static": "{build}/tests/test-version"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "test-reader": {
+      "sources": [
+        "tests/test-reader.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/test-reader",
+        "static": "{build}/tests/test-reader"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-scanner": {
+      "sources": [
+        "tests/run-scanner.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-scanner",
+        "static": "{build}/tests/run-scanner"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-parser": {
+      "sources": [
+        "tests/run-parser.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-parser",
+        "static": "{build}/tests/run-parser"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-loader": {
+      "sources": [
+        "tests/run-loader.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-loader",
+        "static": "{build}/tests/run-loader"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-emitter": {
+      "sources": [
+        "tests/run-emitter.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-emitter",
+        "static": "{build}/tests/run-emitter"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-dumper": {
+      "sources": [
+        "tests/run-dumper.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-dumper",
+        "static": "{build}/tests/run-dumper"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    },
+    "run-parser-test-suite": {
+      "sources": [
+        "tests/run-parser-test-suite.c"
+      ],
+      "paths": {
+        "component": "{build}/tests/.libs/run-parser-test-suite",
+        "static": "{build}/tests/run-parser-test-suite"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/src/.libs/libyaml-0.so.*",
+        "soname": "libyaml-0.so.1",
+        "aliases": [
+          "libyaml.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/src/.libs/libyaml.a"
+      }
+    ]
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "configure.ac initializes Libtool and src/Makefile.am installs libyaml.la."
+  }
+}

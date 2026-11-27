@@ -1,0 +1,139 @@
+{
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "--enable-shared",
+          "--disable-static",
+          "--disable-nls"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "libacl.la"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [
+      {
+        "argv": [
+          "make",
+          "install-data-local"
+        ],
+        "cwd": "{build}"
+      }
+    ]
+  },
+  "drivers": {
+    "acl-text": {
+      "sources": [
+        "{work}/decode.c"
+      ],
+      "paths": {
+        "component": "{bin}/acl-text"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{install}/include",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/decode.c",
+            "{build}/.libs/libacl.so",
+            "-o",
+            "{bin}/acl-text"
+          ]
+        }
+      }
+    }
+  },
+  "generated": {
+    "decode.c": "#include <stdio.h>\n#include <sys/acl.h>\n\nint LLVMFuzzerTestOneInput(const unsigned char *input, size_t size)\n{\n    (void)size;\n    acl_t acl = acl_from_text((const char *)input);\n    if (!acl) {\n        puts(\"rejected\");\n        return 0;\n    }\n    puts(acl_valid(acl) == 0 ? \"valid\" : \"invalid\");\n    acl_free(acl);\n    return 0;\n}\n",
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "component_dependencies": [
+    "attr"
+  ],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{install}/include",
+        "pattern": "**/*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libacl": {
+        "libs": "-lacl"
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/.libs/libacl.so.1.*",
+        "soname": "libacl.so.1",
+        "aliases": [
+          "libacl.so"
+        ]
+      }
+    ],
+    "static": []
+  },
+  "name": "acl",
+  "source": {
+    "store": "releases",
+    "archive": "acl-closure.tar",
+    "strip": 1,
+    "version": "2.3.2",
+    "tag": "v2.3.2",
+    "url": "https://download.savannah.gnu.org/releases/acl/acl-2.3.2.tar.gz",
+    "release_url": "https://download.savannah.gnu.org/releases/acl/",
+    "release_date": "2024-01-24",
+    "release_checked_on": "2026-11-22",
+    "sha256": "5f2bdbad629707aa7d85c623f994aa8a1d2dec55a73de5205bac0bf6058a2f7c"
+  },
+  "ubuntu": {
+    "package": "acl",
+    "version": "2.3.2-1build1"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the source dependency set.",
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "Upstream shared-library target."
+  },
+  "deviations": [],
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/acl.json",
+      "sha256": "3fb43647c344db63c2c45b10970a4aaa52f33e275e6c45ea8d307bc543275de6",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/acl-corpus.json",
+      "sha256": "6f853e8dcbbad7471eb6085e9bc8fd30dc77123cfdb03834b2f95e8367bcecc5"
+    }
+  }
+}

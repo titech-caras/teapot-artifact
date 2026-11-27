@@ -1,0 +1,132 @@
+{
+  "build": {
+    "system": "GNU configure and Make",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--prefix={install}"
+        ],
+        "cwd": "{build}",
+        "env": {
+          "CHOST": "{target}"
+        }
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "libz.so.1.4"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": []
+  },
+  "drivers": {
+    "zlib-inflate": {
+      "sources": [
+        "{work}/decode.c"
+      ],
+      "paths": {
+        "component": "{bin}/zlib-inflate"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-I{build}",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/decode.c",
+            "{build}/libz.so.1.4",
+            "-o",
+            "{bin}/zlib-inflate"
+          ]
+        }
+      }
+    }
+  },
+  "generated": {
+    "decode.c": "#include <stdio.h>\n#include <zlib.h>\n\nint LLVMFuzzerTestOneInput(const unsigned char *input, size_t size)\n{\n    unsigned char decoded[65536];\n    unsigned long length = sizeof(decoded);\n    int result = uncompress(decoded, &length, input, size);\n    if (result != Z_OK)\n        return 1;\n    return fwrite(decoded, 1, length, stdout) != length;\n}\n",
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "component_dependencies": [],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}",
+        "pattern": "zlib.h",
+        "into": ""
+      },
+      {
+        "directory": "{build}",
+        "pattern": "zconf.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "zlib": {
+        "libs": "-lz"
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libz.so.1.4",
+        "soname": "libz.so.1",
+        "aliases": [
+          "libz.so"
+        ]
+      }
+    ],
+    "static": []
+  },
+  "name": "zlib",
+  "source": {
+    "store": "releases",
+    "archive": "zlib-closure.tar",
+    "strip": 1,
+    "version": "1.4",
+    "tag": "v1.4",
+    "url": "https://codeload.github.com/madler/zlib/tar.gz/refs/tags/v1.4",
+    "release_url": "https://www.zlib.net/",
+    "release_date": "2026-11-04",
+    "release_checked_on": "2026-11-22",
+    "sha256": "4331355048e286908260fdbeaa0b8cf75ceaf2907c75855a093a6487c7032aaa"
+  },
+  "ubuntu": {
+    "package": "zlib",
+    "version": "1:1.3.dfsg-3.1ubuntu2"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the source dependency set.",
+  "default_build": {
+    "system": "GNU configure and Make",
+    "product": "Shared",
+    "evidence": "Upstream shared-library target."
+  },
+  "deviations": [],
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/zlib.json",
+      "sha256": "ed22f58d8315cd13791433853da41fc83c5ff177564aff0770b58be00485fee3",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/zlib-corpus.json",
+      "sha256": "8ebdf912eb7b8f9662c5ac233cd8cd09eeb2525336e336e339c46c6a344d322c"
+    }
+  }
+}

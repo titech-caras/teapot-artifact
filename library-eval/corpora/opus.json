@@ -1,0 +1,702 @@
+{
+  "fixtures": {
+    "seed-01-opus-profile-01.opus-demo": {
+      "sha256": "9f0b33b5b4dd5d2b7e51eeba3a83995bed417799e8cd85ecbb5a7428f0d38e64",
+      "base64": "AAAAaQAAAADwtHIxIJvrnDyBl48FQhljdp3/aCTPaIOMgZL/M7dxgB3NDuy5nswbWM4G7IySykRsogVo8/JpvzCQJiPsGSOvDfxvrhTgQlJDx4avnV9qovXCVmT74O9IQgYGqY2XuNWl+mkC8rH68Zc=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 1, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-02-opus-profile-02.opus-demo": {
+      "sha256": "4f691f89ce362d65d5a2e1dcc63abe43f394ccf6312c19f3f2b3ad7623e3c9f1",
+      "base64": "AAAAgAAAAAB4goi6zJiPl2gyD80uj3P3P+Mt8Klib7DLU2DpfNa+8joAPnFFz5P2zc3D5b2tWGNfU27NmDU0aLcuVL952QbheUfrNiVpe1BWuBF0YgOyriqyDTpfP3dLC343xgG6muoN+paFk3PACT75NxPvk3CjWLS1wSq1VuCCh4KOaUc3QQ==",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 2, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-03-opus-profile-03.opus-demo": {
+      "sha256": "0f99d4b38f1318dd2945b7970d2c996a1165ca78918ab9a2330155420507076f",
+      "base64": "AAAAOgAAAADofjS0kGcMMk2RYEtuOEN2d6Fz1JKQv+prPLT3RA3wKgiTNmkP9dURxxJiv2rygwGIPD52+BCApL1y",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 3, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-04-opus-profile-04.opus-demo": {
+      "sha256": "fd0225763c4f2a302b426014cf0504d20ef6041ada630bcafd0c7721aefc57ad",
+      "base64": "AAAAbgAAAADwdJHv3/CKI2/v2LhsuoUUeL1O/SMIA/rYJH3w7YH/WWqShyvMlCpP7sGR1f11JHsDH2sv48+NMIoiLvzbUZu61Fphhcjqhor08Sq5bpTqicFSENW/NzYp5oVvUNYDhyiQrGwkiPcQ2ZCdoJJcqw==",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 4, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-05-opus-profile-05.opus-demo": {
+      "sha256": "15870c058ba35ab087e00e7fd0b4ead49dae1bce560c94eb6aea0db7ffa329cc",
+      "base64": "AAAAhAAAAAB4gXvLIHNura8WBwQS8TBNj9MMkTcKOHfwG8R2UI2MdmK3ieluGG6lpxHH6O/yzWHBt2fRZGlHyEiT8knGs72PcIzNUgco3k/KoiZLxabtG2qH4/srvSPhyNdGUht/RmBKCkpAgmzjY8aZYwPpAfl8XE/VeBpFOwnsiIceOEENi7EuU84=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 5, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-06-opus-profile-06.opus-demo": {
+      "sha256": "63ef874ee40f67874d800f42e300f2569034f10b7a88f0ee37792ef685902dd4",
+      "base64": "AAAAOQAAAADofr/kwK6Cy4gABbPAKyzfhnvzcFRsxs0shQ1QjgKIFQRKE0h/qVTUYkxXlnK/9H8vD525dj5KVPE=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 6, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-07-opus-profile-07.opus-demo": {
+      "sha256": "ced777ff0bec9ecaf2d06e1896793983e2f0c847383fcb11f785073a8513e6d5",
+      "base64": "AAAAagAAAADwnx1gar+SI2iEZVSc21c4KXuhnVBJ+tdNdzJ3smmELMIFSbC7wuUr1kiZB7yTngjTywzxlDTLTKvDCZQ8Q3pEzC+vwhX6u1eg8WdIpToLUjUFmRyYegY4PeXbR6P/n9H1eBsLciUqCUnd",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 7, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-08-opus-profile-08.opus-demo": {
+      "sha256": "34251ee45a8c86f55f6945ccdba75299b18d7e3f4e75a4546cfe636c5c26d9d9",
+      "base64": "AAAAggAAAAB4gxChqdfM8nGSJsZGnjBokATZd5itnotshnYSHxl2sJG42/W8xWRj9v4Alsce2Tq+fauklfi3OQYdZbfSiuLOwY0cCTR5P3y/Jc3ty7jtRAP77EA5Q0ZH/nQQZpGhAqkIV0qndkXv/W5o05EcpYHx/zZY3FQkCQVz25VrdoB3Hoiv",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 8, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-09-opus-profile-09.opus-demo": {
+      "sha256": "0788cb41362a2a0dab84d09ca3e59d9c74aa61af297d20355fe3e6a6898acd93",
+      "base64": "AAAAOQAAAADoddSWz5WB5vA5QzloVp0et3dVwT2f4sCMa3Qwo/NgVBeITSH+uqI44kxXlnK/9H8vD525oS3/PM4=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 9, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-10-opus-profile-10.opus-demo": {
+      "sha256": "f481ceed5039b59be98f4507ef6ade6368b9f7f71cda6634d0c1b998bcda2722",
+      "base64": "AAAAbAAAAADwn+0GIkeIl6X1HgNzo5QakLZk2p7iqQ8VI3pFAbLkWIIa8Gkrhr4eC6s44Sh+zNgKr367OQ5lXyW13OhsU+cOJ80+vzRDDXCUWB3PtWY783brUOODQVHaD/vSprbNX8cKEZKupEO1NfztzbU=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 10, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-11-opus-profile-11.opus-demo": {
+      "sha256": "353d9acf461cfd191db2475f57dfd9a15631a18c6f85a4a159534216e5305287",
+      "base64": "AAAAggAAAAB4gi4/OqGMs/eoc0qdBQHgNkjLcpR9XpMROBYJYR+0H1SUwP8ABoCK72Y7iQM9BcvKaIkYz4FCtOE9vZ8NV2JOuxKr5D97Tzb20mflFQ9TN/vNQLdEYi4x0MJOX1pHqRsRsE3gG6Y3SlzZUst9Q7CyOl6g2C6sVOFMKcPVi6lT4eju",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 11, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-12-opus-profile-12.opus-demo": {
+      "sha256": "cc19ab83dc82d67c0d5bd8a626cb4d2ea69ca627e0c744c185ccc23644d97602",
+      "base64": "AAAAOQAAAADoe4mW4KFPy2TGM7F/J0NtKp1HhyPoiXcHS+2tKRiMFQXiE0h/qVTUYkxXlnK/9H8vD525vy33GXY=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 12, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-13-opus-profile-13.opus-demo": {
+      "sha256": "309eb578a23f0aec13a1d30fb1842706e3f4b41132c6ddc2cd15df1a37293504",
+      "base64": "AAAAbAAAAADwnvvZmJHaWkvNnU+LVciRjNi8Vfs4HKKoNs9sqFnIrRpLOEmAd+rA6hLxMvQ0gXuydUIAa+PdSyzVc2iI/rOF8QhQO8wt51923yA1ehD+6UOFo061GmTrY///YbyNW2Ceik0woyPoVFsFMK8=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 13, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-14-opus-profile-14.opus-demo": {
+      "sha256": "1b69b4827be9f85916a090c3858275af2ab98e2810596f2749b55e4f94e40d3f",
+      "base64": "AAAAhAAAAAB4gxAwfPFlWtE+4d0SLw95oJZRRlL3hDJgN92FtrvtjCkHM6F6ko1CaqIyTZ4/pdIktgFCs5Ydskz8b8KYBockd3TgJQYA7VIOJQvojXIOJ4SWayzgRz1aeniKWfpLz1oH7OXE7rLIPvjRXyEcZJeG8PIufiui90rYpYZY6QUa/ayhTKk=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 14, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-15-opus-profile-15.opus-demo": {
+      "sha256": "b61e86eae131eb0471e8a022ac709d60b7eb4e49d60cf583721f69c9ca5d61ca",
+      "base64": "AAAAOgAAAADof2KXb3KEgKrLOyQIALPBe0qDYu+lMlvZApDjh8nQCoLwzbJFo3VEccSYttq8/9H8vD53fWGUJG8n",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 15, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-16-opus-profile-16.opus-demo": {
+      "sha256": "2cbde0f17013117f586e4e8e98dad40aa499977aba66ba03acc7f64874074c81",
+      "base64": "AAAAaQAAAADwn+xHK/yRMOp68iKHqci/TTDQ08OG30wAgSUJk+ogv5IGalDkGVRiCsS36k1HHvNFaFSNFcM0t7wF0a8uF6dRknNzRtldlPHohwjvFdUFypahroARozZXfPqsyUUbtzbFO3bAMdSTT6s=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 16, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-17-opus-profile-17.opus-demo": {
+      "sha256": "0c53d1ce8564b2f8bcf2d00fa85a76322ded3b4803936e62b36cc0836374d7bd",
+      "base64": "AAAAmwAAAAB4glrcV7qgTdVfYgUFs1T+k3ABKK7VRNa5Q2gaNhsAve+hxi8XLpRHMvVrUYsdpERyw6NtD4iotkHr/a2J452GdmFvchBVhHBFH+QH95JXkB4jJgKS0lqVPXV5VNcfBBGBii81+2TtF72qO3ZWjcb0dF5Kn7+/V4wLVT61dwDvwq6j0UYngnBOCcEtAX+9LIRCIRCHMSY6Kx0UrQ==",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 17, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-18-opus-profile-18.opus-demo": {
+      "sha256": "ea39289b5923af2f5464bcd7887bbcae3c39e3037ee136bddc18cdec38c46871",
+      "base64": "AAAAPAAAAADofsGHby8tk/VliusTQ4MXsmaAWoNv/hvMAVZo30GenIjZPnxIskWjdURxkGXtKZ//6P5eHztAEIDdpMo=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 18, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-19-opus-profile-19.opus-demo": {
+      "sha256": "57fef10672956b6f932d2a1c39a10341b8c9d29a965cb6f9aeef98738518de60",
+      "base64": "AAAAcQAAAADwn9fe11JR0AmA8sWx1Dc+OzDIKMntjAWs32mizUv9e5sxdhW5PsQaPXR4fRHzFXoDu7+9jfn9QmoHeFPKbDCKc7d3s90eZ4czrdfbgn2f7Oh7Lcta2JvgNO9gTR6Hs2RVncGWDNwlTa1KhHu8urT0hw==",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 19, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-20-opus-profile-20.opus-demo": {
+      "sha256": "7ebcbff6422905f0c3519f91da0acd1f281b487778f075686530ad9090ebd8a1",
+      "base64": "AAAAiwAAAAB4gVmuYDiHsaSZgz+ik6KNcZAABHSxt5eyEWNS4kHesyUk4JAY0mV83l9iUeTOyjkDdPQWPaqRkf8Lq+rs9QkbbFukoUG08E2JDjBgzOlxGyszDUKxw3dP9DFjkmXWZaAlaVdtWrDd5AA8/7sEJ9diR7B81JCurX4edFl8byriRVAGeOzetEyJDpyx",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 20, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-21-opus-profile-21.opus-demo": {
+      "sha256": "451c7e10a2e4de1e81900c4db0a2156a266e5588947fe1446a30b2e6bade6781",
+      "base64": "AAAAOQAAAADofx5GBBRrpQfL3NGJoW7D5xtCLxstUM2HrJS8mFYbKEPjFkq/q1A/4znhUfPK9p8vD52h9j5Yt/Y=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 21, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-22-opus-profile-22.opus-demo": {
+      "sha256": "ede55dc1b26391fc3d20cfffee385d1064bbefdd5a98b10766179bf3a3804da4",
+      "base64": "AAAAcAAAAADwfrrvv2enci0CqJbU7vvBcYxtpq/uuAlZxdyGsgisVEMZgcKpJ90KR5W1VxU+wCBz/ntElw1xH2ArDyp4TrhAqqISfZrQB6CgEdvlLaFNH1zW1o+UBjvQN2Jgun3cIzogfaqH5FCAHUIbz0BABqMw",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 22, 480 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-23-opus-profile-23.opus-demo": {
+      "sha256": "dd63eafaeffb25c4beba640c334da6d575321c932fe088b3ee7be2f6f189b9cf",
+      "base64": "AAAAggAAAAB4guFjUkX3CtOkpSKcZuqMEWoh+Y0I1/5a3msNVEylH9pADryRk56H1GWeZcoBxNmpRfB4S+kuHxq/hYiC4nACCOTlVAgj05FmHALzT1kbhtKBlaVEz4+ur2QPDgOdOVBB1XQ6f6D7FHef5r7iy1EzhP0uNk0lKLnOlMKWCODOG4eR",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 23, 960 samples. Upstream opus_demo big-endian packet layout."
+      }
+    },
+    "seed-24-opus-profile-24.opus-demo": {
+      "sha256": "6a172686a45b9a434e10cbb2affbe03c60d883bc0de94806f8e3ebc530eaf339",
+      "base64": "AAAAOQAAAADofsCVWS0kigh+0a9o42B5gW9b999ZviaeVOydcUraObmlmpLy6oedIMvbzFnhG4h5HoBFXuQiHUs=",
+      "provenance": {
+        "inputs": [
+          {
+            "source": "generated"
+          }
+        ],
+        "derivation": "Opus 1.6.1 GCC release encoder, 48 kHz mono integer sawtooth profile 24, 240 samples. Upstream opus_demo big-endian packet layout."
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-opus-profile-01.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-01-opus-profile-01.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-01-opus-profile-01.opus-demo": "9f0b33b5b4dd5d2b7e51eeba3a83995bed417799e8cd85ecbb5a7428f0d38e64"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-02-opus-profile-02.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-02-opus-profile-02.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-02-opus-profile-02.opus-demo": "4f691f89ce362d65d5a2e1dcc63abe43f394ccf6312c19f3f2b3ad7623e3c9f1"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-03-opus-profile-03.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-03-opus-profile-03.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-03-opus-profile-03.opus-demo": "0f99d4b38f1318dd2945b7970d2c996a1165ca78918ab9a2330155420507076f"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-04-opus-profile-04.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-04-opus-profile-04.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-04-opus-profile-04.opus-demo": "fd0225763c4f2a302b426014cf0504d20ef6041ada630bcafd0c7721aefc57ad"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-05-opus-profile-05.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-05-opus-profile-05.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-05-opus-profile-05.opus-demo": "15870c058ba35ab087e00e7fd0b4ead49dae1bce560c94eb6aea0db7ffa329cc"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-06-opus-profile-06.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-06-opus-profile-06.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-06-opus-profile-06.opus-demo": "63ef874ee40f67874d800f42e300f2569034f10b7a88f0ee37792ef685902dd4"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-07-opus-profile-07.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-07-opus-profile-07.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-07-opus-profile-07.opus-demo": "ced777ff0bec9ecaf2d06e1896793983e2f0c847383fcb11f785073a8513e6d5"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-08-opus-profile-08.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-08-opus-profile-08.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-08-opus-profile-08.opus-demo": "34251ee45a8c86f55f6945ccdba75299b18d7e3f4e75a4546cfe636c5c26d9d9"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-09-opus-profile-09.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-09-opus-profile-09.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-09-opus-profile-09.opus-demo": "0788cb41362a2a0dab84d09ca3e59d9c74aa61af297d20355fe3e6a6898acd93"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-10-opus-profile-10.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-10-opus-profile-10.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-10-opus-profile-10.opus-demo": "f481ceed5039b59be98f4507ef6ade6368b9f7f71cda6634d0c1b998bcda2722"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-11-opus-profile-11.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-11-opus-profile-11.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-11-opus-profile-11.opus-demo": "353d9acf461cfd191db2475f57dfd9a15631a18c6f85a4a159534216e5305287"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-12-opus-profile-12.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-12-opus-profile-12.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-12-opus-profile-12.opus-demo": "cc19ab83dc82d67c0d5bd8a626cb4d2ea69ca627e0c744c185ccc23644d97602"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-13-opus-profile-13.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-13-opus-profile-13.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-13-opus-profile-13.opus-demo": "309eb578a23f0aec13a1d30fb1842706e3f4b41132c6ddc2cd15df1a37293504"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-14-opus-profile-14.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-14-opus-profile-14.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-14-opus-profile-14.opus-demo": "1b69b4827be9f85916a090c3858275af2ab98e2810596f2749b55e4f94e40d3f"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-15-opus-profile-15.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-15-opus-profile-15.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-15-opus-profile-15.opus-demo": "b61e86eae131eb0471e8a022ac709d60b7eb4e49d60cf583721f69c9ca5d61ca"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-16-opus-profile-16.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-16-opus-profile-16.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-16-opus-profile-16.opus-demo": "2cbde0f17013117f586e4e8e98dad40aa499977aba66ba03acc7f64874074c81"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-17-opus-profile-17.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-17-opus-profile-17.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-17-opus-profile-17.opus-demo": "0c53d1ce8564b2f8bcf2d00fa85a76322ded3b4803936e62b36cc0836374d7bd"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-18-opus-profile-18.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-18-opus-profile-18.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-18-opus-profile-18.opus-demo": "ea39289b5923af2f5464bcd7887bbcae3c39e3037ee136bddc18cdec38c46871"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-19-opus-profile-19.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-19-opus-profile-19.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-19-opus-profile-19.opus-demo": "57fef10672956b6f932d2a1c39a10341b8c9d29a965cb6f9aeef98738518de60"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-20-opus-profile-20.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-20-opus-profile-20.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-20-opus-profile-20.opus-demo": "7ebcbff6422905f0c3519f91da0acd1f281b487778f075686530ad9090ebd8a1"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-21-opus-profile-21.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-21-opus-profile-21.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-21-opus-profile-21.opus-demo": "451c7e10a2e4de1e81900c4db0a2156a266e5588947fe1446a30b2e6bade6781"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-22-opus-profile-22.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-22-opus-profile-22.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-22-opus-profile-22.opus-demo": "ede55dc1b26391fc3d20cfffee385d1064bbefdd5a98b10766179bf3a3804da4"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-23-opus-profile-23.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-23-opus-profile-23.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-23-opus-profile-23.opus-demo": "dd63eafaeffb25c4beba640c334da6d575321c932fe088b3ee7be2f6f189b9cf"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    },
+    {
+      "id": "seed-24-opus-profile-24.opus-demo",
+      "driver": "opus_demo",
+      "argv": [
+        "-d",
+        "48000",
+        "1",
+        "@seed-24-opus-profile-24.opus-demo",
+        "seed.pcm"
+      ],
+      "inputs": {
+        "seed-24-opus-profile-24.opus-demo": "6a172686a45b9a434e10cbb2affbe03c60d883bc0de94806f8e3ebc530eaf339"
+      },
+      "output_files": [
+        "seed.pcm"
+      ]
+    }
+  ]
+}

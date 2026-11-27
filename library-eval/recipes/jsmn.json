@@ -1,0 +1,527 @@
+{
+  "name": "jsmn",
+  "source": {
+    "release_date": "2019-06-23",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/zserge/jsmn/releases/tag/v1.1.0",
+    "release_listing": "https://github.com/zserge/jsmn/releases",
+    "store": "releases",
+    "archive": "jsmn-1.1.0.tar",
+    "strip": 1,
+    "sha256": "7ac0d49baf12cf338e63c12a303a352b81dd024b4f0ed705af67ef37138b0b9f",
+    "url": "https://codeload.github.com/zserge/jsmn/tar.gz/fdcef3ebf886fa210d14956d3c068a653e76a24e",
+    "tag": "v1.1.0",
+    "version": "1.1.0",
+    "commit": "fdcef3ebf886fa210d14956d3c068a653e76a24e",
+    "supersedes": {
+      "version": "vendored jsmn (untagged)",
+      "commit": "6cd25017058d679745101898d37d448d362608ce",
+      "sha256": "490379e523110837223ab6a42eab24fbb935d97654d0b0d4dc560efd1abd467c"
+    }
+  },
+  "ubuntu": {
+    "package": "jsmn",
+    "version": "1.1.0-2",
+    "component": "universe",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/universe/source/Sources.xz",
+    "source_index_sha256": "796c4253df46fe9d0b468c5b18259f8d5172bf6c8b3b17451ba98ffc1781f682",
+    "url": "https://launchpad.net/ubuntu/noble/+source/jsmn",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/j/jsmn/jsmn_1.1.0-2.debian.tar.xz",
+      "archive_sha256": "bc3931e517bec106dd894e279c22453fd272de5ef00aacd9d488111ef11753f1",
+      "rules_sha256": "5f3fef8e81e80d29ceed89d3abd8fc02cf0eed6ccf74fc062174695d487fb256",
+      "version": "1.1.0-2",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all",
+        "export DEB_CFLAGS_MAINT_APPEND  = -Wall -pedantic",
+        "export DEB_LDFLAGS_MAINT_APPEND = -Wl,--as-needed"
+      ]
+    }
+  },
+  "structures": [
+    "static"
+  ],
+  "static_reason": "The upstream implementation is header-only. The static evaluation keeps all six accepted drivers and their macro variants.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "jsmn-02/MANIFEST.json",
+        "sha256": "8c837b6026dbb97faee79eef153df78e58d108250c1cad808268290508d662f6"
+      }
+    ],
+    "expected_count": 11,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/jsmn-02",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "library_variant": true
+  },
+  "deviations": [
+    {
+      "setting": "Implementation TU + JSMN_HEADER + four macro variants",
+      "classification": "a",
+      "reason": "The static build keeps the four accepted header macro variants and links each of the six drivers to its matching implementation."
+    }
+  ],
+  "generated": {
+    "implementation.c": "#include \"source/jsmn.h\"\n"
+  },
+  "build": {
+    "system": "Header-only split, compiler and ar",
+    "optimize_if_unset": true,
+    "configure": [],
+    "build": [
+      {
+        "argv": [
+          "mkdir",
+          "-p",
+          "{build}/default",
+          "{build}/strict",
+          "{build}/links",
+          "{build}/strict_links"
+        ]
+      }
+    ],
+    "install": [],
+    "component": {
+      "build": [
+        {
+          "argv": [
+            "{cc}",
+            "-fPIC",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/default/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-shared",
+            "-Wl,-soname,libjsmn.so",
+            "{build}/default/jsmn.o",
+            "-o",
+            "{build}/default/libjsmn.so"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-fPIC",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/strict/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-shared",
+            "-Wl,-soname,libjsmn.so",
+            "{build}/strict/jsmn.o",
+            "-o",
+            "{build}/strict/libjsmn.so"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_PARENT_LINKS=1",
+            "-fPIC",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/links/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-shared",
+            "-Wl,-soname,libjsmn.so",
+            "{build}/links/jsmn.o",
+            "-o",
+            "{build}/links/libjsmn.so"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_PARENT_LINKS=1",
+            "-fPIC",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/strict_links/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-shared",
+            "-Wl,-soname,libjsmn.so",
+            "{build}/strict_links/jsmn.o",
+            "-o",
+            "{build}/strict_links/libjsmn.so"
+          ]
+        }
+      ]
+    },
+    "static": {
+      "build": [
+        {
+          "argv": [
+            "{cc}",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/default/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{prefix}ar",
+            "rcs",
+            "{build}/default/libjsmn.a",
+            "{build}/default/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/strict/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{prefix}ar",
+            "rcs",
+            "{build}/strict/libjsmn.a",
+            "{build}/strict/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_PARENT_LINKS=1",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/links/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{prefix}ar",
+            "rcs",
+            "{build}/links/libjsmn.a",
+            "{build}/links/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_PARENT_LINKS=1",
+            "-I{work}",
+            "-c",
+            "{work}/implementation.c",
+            "-o",
+            "{build}/strict_links/jsmn.o"
+          ]
+        },
+        {
+          "argv": [
+            "{prefix}ar",
+            "rcs",
+            "{build}/strict_links/libjsmn.a",
+            "{build}/strict_links/jsmn.o"
+          ]
+        }
+      ]
+    }
+  },
+  "drivers": {
+    "test_default": {
+      "sources": [
+        "test/tests.c"
+      ],
+      "paths": {
+        "component": "{bin}/test_default",
+        "static": "{bin}/test_default"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/default/libjsmn.so",
+            "-o",
+            "{bin}/test_default"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/default/libjsmn.a",
+            "-o",
+            "{bin}/test_default"
+          ]
+        }
+      }
+    },
+    "simple_example": {
+      "sources": [
+        "example/simple.c"
+      ],
+      "paths": {
+        "component": "{bin}/simple_example",
+        "static": "{bin}/simple_example"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/example/simple.c",
+            "{build}/default/libjsmn.so",
+            "-o",
+            "{bin}/simple_example"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/example/simple.c",
+            "{build}/default/libjsmn.a",
+            "-o",
+            "{bin}/simple_example"
+          ]
+        }
+      }
+    },
+    "jsondump": {
+      "sources": [
+        "example/jsondump.c"
+      ],
+      "paths": {
+        "component": "{bin}/jsondump",
+        "static": "{bin}/jsondump"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/example/jsondump.c",
+            "{build}/default/libjsmn.so",
+            "-o",
+            "{bin}/jsondump"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/example/jsondump.c",
+            "{build}/default/libjsmn.a",
+            "-o",
+            "{bin}/jsondump"
+          ]
+        }
+      }
+    },
+    "test_strict": {
+      "sources": [
+        "test/tests.c"
+      ],
+      "paths": {
+        "component": "{bin}/test_strict",
+        "static": "{bin}/test_strict"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/strict/libjsmn.so",
+            "-o",
+            "{bin}/test_strict"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/strict/libjsmn.a",
+            "-o",
+            "{bin}/test_strict"
+          ]
+        }
+      }
+    },
+    "test_links": {
+      "sources": [
+        "test/tests.c"
+      ],
+      "paths": {
+        "component": "{bin}/test_links",
+        "static": "{bin}/test_links"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_PARENT_LINKS=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/links/libjsmn.so",
+            "-o",
+            "{bin}/test_links"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_PARENT_LINKS=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/links/libjsmn.a",
+            "-o",
+            "{bin}/test_links"
+          ]
+        }
+      }
+    },
+    "test_strict_links": {
+      "sources": [
+        "test/tests.c"
+      ],
+      "paths": {
+        "component": "{bin}/test_strict_links",
+        "static": "{bin}/test_strict_links"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_PARENT_LINKS=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/strict_links/libjsmn.so",
+            "-o",
+            "{bin}/test_strict_links"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-DJSMN_STRICT=1",
+            "-DJSMN_PARENT_LINKS=1",
+            "-DJSMN_HEADER",
+            "-I{work}",
+            "{source}/test/tests.c",
+            "{build}/strict_links/libjsmn.a",
+            "-o",
+            "{bin}/test_strict_links"
+          ]
+        }
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/default/libjsmn.so",
+        "soname": "libjsmn.so",
+        "aliases": [
+          "libjsmn.so"
+        ],
+        "directory": "lib/default"
+      },
+      {
+        "path": "{build}/strict/libjsmn.so",
+        "soname": "libjsmn.so",
+        "aliases": [
+          "libjsmn.so"
+        ],
+        "directory": "lib/strict"
+      },
+      {
+        "path": "{build}/links/libjsmn.so",
+        "soname": "libjsmn.so",
+        "aliases": [
+          "libjsmn.so"
+        ],
+        "directory": "lib/links"
+      },
+      {
+        "path": "{build}/strict_links/libjsmn.so",
+        "soname": "libjsmn.so",
+        "aliases": [
+          "libjsmn.so"
+        ],
+        "directory": "lib/strict_links"
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/default/libjsmn.a",
+        "directory": "lib/default"
+      },
+      {
+        "path": "{build}/strict/libjsmn.a",
+        "directory": "lib/strict"
+      },
+      {
+        "path": "{build}/links/libjsmn.a",
+        "directory": "lib/links"
+      },
+      {
+        "path": "{build}/strict_links/libjsmn.a",
+        "directory": "lib/strict_links"
+      }
+    ]
+  },
+  "default_build": {
+    "system": "Header only",
+    "product": "Header",
+    "evidence": "README.md documents including jsmn.h, with no upstream shared library."
+  }
+}

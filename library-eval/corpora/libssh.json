@@ -1,0 +1,402 @@
+{
+  "fixtures": {
+    "seed-01-id_rsa-cert.pub": {
+      "sha256": "c7ab67b9d983f131c96c049e9e970efd6b20229936f471f5ce8a33d9c09a1b84",
+      "source": "tests/keys/certauth/id_rsa-cert.pub"
+    },
+    "seed-02-id_rsa.pub": {
+      "sha256": "ec4ebc81c8a16a91c345c2186c51225c60d752e782339896725f2ed1cb805f88",
+      "source": "tests/keys/certauth/id_rsa.pub"
+    },
+    "seed-03-id_ecdsa.pub": {
+      "sha256": "db6a952f1b57b656ed01158002b9e918ab2d87d5a681a43d2deccbf56e679a07",
+      "source": "tests/keys/id_ecdsa.pub"
+    },
+    "seed-04-id_ecdsa_sk.pub": {
+      "sha256": "0559a8c44426ceb27fcd2f7fc0f5f0237bc4935717ee8f3085a1013a8980c84c",
+      "source": "tests/keys/id_ecdsa_sk.pub"
+    },
+    "seed-05-id_ed25519.pub": {
+      "sha256": "191d4f8cc3ed55cc570b065561680ea4d7d46351bf87e8ff2499a008a1c5c976",
+      "source": "tests/keys/id_ed25519.pub"
+    },
+    "seed-06-id_ed25519_sk.pub": {
+      "sha256": "dc13a03a2fa0f09e4445642ba3a4d36207aa96dbd3e3f919d6dc268206601cf4",
+      "source": "tests/keys/id_ed25519_sk.pub"
+    },
+    "seed-07-id_rsa.pub": {
+      "sha256": "936429376a0b1aee6792b1c7347d1a9e1e578e3c41528753c2ce9eff88dcf2b6",
+      "source": "tests/keys/id_rsa.pub"
+    },
+    "seed-08-id_pkcs11_ecdsa_256.pub": {
+      "sha256": "58f0c47a7d38c3ac718b252bd5a958185bc485342de8fd93302b25095a9338e1",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_256.pub"
+    },
+    "seed-09-id_pkcs11_ecdsa_256_openssh.pub": {
+      "sha256": "4a4671b0dd2378a056237fbf45aedb240c1d7d19d532bed3bf4852e3c2cd3582",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_256_openssh.pub"
+    },
+    "seed-10-id_pkcs11_ecdsa_384.pub": {
+      "sha256": "2cb9bf977702892f5b654d237518cc5639344430cfccad0ebea543bdf4f66d03",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_384.pub"
+    },
+    "seed-11-id_pkcs11_ecdsa_384_openssh.pub": {
+      "sha256": "3bcdb0023f5bee225a699a1627f323a13d48db4f93ebd4239cb649248f34e670",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_384_openssh.pub"
+    },
+    "seed-12-id_pkcs11_ecdsa_521.pub": {
+      "sha256": "618ba783e612c7254387a092625f630019632a1b051dd4c9df8fbe5e75f0d626",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_521.pub"
+    },
+    "seed-13-id_pkcs11_ecdsa_521_openssh.pub": {
+      "sha256": "7568b9d4e4337eb987430499ef4f7782b1ebb6fb43b63b8658e034d3659ff36f",
+      "source": "tests/keys/pkcs11/id_pkcs11_ecdsa_521_openssh.pub"
+    },
+    "seed-14-id_pkcs11_ed25519.pub": {
+      "sha256": "e6d2a9b6ee2b77fd1df6b62f02be012c47f3de59bdf1a2d277bf4820c05c457d",
+      "source": "tests/keys/pkcs11/id_pkcs11_ed25519.pub"
+    },
+    "seed-15-id_pkcs11_ed25519_openssh.pub": {
+      "sha256": "e5858a396f8c2d7d2faa4629399a2621fefdb7987cfd46f40a89b1be83acd60e",
+      "source": "tests/keys/pkcs11/id_pkcs11_ed25519_openssh.pub"
+    },
+    "seed-16-id_pkcs11_rsa.pub": {
+      "sha256": "5a7a57e6de3d3c0fa678e0f8daa1792446b2fe1f6691e62cd4b400c6fe55f8e2",
+      "source": "tests/keys/pkcs11/id_pkcs11_rsa.pub"
+    },
+    "seed-17-id_pkcs11_rsa_openssh.pub": {
+      "sha256": "541ccf9831ec551e6d841038c8a7dbaf758b5bfd05c6148ed5b3e50e6ffd1b83",
+      "source": "tests/keys/pkcs11/id_pkcs11_rsa_openssh.pub"
+    },
+    "seed-18-ssh_host_ecdsa_key.pub": {
+      "sha256": "cbe8d97d910d3d6e1b32614ddc8cea67e1eb3a2d17afe304e8c8dcba00cac8ac",
+      "source": "tests/keys/ssh_host_ecdsa_key.pub"
+    },
+    "seed-19-ssh_host_key.pub": {
+      "sha256": "fd62d9e8cee42d7ae04fca3cf0acbf5e4315397e179b37fe0eb6f740dc569007",
+      "source": "tests/keys/ssh_host_key.pub"
+    },
+    "seed-20-ssh_host_rsa_key.pub": {
+      "sha256": "415dc482a9fcb1416f18743ef29f737f218ad1f6e5bbf5175cf8d90ea134d165",
+      "source": "tests/keys/ssh_host_rsa_key.pub"
+    },
+    "seed-21-id_ecdsa.pub.nonewline": {
+      "sha256": "c5881f9163818c2f4bba0e7b9b2058972ce5896ec8b1a549f205405bcb5c0144",
+      "base64": "ZWNkc2Etc2hhMi1uaXN0cDI1NiBBQUFBRTJWalpITmhMWE5vWVRJdGJtbHpkSEF5TlRZQUFBQUlibWx6ZEhBeU5UWUFBQUJCQkVjd1BGL0RqK3d0MXYzdFZEUzRmdHRjU0dWUVlrTzR1RUcrTWFEbm0wVnJzTTRyUkdhSi8vQTgvbGFSTnZaS3lZQW1vS2tyZVVTNVpUc2ZIa3Rvdkg4PSBjb21tZW50",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libssh/tests/keys/id_ecdsa.pub",
+            "sha256": "db6a952f1b57b656ed01158002b9e918ab2d87d5a681a43d2deccbf56e679a07"
+          }
+        ],
+        "derivation": "Test the public-key file without its final newline."
+      }
+    },
+    "seed-22-id_ecdsa_sk.pub.nonewline": {
+      "sha256": "3ef19ee7bed5bd3e02ec6333046e9418b877962d490855ddf380c83b14348773",
+      "base64": "c2stZWNkc2Etc2hhMi1uaXN0cDI1NkBvcGVuc3NoLmNvbSBBQUFBSW5OckxXVmpaSE5oTFhOb1lUSXRibWx6ZEhBeU5UWkFiM0JsYm5OemFDNWpiMjBBQUFBSWJtbHpkSEF5TlRZQUFBQkJCRy9YOTBQU28xc0Z1YmdtWWZCcjBCQjBmRE5nNEVPU20wQUJRbHpJdGZlUnp5U2dvdWhBWHF1RlFvWjVrL3FtLzRCcWRWRlBJNTM4aE1aU1psdUMzdUVBQUFBVWMzTm9PblJsYzNSQVpYaGhiWEJzWlM1amIyMD0gcGhvZW5peEBwaG9lbml4LXBj",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libssh/tests/keys/id_ecdsa_sk.pub",
+            "sha256": "0559a8c44426ceb27fcd2f7fc0f5f0237bc4935717ee8f3085a1013a8980c84c"
+          }
+        ],
+        "derivation": "Test the public-key file without its final newline."
+      }
+    },
+    "seed-23-id_ed25519.pub.nonewline": {
+      "sha256": "885465503e14138f0dfedb6d0890178d70f17a0d72c29b335f67d3c66ff21af8",
+      "base64": "c3NoLWVkMjU1MTkgQUFBQUMzTnphQzFsWkRJMU5URTVBQUFBSUl1anEvSFdWZnBsbWg3VG1WWk9TN0NzbFJrM1JQeUVSNnZsUVgwbytFNVcgamplbGVuQHQ0NzBzLmpqZWxlbi5yZWRoYXQuY29t",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libssh/tests/keys/id_ed25519.pub",
+            "sha256": "191d4f8cc3ed55cc570b065561680ea4d7d46351bf87e8ff2499a008a1c5c976"
+          }
+        ],
+        "derivation": "Test the public-key file without its final newline."
+      }
+    },
+    "seed-24-id_ed25519_sk.pub.nonewline": {
+      "sha256": "92dceb977bec89b23d22aedc0ae8d0df3db57d8ac254bab3019dd9a4a1483bcc",
+      "base64": "c2stc3NoLWVkMjU1MTlAb3BlbnNzaC5jb20gQUFBQUduTnJMWE56YUMxbFpESTFOVEU1UUc5d1pXNXpjMmd1WTI5dEFBQUFJTnIxdWRyOElUMkZka014Zm9qZnRGN29DWE0xVm1IVElId1A5VGZ4SkxhK0FBQUFGSE56YURwMFpYTjBRR1Y0WVcxd2JHVXVZMjl0IHBob2VuaXhAcGhvZW5peC1wYw==",
+      "provenance": {
+        "inputs": [
+          {
+            "path": "libssh/tests/keys/id_ed25519_sk.pub",
+            "sha256": "dc13a03a2fa0f09e4445642ba3a4d36207aa96dbd3e3f919d6dc268206601cf4"
+          }
+        ],
+        "derivation": "Test the public-key file without its final newline."
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-id_rsa-cert.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-01-id_rsa-cert.pub"
+      ],
+      "inputs": {
+        "seed-01-id_rsa-cert.pub": "c7ab67b9d983f131c96c049e9e970efd6b20229936f471f5ce8a33d9c09a1b84"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-02-id_rsa.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-02-id_rsa.pub"
+      ],
+      "inputs": {
+        "seed-02-id_rsa.pub": "ec4ebc81c8a16a91c345c2186c51225c60d752e782339896725f2ed1cb805f88"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-03-id_ecdsa.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-03-id_ecdsa.pub"
+      ],
+      "inputs": {
+        "seed-03-id_ecdsa.pub": "db6a952f1b57b656ed01158002b9e918ab2d87d5a681a43d2deccbf56e679a07"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-04-id_ecdsa_sk.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-04-id_ecdsa_sk.pub"
+      ],
+      "inputs": {
+        "seed-04-id_ecdsa_sk.pub": "0559a8c44426ceb27fcd2f7fc0f5f0237bc4935717ee8f3085a1013a8980c84c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-05-id_ed25519.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-05-id_ed25519.pub"
+      ],
+      "inputs": {
+        "seed-05-id_ed25519.pub": "191d4f8cc3ed55cc570b065561680ea4d7d46351bf87e8ff2499a008a1c5c976"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-06-id_ed25519_sk.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-06-id_ed25519_sk.pub"
+      ],
+      "inputs": {
+        "seed-06-id_ed25519_sk.pub": "dc13a03a2fa0f09e4445642ba3a4d36207aa96dbd3e3f919d6dc268206601cf4"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-07-id_rsa.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-07-id_rsa.pub"
+      ],
+      "inputs": {
+        "seed-07-id_rsa.pub": "936429376a0b1aee6792b1c7347d1a9e1e578e3c41528753c2ce9eff88dcf2b6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-08-id_pkcs11_ecdsa_256.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-08-id_pkcs11_ecdsa_256.pub"
+      ],
+      "inputs": {
+        "seed-08-id_pkcs11_ecdsa_256.pub": "58f0c47a7d38c3ac718b252bd5a958185bc485342de8fd93302b25095a9338e1"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-09-id_pkcs11_ecdsa_256_openssh.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-09-id_pkcs11_ecdsa_256_openssh.pub"
+      ],
+      "inputs": {
+        "seed-09-id_pkcs11_ecdsa_256_openssh.pub": "4a4671b0dd2378a056237fbf45aedb240c1d7d19d532bed3bf4852e3c2cd3582"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-10-id_pkcs11_ecdsa_384.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-10-id_pkcs11_ecdsa_384.pub"
+      ],
+      "inputs": {
+        "seed-10-id_pkcs11_ecdsa_384.pub": "2cb9bf977702892f5b654d237518cc5639344430cfccad0ebea543bdf4f66d03"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-11-id_pkcs11_ecdsa_384_openssh.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-11-id_pkcs11_ecdsa_384_openssh.pub"
+      ],
+      "inputs": {
+        "seed-11-id_pkcs11_ecdsa_384_openssh.pub": "3bcdb0023f5bee225a699a1627f323a13d48db4f93ebd4239cb649248f34e670"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-12-id_pkcs11_ecdsa_521.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-12-id_pkcs11_ecdsa_521.pub"
+      ],
+      "inputs": {
+        "seed-12-id_pkcs11_ecdsa_521.pub": "618ba783e612c7254387a092625f630019632a1b051dd4c9df8fbe5e75f0d626"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-13-id_pkcs11_ecdsa_521_openssh.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-13-id_pkcs11_ecdsa_521_openssh.pub"
+      ],
+      "inputs": {
+        "seed-13-id_pkcs11_ecdsa_521_openssh.pub": "7568b9d4e4337eb987430499ef4f7782b1ebb6fb43b63b8658e034d3659ff36f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-14-id_pkcs11_ed25519.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-14-id_pkcs11_ed25519.pub"
+      ],
+      "inputs": {
+        "seed-14-id_pkcs11_ed25519.pub": "e6d2a9b6ee2b77fd1df6b62f02be012c47f3de59bdf1a2d277bf4820c05c457d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-15-id_pkcs11_ed25519_openssh.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-15-id_pkcs11_ed25519_openssh.pub"
+      ],
+      "inputs": {
+        "seed-15-id_pkcs11_ed25519_openssh.pub": "e5858a396f8c2d7d2faa4629399a2621fefdb7987cfd46f40a89b1be83acd60e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-16-id_pkcs11_rsa.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-16-id_pkcs11_rsa.pub"
+      ],
+      "inputs": {
+        "seed-16-id_pkcs11_rsa.pub": "5a7a57e6de3d3c0fa678e0f8daa1792446b2fe1f6691e62cd4b400c6fe55f8e2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-17-id_pkcs11_rsa_openssh.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-17-id_pkcs11_rsa_openssh.pub"
+      ],
+      "inputs": {
+        "seed-17-id_pkcs11_rsa_openssh.pub": "541ccf9831ec551e6d841038c8a7dbaf758b5bfd05c6148ed5b3e50e6ffd1b83"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-18-ssh_host_ecdsa_key.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-18-ssh_host_ecdsa_key.pub"
+      ],
+      "inputs": {
+        "seed-18-ssh_host_ecdsa_key.pub": "cbe8d97d910d3d6e1b32614ddc8cea67e1eb3a2d17afe304e8c8dcba00cac8ac"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-19-ssh_host_key.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-19-ssh_host_key.pub"
+      ],
+      "inputs": {
+        "seed-19-ssh_host_key.pub": "fd62d9e8cee42d7ae04fca3cf0acbf5e4315397e179b37fe0eb6f740dc569007"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-20-ssh_host_rsa_key.pub",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-20-ssh_host_rsa_key.pub"
+      ],
+      "inputs": {
+        "seed-20-ssh_host_rsa_key.pub": "415dc482a9fcb1416f18743ef29f737f218ad1f6e5bbf5175cf8d90ea134d165"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-21-id_ecdsa.pub.nonewline",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-21-id_ecdsa.pub.nonewline"
+      ],
+      "inputs": {
+        "seed-21-id_ecdsa.pub.nonewline": "c5881f9163818c2f4bba0e7b9b2058972ce5896ec8b1a549f205405bcb5c0144"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-22-id_ecdsa_sk.pub.nonewline",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-22-id_ecdsa_sk.pub.nonewline"
+      ],
+      "inputs": {
+        "seed-22-id_ecdsa_sk.pub.nonewline": "3ef19ee7bed5bd3e02ec6333046e9418b877962d490855ddf380c83b14348773"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-23-id_ed25519.pub.nonewline",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-23-id_ed25519.pub.nonewline"
+      ],
+      "inputs": {
+        "seed-23-id_ed25519.pub.nonewline": "885465503e14138f0dfedb6d0890178d70f17a0d72c29b335f67d3c66ff21af8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-24-id_ed25519_sk.pub.nonewline",
+      "driver": "ssh-pubkey-fuzz",
+      "argv": [
+        "@seed-24-id_ed25519_sk.pub.nonewline"
+      ],
+      "inputs": {
+        "seed-24-id_ed25519_sk.pub.nonewline": "92dceb977bec89b23d22aedc0ae8d0df3db57d8ac254bab3019dd9a4a1483bcc"
+      },
+      "output_files": []
+    }
+  ]
+}

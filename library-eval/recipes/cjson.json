@@ -1,0 +1,170 @@
+{
+  "name": "cjson",
+  "source": {
+    "release_date": "2025-09-09",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/DaveGamble/cJSON/releases/tag/v1.7.19",
+    "release_listing": "https://github.com/DaveGamble/cJSON/releases",
+    "store": "releases",
+    "archive": "cjson-1.7.19.tar",
+    "strip": 1,
+    "sha256": "880a86445ad5cf38f877bac31198268d8fac5d2ce996ebf55d3066a4109ddd8d",
+    "url": "https://codeload.github.com/DaveGamble/cJSON/tar.gz/c859b25da02955fef659d658b8f324b5cde87be3",
+    "tag": "v1.7.19",
+    "version": "1.7.19",
+    "commit": "c859b25da02955fef659d658b8f324b5cde87be3",
+    "supersedes": {
+      "version": "1.7.19",
+      "commit": "6d9f2443ab071f86e5d9b43025a40929ec41c46c",
+      "sha256": "ec38c5916785f16394225fb3f6246e2a15a235a856ecf03800828e1baf0c8031"
+    }
+  },
+  "ubuntu": {
+    "package": "cjson",
+    "version": "1.7.17-1",
+    "component": "universe",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/universe/source/Sources.xz",
+    "source_index_sha256": "796c4253df46fe9d0b468c5b18259f8d5172bf6c8b3b17451ba98ffc1781f682",
+    "url": "https://launchpad.net/ubuntu/noble/+source/cjson",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/c/cjson/cjson_1.7.17-1.debian.tar.xz",
+      "archive_sha256": "20bca09f988b32142f5f6be00536c9df2c40839f2ccf6c4bc3cb229d74cdb169",
+      "rules_sha256": "374409a74ba4fb84b7e8ff2b5771acb99a67760d8ba44eb81ca39752fe1639cc",
+      "version": "1.7.17-1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all",
+        "export DEB_LDFLAGS_MAINT_APPEND =",
+        "dh $@ --buildsystem=cmake",
+        "-DENABLE_CJSON_UTILS=On \\"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "cjson-01/MANIFEST.json",
+        "sha256": "1d431fde01c003a8cba01a19b95d5c9336b40e277de8f98e86da8aa443aacf7e"
+      }
+    ],
+    "expected_count": 14,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/cjson-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger."
+  },
+  "deviations": [
+    {
+      "setting": "Build upstream AFL source directly",
+      "classification": "a",
+      "reason": "The upstream CMake fuzz target enables baseline-prohibited sanitizers."
+    }
+  ],
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS={shared}",
+          "-DENABLE_CJSON_TEST=OFF",
+          "-DENABLE_FUZZING=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "cjson"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libcjson.so.*",
+        "soname": "libcjson.so.1",
+        "aliases": [
+          "libcjson.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libcjson.a"
+      }
+    ]
+  },
+  "drivers": {
+    "afl-main": {
+      "sources": [
+        "fuzzing/afl.c"
+      ],
+      "paths": {
+        "component": "{bin}/afl-main",
+        "static": "{bin}/afl-main"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-Wno-error",
+            "{source}/fuzzing/afl.c",
+            "{build}/libcjson.so",
+            "-lm",
+            "-o",
+            "{bin}/afl-main"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-I{source}",
+            "-Wno-error",
+            "{source}/fuzzing/afl.c",
+            "{build}/libcjson.a",
+            "-lm",
+            "-o",
+            "{bin}/afl-main"
+          ]
+        }
+      }
+    }
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Shared",
+    "evidence": "README.md documents BUILD_SHARED_LIBS=ON and CMakeLists.txt sets it."
+  }
+}

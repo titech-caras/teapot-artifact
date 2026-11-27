@@ -1,0 +1,190 @@
+{
+  "name": "lz4",
+  "source": {
+    "release_date": "2026-11-10",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/lz4/lz4/releases/tag/v1.11.1",
+    "release_listing": "https://github.com/lz4/lz4/releases",
+    "store": "releases",
+    "archive": "lz4-1.11.1.tar",
+    "strip": 1,
+    "sha256": "d3690dcdd05d0f6762e1494379f323cad6bc161e1fd0bff16ee3592cb4bd1ecb",
+    "url": "https://codeload.github.com/lz4/lz4/tar.gz/aa4647fad575d01a874aaaadcdbe8e6a40e072f5",
+    "tag": "v1.11.1",
+    "version": "1.11.1",
+    "commit": "aa4647fad575d01a874aaaadcdbe8e6a40e072f5",
+    "supersedes": {
+      "version": "1.10.0",
+      "commit": "0774d05537f9762f838f7ab541b7765f1a729cb5",
+      "sha256": "bab835b7c1c9e4dbfb3f5718a73545723dcc4f54e9cd8dcb5c1f73bab57de77d"
+    }
+  },
+  "ubuntu": {
+    "package": "lz4",
+    "version": "1.9.4-1build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/lz4",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/l/lz4/lz4_1.9.4-1build1.debian.tar.xz",
+      "archive_sha256": "e6fdcdc414b9612492c58e7ed2aea71f3f4840dfa4d3fc98d5b26b22c327de26",
+      "rules_sha256": "8886627239e8fa1d3cc8376516e8ddbdd91109a0e91acedee84b90aabeb52fde",
+      "version": "1.9.4-1build1",
+      "settings": [
+        "CPPFLAGS:= $(shell dpkg-buildflags --get CPPFLAGS) -DLZ4F_PUBLISH_STATIC_FUNCTIONS",
+        "CFLAGS:= $(shell dpkg-buildflags --get CFLAGS) $(CPPFLAGS)",
+        "CXXFLAGS:= $(shell dpkg-buildflags --get CXXFLAGS) $(CPPFLAGS)",
+        "LDFLAGS:= $(shell dpkg-buildflags --get LDFLAGS)",
+        "export CFLAGS",
+        "export CPPFLAGS",
+        "export LDFLAGS"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "lz4-01/MANIFEST.json",
+        "sha256": "8a543ec3a6f2a08a78c232eddef97ae173a4ae292e5a44d1b4564cadc3727462"
+      }
+    ],
+    "expected_count": 47,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/lz4-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger.",
+    "release_oracle": {
+      "path": "oracles/lz4.json",
+      "sha256": "efa3e592583e25f44bb2145b52f61362d3233eb2e43337299f2bb65992772698",
+      "scope": {
+        "source_sha256": "d3690dcdd05d0f6762e1494379f323cad6bc161e1fd0bff16ee3592cb4bd1ecb",
+        "isa": "x64",
+        "structure": "component"
+      },
+      "notes": "Eight encoder byte streams changed. All 15 encode cases also decode with the same release and must reproduce their pinned inputs."
+    }
+  },
+  "deviations": [
+    {
+      "setting": "HAVE_MULTITHREAD=0 on the programs make invocation",
+      "classification": "b",
+      "reason": "Disable the CLI thread pool for Teapot’s single-threaded runs."
+    },
+    {
+      "setting": "MULTITHREAD=0 for liblz4 1.11.1",
+      "classification": "b",
+      "reason": "The release’s shared-library frame compressor can create its own workers with CLI threading off. The library Makefile switch runs the same compression jobs on the calling thread."
+    }
+  ],
+  "build": {
+    "system": "GNU Make",
+    "optimize_if_unset": false,
+    "configure": [],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "CC={cc}",
+          "AR={prefix}ar",
+          "HAVE_MULTITHREAD=0",
+          "MULTITHREAD=0",
+          "lz4-wlib"
+        ],
+        "cwd": "{source}/programs"
+      }
+    ],
+    "install": [],
+    "static": {
+      "build": [
+        {
+          "argv": [
+            "make",
+            "-j{jobs}",
+            "V=1",
+            "CC={cc}",
+            "AR={prefix}ar",
+            "MULTITHREAD=0",
+            "liblz4.a"
+          ],
+          "cwd": "{source}/lib"
+        }
+      ]
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{source}/lib/liblz4.so.*",
+        "soname": "liblz4.so.1",
+        "aliases": [
+          "liblz4.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{source}/lib/liblz4.a"
+      }
+    ]
+  },
+  "drivers": {
+    "lz4-wlib": {
+      "sources": [
+        "programs/lz4cli.c",
+        "programs/lz4io.c",
+        "programs/bench.c",
+        "upstream lz4-wlib dependencies"
+      ],
+      "paths": {
+        "component": "{source}/programs/lz4-wlib",
+        "static": "{bin}/lz4-wlib"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "true"
+          ]
+        },
+        "static": {
+          "argv": [
+            "python3",
+            "{package}/relink.py",
+            "{work}/compiler.jsonl",
+            "lz4-wlib",
+            "{bin}/lz4-wlib",
+            "-llz4",
+            "{source}/lib/liblz4.a"
+          ]
+        }
+      }
+    }
+  },
+  "default_build": {
+    "system": "GNU Make",
+    "product": "Shared",
+    "evidence": "The default Makefile target calls lib-release and lib/Makefile defaults BUILD_SHARED to yes."
+  },
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/lib",
+        "pattern": "lz4*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "liblz4": {
+        "libs": "-llz4",
+        "cflags": ""
+      }
+    }
+  }
+}

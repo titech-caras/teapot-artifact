@@ -1,0 +1,435 @@
+{
+  "fixtures": {
+    "sample1.bz2": {
+      "source": "sample1.bz2",
+      "sha256": "d4b442283e085497c528c0122c7ec64bf12aac422b3faff57b97de3378b7a7a4"
+    },
+    "sample2.bz2": {
+      "source": "sample2.bz2",
+      "sha256": "c74d44033766ea66171f51bd2ce6e3ad9ce4e0749e03ee4bee3074ab2a4b9c7f"
+    },
+    "sample3.bz2": {
+      "source": "sample3.bz2",
+      "sha256": "fc60721da6329daa4bfe5ef3b32d2de0bebac626ce8522ae033dc3a9296c7779"
+    },
+    "bzip2-00.input": {
+      "sha256": "9dae5a834ddd8efdca835c70a004653034c1ae6092aa16def80e6dcd379f3368",
+      "base64": "QlpoOTFBWSZTWcLz5qsAAABXgAAQQAAmABQAAmAMACAAMQNA0CAGjRAKXYA3i88jeLuSKcKEhhefNVg=",
+      "provenance": "Compressed tagged README byte slice at 0 with length 17, repeated 1 times."
+    },
+    "bzip2-01.input": {
+      "sha256": "122216dee28aab5bdcf9666d1212c6c4abffd947543fb2482f4dd28480c977a7",
+      "base64": "QlpoOTFBWSZTWQLCddsAAAGZgEAAkAARJNAQIAAxANNNAVUDTTJTZRLh5ZKkFrPi7kinChIAWE67YA==",
+      "provenance": "Compressed tagged README byte slice at 19 with length 18, repeated 2 times."
+    },
+    "bzip2-02.input": {
+      "sha256": "ee9e1a36d6fa1279ec091683593c4beb198e44671ac40aea528ba1f11b85f542",
+      "base64": "QlpoOTFBWSZTWdeBU0MAAAFTgAAQQAAEAANhmwAgACK/1UAGQgGgCEOqrpZaYWdQh5WiUtPi7kinChIa8CpoYA==",
+      "provenance": "Compressed tagged README byte slice at 38 with length 19, repeated 3 times."
+    },
+    "bzip2-03.input": {
+      "sha256": "8e4131c100d7aa1bc640cef97dc85f897bf62278cd5fc689b4612889c6534c57",
+      "base64": "QlpoOTFBWSZTWcrZoE0AAAWRgEAAOmbEoCAAIoM1MmeqEAAASqHm8HmYsgS+LuSKcKEhlbNAmg==",
+      "provenance": "Compressed tagged README byte slice at 57 with length 20, repeated 1 times."
+    },
+    "bzip2-04.input": {
+      "sha256": "788ab05d6e8269dc290e9501fbb0f49ab770d9e7eb5e6d35b86ecbfd1f29da8d",
+      "base64": "QlpoOTFBWSZTWTQYlEcAAAORgEAAGmTfACAAIKqm0JpjKEAACF3F0tNOpcU69fFNoQpL8XckU4UJA0GJRHA=",
+      "provenance": "Compressed tagged README byte slice at 76 with length 21, repeated 2 times."
+    },
+    "bzip2-05.input": {
+      "sha256": "9d21fbb2aabb467b0a357701cbdbcc8269b2cb6bf5f1469a243f8187f1bd0eb0",
+      "base64": "QlpoOTFBWSZTWbtdspkAABBRgAIQQAMqBBgAIAAxANNNBH6qMgaSpLaURlbrby1KeYW+LuSKcKEhdrtlMg==",
+      "provenance": "Compressed tagged README byte slice at 95 with length 22, repeated 3 times."
+    },
+    "bzip2-06.input": {
+      "sha256": "a2fe71da4764452b79c2b417ca5f56b8116f96f8778811531d4ec91afe9b986e",
+      "base64": "QlpoOTFBWSZTWZ35EBsAAAIwAAgAAAIgACEAggsXckU4UJCd+RAb",
+      "provenance": "Compressed tagged README byte slice at 114 with length 23, repeated 1 times."
+    },
+    "bzip2-07.input": {
+      "sha256": "4674a530866e2ab2e1a34489daec0a5a19f9730052030d0cb36083d527d194c2",
+      "base64": "QlpoOTFBWSZTWc1bjAsAAAIQAAAGIAAhAIILF3JFOFCQzVuMCw==",
+      "provenance": "Compressed tagged README byte slice at 133 with length 24, repeated 2 times."
+    },
+    "bzip2-08.input": {
+      "sha256": "98cd9a8129fc3cdc6debe390e31df7a69a39bfa0ffd0461207feb853b99f48c3",
+      "base64": "QlpoOTFBWSZTWVzWf58AAAfzAAAQEAAAAgQAAEAgADDNAN6oaY2RXK8XckU4UJBc1n+f",
+      "provenance": "Compressed tagged README byte slice at 152 with length 25, repeated 3 times."
+    },
+    "bzip2-09.input": {
+      "sha256": "51398152faab4147004a6f6b2ecdf7592a6ccdd9da7da27f54fd4969240399b8",
+      "base64": "QlpoOTFBWSZTWfcbe4IAAARTgAAQQAIEADNk3AAgADFMABNBqPUDRjSHiajkd2mlF3nCuERXxdyRThQkPcbe4IA=",
+      "provenance": "Compressed tagged README byte slice at 171 with length 26, repeated 1 times."
+    },
+    "bzip2-10.input": {
+      "sha256": "90930a3a87bfd833050165f73540837c3775296fc8abc57344bc08f469687670",
+      "base64": "QlpoOTFBWSZTWQNo4FQAABeZgEAEkAAxJNQQIAAxAAACqo0zQZJ6hSEEkNtrJS6Uu6yWaZXaPxdyRThQkANo4FQ=",
+      "provenance": "Compressed tagged README byte slice at 190 with length 27, repeated 2 times."
+    },
+    "bzip2-11.input": {
+      "sha256": "b03d0610e6b23f7b7ea179733f250e9f34429b89ca5a2496bf04e94a99a9c835",
+      "base64": "QlpoOTFBWSZTWcsmXlYAAAoZgEAEEAA1p9AgIABBn/qlNHlA2kKYACaQ8aUlLSkIQ9ZYWturZLLDla2lKfi7kinChIZZMvKw",
+      "provenance": "Compressed tagged README byte slice at 209 with length 28, repeated 3 times."
+    },
+    "bzip2-12.input": {
+      "sha256": "5e277ce5826c1b6881982ea022aa781e2a6e97fb0163bbac5cc9ca12656f5f96",
+      "base64": "QlpoOTFBWSZTWb/QxgIAAAPRgAAQQAY7DJggIAAimm0QbTUKYAALpESyTmT6ENbhrGLQr4u5IpwoSF/oYwEA",
+      "provenance": "Compressed tagged README byte slice at 228 with length 29, repeated 1 times."
+    },
+    "bzip2-13.input": {
+      "sha256": "b808164b5258bbcd1b8e935f8f49db67cbd561eec306eccf1fa2ff07d1b677b2",
+      "base64": "QlpoOTFBWSZTWc5FWiwAAAARgEACPq/cACAAUKaZGJiYgVVDTIMTZTKjt6l4ss3IaVSww6fGnKqErKISll+LuSKcKEhnIq0WAA==",
+      "provenance": "Compressed tagged README byte slice at 247 with length 30, repeated 2 times."
+    },
+    "bzip2-14.input": {
+      "sha256": "03911df3228a11dbb7cd8d7e20f52f4864a86f139bed87c18409ffe3585bee8b",
+      "base64": "QlpoOTFBWSZTWRCPFJAAAARZgAAQQAGQABon2RAgAFCmmRiYmIR+qkNAxM1NlGlV1H0LPHLtlhpMMJhl6iJXdJWYh+LuSKcKEgIR4pIA",
+      "provenance": "Compressed tagged README byte slice at 266 with length 31, repeated 3 times."
+    },
+    "bzip2-15.input": {
+      "sha256": "a68b107e09ececcd97350f997e09a4a2124b76e6cc8d644c3dd1611ced8dd162",
+      "base64": "QlpoOTFBWSZTWSxlRVUAAAYdgEAB+EAAEBMl2RAgADFA00MjJiEQaHpANMm8hERJAF3FTPemVWfxgEzzv8XckU4UJAsZUVVA",
+      "provenance": "Compressed tagged README byte slice at 285 with length 32, repeated 1 times."
+    },
+    "bzip2-16.input": {
+      "sha256": "f949f0f9139bc23247ed87bc55171da6a1e34840e458e0c681e1e987164e6bd8",
+      "base64": "QlpoOTFBWSZTWQMa2b8AAAtdgAAQQEF4YAgQAeTWICAAQFVTQ0DIGmIUAGI000abquV0k2qSSSaaLNBFFBNk+UerLoqNHaqqy78XckU4UJADGtm/",
+      "provenance": "Compressed tagged README byte slice at 304 with length 33, repeated 2 times."
+    },
+    "bzip2-17.input": {
+      "sha256": "aa604e2931ab395d726824f63e5763b8fc5102b26a5b7dc79441dd5f1e60ff91",
+      "base64": "QlpoOTFBWSZTWaVE3CUAAA3dgAAQQGJxIAgQIOXWICAAVGf6pMJgEwaCv9VIaBtQAGTxyvWqIQhaqmqvRJNNCFHEm7l4QyWNnBBDh0XckU4UJClRNwlA",
+      "provenance": "Compressed tagged README byte slice at 323 with length 34, repeated 3 times."
+    },
+    "bzip2-18.input": {
+      "sha256": "50e7fa7eda32fb6bd61948854d85ae81811dfd8287809ce72f75f4a41f42e408",
+      "base64": "QlpoOTFBWSZTWV7f1RQAAAUfgEADcSRAEAgALjcagCAAIimmA9QAGQoABoGTIrDcdiMHAAKKeULHSyZ6Tr/kNC8LuSKcKEgvb+qKAA==",
+      "provenance": "Compressed tagged README byte slice at 342 with length 35, repeated 1 times."
+    },
+    "bzip2-19.input": {
+      "sha256": "a52820f0df68e03acddcf29922627fc725b7327e4cbfd4c71055699c23f14ebf",
+      "base64": "QlpoOTFBWSZTWWv4eUAAABzfgAAQQAEABUAAQAAu1pyAIABAVVPRNDQGmmhQNNDIyYmaFW6HijlNRVowhyuhD5C6STDxZ69XVWYSYTdPxdyRThQkGv4eUAA=",
+      "provenance": "Compressed tagged README byte slice at 361 with length 36, repeated 2 times."
+    },
+    "bzip2-20.input": {
+      "sha256": "d1a29740a7284de286dad4a16b3e9fa7b51b0a4aadee9c7e2fb855eba9161669",
+      "base64": "QlpoOTFBWSZTWZzXDnoAAAvfgAAQQAQAAS6nWIAmRBwAIABUZ/qowJgCM0EeqT1AekPKekaClBSyFhhjckkYcg4KDjkISQZimo6Hx+IIIbNjxx2cF3JFOFCQnNcOeg==",
+      "provenance": "Compressed tagged README byte slice at 380 with length 37, repeated 3 times."
+    }
+  },
+  "items": [
+    {
+      "id": "sample1.bz2",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@sample1.bz2"
+      ],
+      "inputs": {
+        "sample1.bz2": "d4b442283e085497c528c0122c7ec64bf12aac422b3faff57b97de3378b7a7a4"
+      },
+      "output_files": []
+    },
+    {
+      "id": "sample2.bz2",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@sample2.bz2"
+      ],
+      "inputs": {
+        "sample2.bz2": "c74d44033766ea66171f51bd2ce6e3ad9ce4e0749e03ee4bee3074ab2a4b9c7f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "sample3.bz2",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@sample3.bz2"
+      ],
+      "inputs": {
+        "sample3.bz2": "fc60721da6329daa4bfe5ef3b32d2de0bebac626ce8522ae033dc3a9296c7779"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-00.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-00.input"
+      ],
+      "inputs": {
+        "bzip2-00.input": "9dae5a834ddd8efdca835c70a004653034c1ae6092aa16def80e6dcd379f3368"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-01.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-01.input"
+      ],
+      "inputs": {
+        "bzip2-01.input": "122216dee28aab5bdcf9666d1212c6c4abffd947543fb2482f4dd28480c977a7"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-02.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-02.input"
+      ],
+      "inputs": {
+        "bzip2-02.input": "ee9e1a36d6fa1279ec091683593c4beb198e44671ac40aea528ba1f11b85f542"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-03.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-03.input"
+      ],
+      "inputs": {
+        "bzip2-03.input": "8e4131c100d7aa1bc640cef97dc85f897bf62278cd5fc689b4612889c6534c57"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-04.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-04.input"
+      ],
+      "inputs": {
+        "bzip2-04.input": "788ab05d6e8269dc290e9501fbb0f49ab770d9e7eb5e6d35b86ecbfd1f29da8d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-05.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-05.input"
+      ],
+      "inputs": {
+        "bzip2-05.input": "9d21fbb2aabb467b0a357701cbdbcc8269b2cb6bf5f1469a243f8187f1bd0eb0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-06.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-06.input"
+      ],
+      "inputs": {
+        "bzip2-06.input": "a2fe71da4764452b79c2b417ca5f56b8116f96f8778811531d4ec91afe9b986e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-07.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-07.input"
+      ],
+      "inputs": {
+        "bzip2-07.input": "4674a530866e2ab2e1a34489daec0a5a19f9730052030d0cb36083d527d194c2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-08.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-08.input"
+      ],
+      "inputs": {
+        "bzip2-08.input": "98cd9a8129fc3cdc6debe390e31df7a69a39bfa0ffd0461207feb853b99f48c3"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-09.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-09.input"
+      ],
+      "inputs": {
+        "bzip2-09.input": "51398152faab4147004a6f6b2ecdf7592a6ccdd9da7da27f54fd4969240399b8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-10.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-10.input"
+      ],
+      "inputs": {
+        "bzip2-10.input": "90930a3a87bfd833050165f73540837c3775296fc8abc57344bc08f469687670"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-11.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-11.input"
+      ],
+      "inputs": {
+        "bzip2-11.input": "b03d0610e6b23f7b7ea179733f250e9f34429b89ca5a2496bf04e94a99a9c835"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-12.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-12.input"
+      ],
+      "inputs": {
+        "bzip2-12.input": "5e277ce5826c1b6881982ea022aa781e2a6e97fb0163bbac5cc9ca12656f5f96"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-13.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-13.input"
+      ],
+      "inputs": {
+        "bzip2-13.input": "b808164b5258bbcd1b8e935f8f49db67cbd561eec306eccf1fa2ff07d1b677b2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-14.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-14.input"
+      ],
+      "inputs": {
+        "bzip2-14.input": "03911df3228a11dbb7cd8d7e20f52f4864a86f139bed87c18409ffe3585bee8b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-15.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-15.input"
+      ],
+      "inputs": {
+        "bzip2-15.input": "a68b107e09ececcd97350f997e09a4a2124b76e6cc8d644c3dd1611ced8dd162"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-16.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-16.input"
+      ],
+      "inputs": {
+        "bzip2-16.input": "f949f0f9139bc23247ed87bc55171da6a1e34840e458e0c681e1e987164e6bd8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-17.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-17.input"
+      ],
+      "inputs": {
+        "bzip2-17.input": "aa604e2931ab395d726824f63e5763b8fc5102b26a5b7dc79441dd5f1e60ff91"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-18.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-18.input"
+      ],
+      "inputs": {
+        "bzip2-18.input": "50e7fa7eda32fb6bd61948854d85ae81811dfd8287809ce72f75f4a41f42e408"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-19.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-19.input"
+      ],
+      "inputs": {
+        "bzip2-19.input": "a52820f0df68e03acddcf29922627fc725b7327e4cbfd4c71055699c23f14ebf"
+      },
+      "output_files": []
+    },
+    {
+      "id": "bzip2-20.input",
+      "driver": "bzip2-shared",
+      "argv": [
+        "-d",
+        "-c",
+        "@bzip2-20.input"
+      ],
+      "inputs": {
+        "bzip2-20.input": "d1a29740a7284de286dad4a16b3e9fa7b51b0a4aadee9c7e2fb855eba9161669"
+      },
+      "output_files": []
+    }
+  ]
+}

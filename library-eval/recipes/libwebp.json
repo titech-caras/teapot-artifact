@@ -1,0 +1,208 @@
+{
+  "name": "libwebp",
+  "source": {
+    "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+    "version": "1.6.0",
+    "tag": "v1.6.0",
+    "commit": "4fa21912338357f89e4fd51cf2368325b59e9bd9",
+    "sha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564",
+    "archive": "libwebp.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2025-07-09",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://chromium.googlesource.com/webm/libwebp/+/refs/tags/v1.6.0",
+    "release_listing": "https://chromium.googlesource.com/webm/libwebp/+refs/tags?format=TEXT"
+  },
+  "ubuntu": {
+    "package": "libwebp",
+    "version": "1.3.2-0.4build3",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libwebp",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libw/libwebp/libwebp_1.3.2-0.4build3.debian.tar.xz",
+      "archive_sha256": "c19fe0781db6c9745e4e793a154f056621428543af89426d4c37ad3a52cbc2d7",
+      "rules_sha256": "dcd0c8c3eacea46ea445a3ec477ccdc4724cfc8a527d57ec71ac1a156b224af7",
+      "version": "1.3.2-0.4build3",
+      "settings": [
+        "dh $@ --buildsystem=cmake",
+        "dh_auto_configure                         -- -DCMAKE_INSTALL_RPATH=\"\" -DBUILD_SHARED_LIBS=YES",
+        "dh_auto_configure --builddirectory=static -- -DCMAKE_INSTALL_RPATH=\"\" -DBUILD_SHARED_LIBS=NO"
+      ]
+    }
+  },
+  "workload": "WebP data decoded by an application or browser.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "Architecture-selected SIMD",
+      "classification": "c",
+      "reason": "Preserve upstream WebP CPU selection for the encoder and decoder."
+    },
+    {
+      "setting": "--disable-threading",
+      "classification": "a",
+      "reason": "Keep the decoder single-threaded."
+    }
+  ],
+  "drivers": {
+    "dwebp": {
+      "sources": [
+        "examples/dwebp.c",
+        "upstream image I/O helpers"
+      ],
+      "paths": {
+        "component": "{build}/examples/.libs/dwebp",
+        "static": "{build}/examples/dwebp"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)",
+      "reason": "Release fuzz targets require FuzzTest. The upstream single-threaded CLI decodes the committed sample."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/src/.libs/libwebp.so.*",
+        "soname": "libwebp.so.7",
+        "aliases": [
+          "libwebp.so"
+        ]
+      },
+      {
+        "path": "{build}/src/demux/.libs/libwebpdemux.so.*",
+        "soname": "libwebpdemux.so.2",
+        "aliases": [
+          "libwebpdemux.so"
+        ],
+        "dependency": true
+      },
+      {
+        "path": "{build}/sharpyuv/.libs/libsharpyuv.so.*",
+        "soname": "libsharpyuv.so.0",
+        "aliases": [
+          "libsharpyuv.so"
+        ],
+        "dependency": true
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/src/.libs/libwebp.a"
+      },
+      {
+        "path": "{build}/src/demux/.libs/libwebpdemux.a"
+      },
+      {
+        "path": "{build}/sharpyuv/.libs/libsharpyuv.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "sample.webp": {
+      "sha256": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a",
+      "source": "examples/test.webp"
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 25,
+    "items": [
+      {
+        "id": "upstream-sample",
+        "driver": "dwebp",
+        "argv": [
+          "@sample.webp",
+          "-ppm",
+          "-o",
+          "sample.ppm"
+        ],
+        "inputs": {
+          "sample.webp": "1bf9449d529b491c6eb22ec84d42217e43cf9af0ffe391fa7a30b29b037f098a"
+        },
+        "oracle": {
+          "exit": 0,
+          "stderr_contains": "Decoded"
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/libwebp.json",
+      "sha256": "3de6a6797be7660969eb151ff41c376dfef8d330d7ce88bb378800bc05773ba2",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/libwebp-corpus.json",
+      "sha256": "daf44c2d881db192dba5db650e789eaf7c2fc2d4720761c8b1c96a27f26ba58b"
+    }
+  },
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "{shared_switch}",
+          "{static_switch}",
+          "--disable-threading"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1"
+        ],
+        "cwd": "{build}/sharpyuv"
+      },
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1"
+        ],
+        "cwd": "{build}/src"
+      },
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1"
+        ],
+        "cwd": "{build}/imageio"
+      },
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "dwebp"
+        ],
+        "cwd": "{build}/examples"
+      }
+    ],
+    "install": []
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "README.md links doc/building.md, which documents configure, and src/Makefile.am installs libwebp.la."
+  },
+  "component_dependencies": [
+    "libpng",
+    "libjpeg-turbo"
+  ]
+}

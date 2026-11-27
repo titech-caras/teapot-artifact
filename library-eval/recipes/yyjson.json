@@ -1,0 +1,117 @@
+{
+  "name": "yyjson",
+  "source": {
+    "store": "accepted",
+    "archive": "yyjson-01/source.tar",
+    "sha256": "f135a140e1a870b2b14e95f1d6e021e800226661f5c4cfe29e6b8b98ea7d330e",
+    "url": "https://github.com/ibireme/yyjson.git",
+    "tag": "0.13.0",
+    "commit": "6447536015f3d600f3d65323b10976103b337ca7",
+    "version": "0.13.0",
+    "release_date": "2026-09-08",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/ibireme/yyjson/releases/tag/0.13.0",
+    "release_listing": "https://github.com/ibireme/yyjson/releases"
+  },
+  "ubuntu": {
+    "package": "yyjson",
+    "version": null,
+    "pocket": "noble release",
+    "note": "No standalone source package in the Noble release indexes."
+  },
+  "structures": [
+    "static"
+  ],
+  "static_reason": "The release uses an untyped CMake library and leaves BUILD_SHARED_LIBS unset. A shared-library option is available.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "yyjson-01/MANIFEST.json",
+        "sha256": "8502059fdf1e508f4adb657b547b6971a009bcc525676f8914a1537317c89738"
+      }
+    ],
+    "expected_count": 137,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/yyjson-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger."
+  },
+  "deviations": [],
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS={shared}",
+          "-DYYJSON_BUILD_MISC=ON"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "jsoninfo"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libyyjson.so.*",
+        "soname": "libyyjson.so.0",
+        "aliases": [
+          "libyyjson.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libyyjson.a"
+      }
+    ]
+  },
+  "drivers": {
+    "jsoninfo": {
+      "sources": [
+        "misc/jsoninfo.c"
+      ],
+      "paths": {
+        "component": "{build}/jsoninfo",
+        "static": "{build}/jsoninfo"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Static archive",
+    "evidence": "CMakeLists.txt calls add_library(yyjson ...) without a type and leaves BUILD_SHARED_LIBS unset."
+  }
+}

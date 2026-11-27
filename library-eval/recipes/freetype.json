@@ -1,0 +1,221 @@
+{
+  "name": "freetype",
+  "source": {
+    "url": "https://download.savannah.gnu.org/releases/freetype/freetype-2.15.0.tar.xz",
+    "version": "2.15.0",
+    "tag": "VER-2-15-0",
+    "commit": "37515cf56ba3349656049edbed89ffc6f6466f2d",
+    "sha256": "93cd47eb719c325107f2d3cf087d06299e944c3b48a40b55537302304dea1dd5",
+    "archive": "freetype.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-10-12",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://freetype.org/",
+    "release_listing": "https://freetype.org/",
+    "release_date_basis": "Date announced by the FreeType project. The release tag was created on 2026-10-11."
+  },
+  "ubuntu": {
+    "package": "freetype",
+    "version": "2.13.2+dfsg-1build3",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/freetype",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/f/freetype/freetype_2.13.2+dfsg-1build3.debian.tar.xz",
+      "archive_sha256": "67d83f620d3b8b1209d15ee3d96b1e5847c0f629330cf6a74b40fb938fd5bd07",
+      "rules_sha256": "81f46435db011ad96f161df19b3af6994a5441d873d4670a36ac2893724d85cc",
+      "version": "2.13.2+dfsg-1build3",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all",
+        "configure_flags := --without-harfbuzz",
+        "udeb_configure_flags := $(configure_flags) --without-brotli --without-bzip2 --without-librsvg"
+      ]
+    }
+  },
+  "workload": "OpenType font data loaded by clients that render text.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "-DFT_DISABLE_HARFBUZZ=ON",
+      "reason": "Break the cycle as in Ubuntu: FreeType builds first and HarfBuzz uses FreeType.",
+      "classification": "a"
+    }
+  ],
+  "drivers": {
+    "font-info": {
+      "sources": [
+        "{work}/font-info.c"
+      ],
+      "paths": {
+        "component": "{bin}/font-info"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{build}/include",
+            "{work}/font-info.c",
+            "{build}/libfreetype.so",
+            "-o",
+            "{bin}/font-info"
+          ]
+        }
+      },
+      "reason": "The separate freetype2-testing harness requires its own build setup. This small driver loads a glyph from each pinned release fixture through the public API."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libfreetype.so.*",
+        "soname": "libfreetype.so.6",
+        "aliases": [
+          "libfreetype.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libfreetype.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "varc-static-gvar.ttf": {
+      "sha256": "70b70df576455a13558da01d292f6e86e7f19227e6a1f297ce68d9edff32c650",
+      "source": "tests/data/varc-static-gvar.ttf"
+    },
+    "varc-static-cff2.otf": {
+      "sha256": "b552e4a97e3e8babed28ad28e95aff57cb627457ca571fceace83af6fc52836d",
+      "source": "tests/data/varc-static-cff2.otf"
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 26,
+    "items": [
+      {
+        "id": "varc-static-gvar.ttf",
+        "driver": "font-info",
+        "argv": [
+          "@varc-static-gvar.ttf"
+        ],
+        "inputs": {
+          "varc-static-gvar.ttf": "70b70df576455a13558da01d292f6e86e7f19227e6a1f297ce68d9edff32c650"
+        },
+        "oracle": {
+          "exit": 0,
+          "stdout": "loaded glyph\n"
+        }
+      },
+      {
+        "id": "varc-static-cff2.otf",
+        "driver": "font-info",
+        "argv": [
+          "@varc-static-cff2.otf"
+        ],
+        "inputs": {
+          "varc-static-cff2.otf": "b552e4a97e3e8babed28ad28e95aff57cb627457ca571fceace83af6fc52836d"
+        },
+        "oracle": {
+          "exit": 0,
+          "stdout": "loaded glyph\n"
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/freetype.json",
+      "sha256": "4fe2830b97845d0d0fabc911c5294d82abf56f310cb0cec3e6f88a0e82c5831f",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/freetype-corpus.json",
+      "sha256": "3a0f7434b66e8d1d8cebc67c000bb9880c1e65072c9b96ef8bb79b1c6592879b"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DFT_DISABLE_HARFBUZZ=ON"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "freetype"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "font-info.c": "#include <stdio.h>\n#include <ft2build.h>\n#include FT_FREETYPE_H\n\nint main(int argc, char **argv)\n{\n    FT_Library library;\n    if (argc != 2 || FT_Init_FreeType(&library))\n        return 2;\n    FT_Face face;\n    int success = !FT_New_Face(library, argv[1], 0, &face);\n    if (success) {\n        success = !FT_Load_Glyph(face, 0, FT_LOAD_NO_SCALE);\n        FT_Done_Face(face);\n    }\n    FT_Done_FreeType(library);\n    if (success)\n        puts(\"loaded glyph\");\n    return !success;\n}\n"
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "docs/INSTALL.UNIX documents configure and builds/unix/configure.raw initializes Libtool with shared enabled."
+  },
+  "component_dependencies": [
+    "zlib",
+    "libpng",
+    "bzip2",
+    "brotli"
+  ],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/include",
+        "pattern": "**/*.h",
+        "into": "freetype2"
+      },
+      {
+        "directory": "{build}/include",
+        "pattern": "**/*.h",
+        "into": "freetype2"
+      }
+    ],
+    "pkgconfig": {
+      "freetype2": {
+        "libs": "-lfreetype",
+        "cflags": " -I${includedir}/freetype2"
+      }
+    }
+  }
+}

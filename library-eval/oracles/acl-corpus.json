@@ -1,0 +1,151 @@
+{
+  "cases": {
+    "acl-00.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-01.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-02.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-03.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-04.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-05.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-06.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-07.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-08.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-09.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-10.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-11.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-12.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-13.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-14.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-15.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-16.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-17.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-18.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-19.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-20.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-21.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-22.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    },
+    "acl-23.txt": {
+      "exit": 0,
+      "files": {},
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_sha256": "009d962905920ad0e3ff46c6987fad36418982deb81796fd1f58e326d167c268"
+    }
+  },
+  "corpus_sha256": "3fb43647c344db63c2c45b10970a4aaa52f33e275e6c45ea8d307bc543275de6",
+  "source_sha256": "5f2bdbad629707aa7d85c623f994aa8a1d2dec55a73de5205bac0bf6058a2f7c",
+  "structure": "component"
+}

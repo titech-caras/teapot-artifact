@@ -1,0 +1,247 @@
+{
+  "name": "mbedtls",
+  "source": {
+    "url": "https://github.com/Mbed-TLS/mbedtls/releases/download/mbedtls-4.3.0/mbedtls-4.3.0.tar.bz2",
+    "version": "4.3.0",
+    "tag": "mbedtls-4.3.0",
+    "commit": "eafb4a72592addfd5ba1326caad2f3e9adef49ad",
+    "sha256": "1c87cba094cb40f097ebe0eba440a74939b71dab4e1d0d566bc90749ff381d18",
+    "archive": "mbedtls.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-11-16",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/Mbed-TLS/mbedtls/releases/tag/mbedtls-4.3.0",
+    "release_listing": "https://github.com/Mbed-TLS/mbedtls/releases"
+  },
+  "ubuntu": {
+    "package": "mbedtls",
+    "version": "2.28.8-1",
+    "component": "universe",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/universe/source/Sources.xz",
+    "source_index_sha256": "796c4253df46fe9d0b468c5b18259f8d5172bf6c8b3b17451ba98ffc1781f682",
+    "url": "https://launchpad.net/ubuntu/noble/+source/mbedtls",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/universe/m/mbedtls/mbedtls_2.28.8-1.debian.tar.xz",
+      "archive_sha256": "4c4cb0d60049b5848b1332afa3567ef75c3f015db5d56eeca9a68d6cb7c54833",
+      "rules_sha256": "b55cc80009524c87a3c26c39f733c07ecb94615b4a9d1e473f62e295aab1354f",
+      "version": "2.28.8-1",
+      "settings": [
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all optimize=+all,-lto qa=+all",
+        "dh $@ --buildsystem=cmake"
+      ]
+    }
+  },
+  "workload": "DER-encoded X.509 certificates processed alongside TLS state.",
+  "structures": [
+    "static"
+  ],
+  "static_reason": "The release defaults to static archives. The shared-library option is available if this choice changes.",
+  "deviations": [
+    {
+      "setting": "Architecture-selected crypto paths",
+      "classification": "c",
+      "reason": "Preserve the default Mbed TLS and TF-PSA-Crypto platform selection."
+    },
+    {
+      "setting": "LINK_WITH_PTHREAD=OFF",
+      "classification": "b",
+      "reason": "Preserve the default single-threaded build."
+    }
+  ],
+  "drivers": {
+    "mbedtls-cert": {
+      "sources": [
+        "{source}/programs/fuzz/fuzz_x509crt.c"
+      ],
+      "paths": {
+        "component": "{bin}/mbedtls-cert",
+        "static": "{bin}/mbedtls-cert"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{source}/tf-psa-crypto/programs/fuzz",
+            "-I{source}/tf-psa-crypto/include",
+            "-I{source}/tf-psa-crypto/drivers/builtin/include",
+            "-I{source}/programs/fuzz",
+            "-I{source}/library",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{source}/programs/fuzz/fuzz_x509crt.c",
+            "-Wl,-rpath-link,{build}/tf-psa-crypto/core",
+            "{build}/library/libmbedx509.so",
+            "{build}/tf-psa-crypto/core/libtfpsacrypto.so",
+            "-o",
+            "{bin}/mbedtls-cert"
+          ]
+        },
+        "static": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{source}/tf-psa-crypto/programs/fuzz",
+            "-I{source}/tf-psa-crypto/include",
+            "-I{source}/tf-psa-crypto/drivers/builtin/include",
+            "-I{source}/programs/fuzz",
+            "-I{source}/library",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{source}/programs/fuzz/fuzz_x509crt.c",
+            "{build}/library/libmbedx509.a",
+            "{build}/tf-psa-crypto/core/libtfpsacrypto.a",
+            "-o",
+            "{bin}/mbedtls-cert"
+          ]
+        }
+      },
+      "reason": "Keep the same-release X.509 target with the static archives and default no-pthread configuration."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/library/libmbedtls.so.*",
+        "soname": "libmbedtls.so.24",
+        "aliases": [
+          "libmbedtls.so"
+        ]
+      },
+      {
+        "path": "{build}/library/libmbedx509.so.*",
+        "soname": "libmbedx509.so.9",
+        "aliases": [
+          "libmbedx509.so"
+        ]
+      },
+      {
+        "path": "{build}/tf-psa-crypto/core/libtfpsacrypto.so.*",
+        "soname": "libtfpsacrypto.so.2",
+        "aliases": [
+          "libtfpsacrypto.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/library/libmbedtls.a"
+      },
+      {
+        "path": "{build}/library/libmbedx509.a"
+      },
+      {
+        "path": "{build}/tf-psa-crypto/core/libtfpsacrypto.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "test-ca.der": {
+      "sha256": "a34cc17e86a8ea89113cd1b193adc2ba80559a8158bdf52c7186ebda8cbaf3c8",
+      "source": "framework/data_files/test-ca.der"
+    },
+    "test-ca2.crt.der": {
+      "sha256": "e3dc799140779e30471cbfb4892c016307a01c38d90b8839f5fc4ac1cb2d8e84",
+      "source": "framework/data_files/test-ca2.crt.der"
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 26,
+    "items": [
+      {
+        "id": "test-ca.der",
+        "driver": "mbedtls-cert",
+        "argv": [
+          "@test-ca.der"
+        ],
+        "inputs": {
+          "test-ca.der": "a34cc17e86a8ea89113cd1b193adc2ba80559a8158bdf52c7186ebda8cbaf3c8"
+        },
+        "oracle": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "test-ca2.crt.der",
+        "driver": "mbedtls-cert",
+        "argv": [
+          "@test-ca2.crt.der"
+        ],
+        "inputs": {
+          "test-ca2.crt.der": "e3dc799140779e30471cbfb4892c016307a01c38d90b8839f5fc4ac1cb2d8e84"
+        },
+        "oracle": {
+          "exit": 0
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/mbedtls.json",
+      "sha256": "974cb2c4ba169cad34463f3e194094486250c87ba785239637bb2d696f05aac6",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/mbedtls-corpus.json",
+      "sha256": "d5e56a144bd69fde09c5588b399486eda0ea5435f63c00f3ca685b4bf45ad4c0"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DUSE_SHARED_MBEDTLS_LIBRARY={shared}",
+          "-DUSE_STATIC_MBEDTLS_LIBRARY={static}",
+          "-DENABLE_PROGRAMS=OFF",
+          "-DENABLE_TESTING=OFF",
+          "-DLINK_WITH_PTHREAD=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "mbedtls",
+          "mbedx509"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Static archives",
+    "evidence": "CMakeLists.txt defaults USE_STATIC_MBEDTLS_LIBRARY to ON and USE_SHARED_MBEDTLS_LIBRARY to OFF."
+  }
+}

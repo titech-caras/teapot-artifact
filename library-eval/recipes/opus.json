@@ -1,0 +1,151 @@
+{
+  "name": "opus",
+  "source": {
+    "version": "1.6.1",
+    "tag": "v1.6.1",
+    "commit": "22244de5a79bd1d6d623c32e72bf1954b56235be",
+    "url": "https://downloads.xiph.org/releases/opus/opus-1.6.1.tar.gz",
+    "sha256": "6ffcb593207be92584df15b32466ed64bbec99109f007c82205f0194572411a1",
+    "archive": "opus.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-01-14",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://opus-codec.org/downloads/",
+    "release_listing": "https://opus-codec.org/downloads/"
+  },
+  "ubuntu": {
+    "package": "opus",
+    "version": "1.4-1build1",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/opus",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/o/opus/opus_1.4-1build1.debian.tar.xz",
+      "archive_sha256": "cea2249c7aa45747ef64e8a10ae5f3f40eb7e895e2acfff44dceaf453eed6da3",
+      "rules_sha256": "65ab0824a4ae7fc8c985f89d6cec59f58d1b39d37e3321b96820ee5136ed41b1",
+      "version": "1.4-1build1",
+      "settings": [
+        "EXTRA_CONFIG_FLAGS = --enable-custom-modes",
+        "EXTRA_CONFIG_FLAGS += --enable-fixed-point"
+      ]
+    }
+  },
+  "workload": "Encoded Opus audio packets received by a media endpoint.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "Architecture-selected SIMD and assembly",
+      "classification": "c",
+      "reason": "Preserve the upstream Opus CPU selection."
+    }
+  ],
+  "drivers": {
+    "opus_demo": {
+      "sources": [
+        "src/opus_demo.c"
+      ],
+      "paths": {
+        "component": "{build}/.libs/opus_demo",
+        "static": "{build}/opus_demo"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)",
+      "reason": "The release provides an opus_demo decode path for packet fixtures. This case uses a valid single silence frame."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/.libs/libopus.so.*",
+        "soname": "libopus.so.0",
+        "aliases": [
+          "libopus.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/.libs/libopus.a"
+      }
+    ]
+  },
+  "fixtures": {
+    "silence.opus-demo": {
+      "sha256": "ead1b4ce4187de8f0ae01bcb731521e5f4c41bdda6e8af9ac5ec567ee51a8953",
+      "base64": "AAAAAwAAAAD4//4="
+    }
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 25,
+    "items": [
+      {
+        "id": "silence",
+        "driver": "opus_demo",
+        "argv": [
+          "-d",
+          "48000",
+          "1",
+          "@silence.opus-demo",
+          "silence.pcm"
+        ],
+        "inputs": {
+          "silence.opus-demo": "ead1b4ce4187de8f0ae01bcb731521e5f4c41bdda6e8af9ac5ec567ee51a8953"
+        },
+        "oracle": {
+          "exit": 0,
+          "stderr_contains": "libopus"
+        }
+      }
+    ],
+    "corpus": {
+      "path": "corpora/opus.json",
+      "sha256": "9388107cf4d4500c856aed2325a32cba8e3204726231d2b9ced7f818cb298485",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/opus-corpus.json",
+      "sha256": "e8451417a384d57a9aa5eec1ed22f2762635390c952bcd6c3069e91c139cbe20"
+    }
+  },
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "{shared_switch}",
+          "{static_switch}"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "opus_demo"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": []
+  },
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "README documents configure and configure.ac initializes Libtool with shared enabled."
+  }
+}

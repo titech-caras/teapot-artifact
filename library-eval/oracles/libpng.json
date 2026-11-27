@@ -1,0 +1,284 @@
+{
+  "cases": {
+    "basn0g01.png": {
+      "sha256": {
+        "stdout": "f59b48e041f41a0332529fb97a6775aa18707c06893c36e4e00d8a286b391739"
+      }
+    },
+    "basn0g02.png": {
+      "sha256": {
+        "stdout": "e131d06567e09c5fd5ac5e11e8dd8cdbf4ab328df6b253e6e5da243c2f45189a"
+      }
+    },
+    "basn0g04.png": {
+      "sha256": {
+        "stdout": "2da65be3a2aa90124d1222f5450213d4ab4e31eda9dbf72380cfc9d706f1a67a"
+      }
+    },
+    "basn0g08.png": {
+      "sha256": {
+        "stdout": "489e6aebf8b046b067f5b9bf8259f139802b55796c968b2bd9e3d85319206cf1"
+      }
+    },
+    "basn0g16.png": {
+      "sha256": {
+        "stdout": "56a22ffdb873236a615544e4ff25529cfe498e6594dabb91353d819866f16f42"
+      }
+    },
+    "basn2c08.png": {
+      "sha256": {
+        "stdout": "7427367cd5824dcb06be900fd04cb77d42d85d1e7d888cd7a253582f1987c7cc"
+      }
+    },
+    "basn2c16.png": {
+      "sha256": {
+        "stdout": "e75ad6f4ee404e221419ced49173eb79d5423d858d697cda27208b6a76dd1bb9"
+      }
+    },
+    "basn3p01.png": {
+      "sha256": {
+        "stdout": "aba08fef125e8d55b74968456806a02c94bebe360acdee789376410844a6591b"
+      }
+    },
+    "basn3p02.png": {
+      "sha256": {
+        "stdout": "d8f66ba2be3b4e6cc013ec1a2de430d448c8efe678e90a5eab59e32938b04111"
+      }
+    },
+    "basn3p04.png": {
+      "sha256": {
+        "stdout": "d45f61771dae4d74854883703b42239cb595f42a4a68cc5c2bb25cd12d7a018e"
+      }
+    },
+    "basn3p08.png": {
+      "sha256": {
+        "stdout": "cc1b58bc080606dda07b14b0d6595d3c30c7b06be55071d298ca2d090eb7141b"
+      }
+    },
+    "basn4a08.png": {
+      "sha256": {
+        "stdout": "8e44520ff3a18ac88bb9235cea2f6ec61b89358f24919e776be0cb8bd4518945"
+      }
+    },
+    "basn4a16.png": {
+      "sha256": {
+        "stdout": "f7cf1d4bddf6cbb2fcc556c7c13f284acfb8619d52525a96f2f7c322b27f9aa9"
+      }
+    },
+    "basn6a08.png": {
+      "sha256": {
+        "stdout": "d54f9ec5598ef27036ca6f863eb49592659ed6331a37ea22a4f326bb4aa54786"
+      }
+    },
+    "basn6a16.png": {
+      "sha256": {
+        "stdout": "38638df51198b60ffc62aea52b2e7b7491336f7b4efce6ab313056d808fa04cf"
+      }
+    },
+    "ftbbn0g01.png": {
+      "sha256": {
+        "stdout": "d42e526646dfc73363d0d82b4310630998ccecbdd4fa312d9535ed6cc2a4907c"
+      }
+    },
+    "ftbbn0g02.png": {
+      "sha256": {
+        "stdout": "c286bce5d682b249fc9653ac47a905f9de2d87b28138b584d66de6f708cf67ce"
+      }
+    },
+    "ftbbn0g04.png": {
+      "sha256": {
+        "stdout": "f1b78f73a90cad8e165dfea29173af9515daeff21e81ea747cd319b9d51900db"
+      }
+    },
+    "ftbbn2c16.png": {
+      "sha256": {
+        "stdout": "2f326bc22f2f22e627edbb7c6fa9a8def545e3eb56485f78d980915beeb96b76"
+      }
+    },
+    "ftbbn3p08.png": {
+      "sha256": {
+        "stdout": "22a23c1e5c7c64e0b5bdcabb9c020cfd7fd508000e143ad6ef313158731d46a0"
+      }
+    },
+    "ftbgn2c16.png": {
+      "sha256": {
+        "stdout": "ef7966ec669dd46d735e5a026e875fc2ada1635040d420930595b48c88c5388a"
+      }
+    },
+    "ftbgn3p08.png": {
+      "sha256": {
+        "stdout": "96175f37bba37ec501d84f8955c89d0518cc3ed8165aa4618b950e23b6d3e1dd"
+      }
+    },
+    "ftbrn2c08.png": {
+      "sha256": {
+        "stdout": "9395c61ff86e8e6ece83e5b94aeeac4e60d2c9e82045b797cb1e731a1cd87e4e"
+      }
+    },
+    "ftbwn0g16.png": {
+      "sha256": {
+        "stdout": "eb8053a1855f23d821abdd5cbde4aef9bf58e4a2640a3716cbe543edc570d6bb"
+      }
+    },
+    "ftbwn3p08.png": {
+      "sha256": {
+        "stdout": "f8ec496df46973b6a2d03cd6c6aa9b1841312415401897d45f46e389ca5789a7"
+      }
+    },
+    "ftbyn3p08.png": {
+      "sha256": {
+        "stdout": "c8bc6b8d8affc4b3a18b9637d58d91f5a05e1f0e6e36c81de98624e271b985cd"
+      }
+    },
+    "ftp0n0g08.png": {
+      "sha256": {
+        "stdout": "03398f3f7dd9ce445d4e7751b65840f22a172d43c2cfefe41904f8fce30c3f1d"
+      }
+    },
+    "ftp0n2c08.png": {
+      "sha256": {
+        "stdout": "798def62d2332be567873cd2e9db365dca56d4b802d719d4450fbe2cce621369"
+      }
+    },
+    "ftp0n3p08.png": {
+      "sha256": {
+        "stdout": "c0aae3a1a02450cb26478164f25a2dbee24d701ca3f8fe5b675dda74179167a2"
+      }
+    },
+    "ftp1n3p08.png": {
+      "sha256": {
+        "stdout": "2b749017cd8ea8670ce40e4d798ecac14d4f1ba7d2557f20bb0d656c419bf68d"
+      }
+    },
+    "ibasn0g08.png": {
+      "sha256": {
+        "stdout": "c5f166d749eb024f713912ec154b8b69bbe402d5f8208c991692d4190f859423"
+      }
+    },
+    "ibasn0g16.png": {
+      "sha256": {
+        "stdout": "9ee2bb7fe804905cf743380b419758ff6323f025ac6c0a35cda456e5bbb3bb67"
+      }
+    },
+    "ibasn2c08.png": {
+      "sha256": {
+        "stdout": "acf1b4b8f4830f3691eae517faa13d97b974cdd32f66f5cc22bc1925e72e35d2"
+      }
+    },
+    "ibasn2c16.png": {
+      "sha256": {
+        "stdout": "715b1af7f5906968c6f443635645ef86a4a223d7c6d718ee0a5b8e72644f0310"
+      }
+    },
+    "ibasn3p08.png": {
+      "sha256": {
+        "stdout": "03a6c131f3f6caab4753591053044fc0ba22808315ea126e5e42fec0b0f8908d"
+      }
+    },
+    "ibasn4a08.png": {
+      "sha256": {
+        "stdout": "254880ea940a0b66715eeb8106cc22bf447440176ee0b1fdc25f0d9f4c0868bd"
+      }
+    },
+    "ibasn4a16.png": {
+      "sha256": {
+        "stdout": "44770bf4bae9bef176d984827010af5de0768638926abd4abc2383a3deb61825"
+      }
+    },
+    "ibasn6a08.png": {
+      "sha256": {
+        "stdout": "b1ac9bc9de0654d5e7fdd47de6f0caa2f4308754f1a7e8be14c57e3f78c8834b"
+      }
+    },
+    "ibasn6a16.png": {
+      "sha256": {
+        "stdout": "6ead9d22cf22e545d68276d9b4691a4c752b57a8a7b6f567399596dc01f5d489"
+      }
+    },
+    "iftbbn2c16.png": {
+      "sha256": {
+        "stdout": "f07cfe1c78f637e75a1f70964ec11d0897c2a8a45bafeac3572d055363235c26"
+      }
+    },
+    "iftbbn3p08.png": {
+      "sha256": {
+        "stdout": "00a08b68bd04bb6c8c87274451c741d9a3e0d1bd6dbc5a6aae9b71b1b1daa652"
+      }
+    },
+    "iftbgn2c16.png": {
+      "sha256": {
+        "stdout": "024fdccce25264571f17f0d8c62fe341ebd3cc83e603d4d3ab606055e4e14d79"
+      }
+    },
+    "iftbgn3p08.png": {
+      "sha256": {
+        "stdout": "926471680e9fc890b3b82392bcfe7cea07c462d1a4f8ba012816e9686b74eacc"
+      }
+    },
+    "iftbrn2c08.png": {
+      "sha256": {
+        "stdout": "4ddb94f5e5f007d4dd1a4787d0418f522b594a4af49989ab6c015182953a3ddd"
+      }
+    },
+    "iftbwn0g16.png": {
+      "sha256": {
+        "stdout": "b0c0b50e72d483e385c839e75ef1bb581be078b3be68d39666bd2a4b51764a40"
+      }
+    },
+    "iftbwn3p08.png": {
+      "sha256": {
+        "stdout": "973511109fefd7ae00640e1a32f0dfb0920fb155158f0328f75e6ccf0e49e218"
+      }
+    },
+    "iftbyn3p08.png": {
+      "sha256": {
+        "stdout": "bf75fd4b5593861f0ec1f053ad1a3da36d4cf6e72efc34ceebac1a9f4043037a"
+      }
+    },
+    "iftp0n0g08.png": {
+      "sha256": {
+        "stdout": "74483106ac294160a5bf6d98d84f9683816dcd7edf0ab58e355de5efa3077b1e"
+      }
+    },
+    "iftp0n2c08.png": {
+      "sha256": {
+        "stdout": "934167447fdf838953fa2b9af5ef0973cb0e984c7a51f584070a1ca6ed64759c"
+      }
+    },
+    "iftp0n3p08.png": {
+      "sha256": {
+        "stdout": "33a5af2bcea1279026357f851c6885014acf1da005f89b3e05389ba3b4a9e70c"
+      }
+    },
+    "iftp1n3p08.png": {
+      "sha256": {
+        "stdout": "6584a9c3d0ce5267ddabe75fd194950acbf4c4a6f6f510ddb5dc2c75f86887ba"
+      }
+    },
+    "pngbar.png": {
+      "sha256": {
+        "stdout": "3a11820e6e3ebf5ca9a841711ea8d638ff5b542fb0faa76633c1b347cfc3ef7d"
+      }
+    },
+    "pngnow.png": {
+      "sha256": {
+        "stdout": "e65d1961b93b002a8c2bfbac8615c809167e0ed6193d9f103dca7a7d12dde981"
+      }
+    },
+    "pngtest.png": {
+      "sha256": {
+        "stdout": "b31993ed9761e71ff76e59be9f54101eb41e0aa98aaf7e9833ef8f2a39e7408f"
+      }
+    },
+    "toucan.png": {
+      "sha256": {
+        "stdout": "31091aca8cedb3457b3e5b2bdb0fe9721e41a23ed70934407176e02d8c2e9117"
+      }
+    }
+  },
+  "scope": {
+    "isa": "x64",
+    "source_sha256": "ef1bccad2b2a58eb3c09e06ffe3b72b8604abda8b5011e4c4bb5391989040f26",
+    "structure": "component"
+  }
+}

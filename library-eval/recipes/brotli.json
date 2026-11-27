@@ -1,0 +1,185 @@
+{
+  "name": "brotli",
+  "source": {
+    "release_date": "2026-10-21",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/google/brotli/releases/tag/v1.2.1",
+    "release_listing": "https://github.com/google/brotli/releases",
+    "store": "releases",
+    "archive": "brotli-1.2.1.tar",
+    "strip": 1,
+    "sha256": "113b9685dfc14dd2f3360d077283266eec2fbdfb0fe3e5600f11be151da0d68e",
+    "url": "https://codeload.github.com/google/brotli/tar.gz/db24a98aed38a16de78cc05ca15cdd8dc2a0d92d",
+    "tag": "v1.2.1",
+    "version": "1.2.1",
+    "commit": "db24a98aed38a16de78cc05ca15cdd8dc2a0d92d",
+    "supersedes": {
+      "version": "1.0.7 (vendored)",
+      "commit": "eddfd261a78affa0a9b47713d45d12e841a5984f",
+      "sha256": "79261a008d00b9c207f3ed2969b1305c5cb78ae2edbcefd1c74ed6737dc28b7f"
+    }
+  },
+  "ubuntu": {
+    "package": "brotli",
+    "version": "1.1.0-2build2",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/brotli",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/b/brotli/brotli_1.1.0-2build2.debian.tar.xz",
+      "archive_sha256": "96603222d7b6edb3253a846852972b6bde5b86814907d5540249e6950980a943",
+      "rules_sha256": "4386a2e282b6d2b4999f775aa8853e0b24a62e0de90e0284fdab8972853dde63",
+      "version": "1.1.0-2build2",
+      "settings": [
+        "DPKG_EXPORT_BUILDFLAGS = 1",
+        "include /usr/share/dpkg/default.mk",
+        "dh_auto_configure --buildsystem=cmake",
+        "dh_auto_build --buildsystem=cmake",
+        "dh_auto_install --buildsystem=cmake",
+        "dh_auto_clean --buildsystem=cmake",
+        "dh_auto_test --buildsystem=cmake",
+        "dh $@ --buildsystem=cmake"
+      ]
+    }
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "cases": {
+    "authority": [
+      {
+        "store": "accepted",
+        "path": "brotli-01/MANIFEST.json",
+        "sha256": "b6616bd4ba012b7cb2c436c18862048e4067b28f55bd2bbfc26ca94f58238f2e"
+      }
+    ],
+    "expected_count": 15,
+    "origin": "/home/lin/FPGA-Teapot/build/fpga-shared-baseline-20261008-01/brotli-01",
+    "format": "accepted",
+    "oracle": "Expected exit, stdout and stderr hashes from the accepted case ledger."
+  },
+  "deviations": [
+    {
+      "setting": "Upstream Brotli CLI link for each structure",
+      "reason": "The 1.2.1 CLI follows BUILD_SHARED_LIBS. The previous manual relink is no longer needed.",
+      "classification": "a"
+    }
+  ],
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS={shared}"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "brotli",
+          "brotlicommon",
+          "brotlidec",
+          "brotlienc"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libbrotlienc.so.*",
+        "soname": "libbrotlienc.so.1",
+        "aliases": [
+          "libbrotlienc.so"
+        ]
+      },
+      {
+        "path": "{build}/libbrotlidec.so.*",
+        "soname": "libbrotlidec.so.1",
+        "aliases": [
+          "libbrotlidec.so"
+        ]
+      },
+      {
+        "path": "{build}/libbrotlicommon.so.*",
+        "soname": "libbrotlicommon.so.1",
+        "aliases": [
+          "libbrotlicommon.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libbrotlienc.a"
+      },
+      {
+        "path": "{build}/libbrotlidec.a"
+      },
+      {
+        "path": "{build}/libbrotlicommon.a"
+      }
+    ]
+  },
+  "drivers": {
+    "brotli": {
+      "sources": [
+        "c/tools/brotli.c"
+      ],
+      "paths": {
+        "component": "{build}/brotli",
+        "static": "{build}/brotli"
+      },
+      "link": "upstream target link (captured in compiler.jsonl)"
+    }
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Shared",
+    "evidence": "CMakeLists.txt enables BUILD_SHARED_LIBS by default for the standalone build."
+  },
+  "exports": {
+    "headers": [
+      {
+        "directory": "{source}/c/include",
+        "pattern": "brotli/*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libbrotlidec": {
+        "libs": "-lbrotlidec -lbrotlicommon",
+        "cflags": ""
+      }
+    }
+  }
+}

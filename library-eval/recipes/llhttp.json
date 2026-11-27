@@ -1,0 +1,145 @@
+{
+  "name": "llhttp",
+  "source": {
+    "url": "https://codeload.github.com/nodejs/llhttp/tar.gz/816485216511b86459b2e6478190e14c38c14891",
+    "version": "9.4.4",
+    "tag": "release/v9.4.4",
+    "commit": "816485216511b86459b2e6478190e14c38c14891",
+    "sha256": "b7b066789a497396aa6a49394fbe75dc8342bf71a29c5da6ac58c0075f3de3f9",
+    "archive": "llhttp.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-11-13",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://github.com/nodejs/llhttp/releases/tag/release/v9.4.4",
+    "release_listing": "https://github.com/nodejs/llhttp/releases"
+  },
+  "ubuntu": {
+    "package": "llhttp",
+    "version": null,
+    "pocket": "noble release",
+    "note": "Bundled in Node.js; no standalone Noble release source package."
+  },
+  "workload": "HTTP/1 request bytes handled by a server in process.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [],
+  "drivers": {
+    "llhttp-parser-fuzz": {
+      "sources": [
+        "{work}/release-tag/test/fuzzers/fuzz_parser.c"
+      ],
+      "paths": {
+        "component": "{bin}/llhttp-parser-fuzz"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/release-tag/test/fuzzers/fuzz_parser.c",
+            "{build}/libllhttp.so",
+            "-o",
+            "{bin}/llhttp-parser-fuzz"
+          ]
+        }
+      },
+      "reason": "The matching v9.4.4 development tag supplies the upstream parser target for the generated release library."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/libllhttp.so.*",
+        "soname": "libllhttp.so.9.4",
+        "aliases": [
+          "libllhttp.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/libllhttp.a"
+      }
+    ]
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/llhttp.json",
+      "sha256": "98509bb22f9b816e4f3c840e75ff56c647145428431e8d1c6a61693e3fb484cb",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/llhttp-corpus.json",
+      "sha256": "c96dae11d6a98b8d9eb86561abadbac06ae835dbb851c7f5f6ca9e6e2546f422"
+    }
+  },
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DLLHTTP_BUILD_SHARED_LIBS=ON",
+          "-DLLHTTP_BUILD_STATIC_LIBS=OFF"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "llhttp_shared"
+        ]
+      }
+    ],
+    "install": []
+  },
+  "generated": {
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "dependencies": {
+    "release-tag": {
+      "store": "releases",
+      "archive": "llhttp-tag.tar.gz",
+      "url": "https://codeload.github.com/nodejs/llhttp/tar.gz/refs/tags/v9.4.4",
+      "sha256": "530bbf6e9fa880e66decde9272bb3bd1045a09ba5a3f185561b21fa05f51f170",
+      "strip": 1
+    }
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Shared",
+    "evidence": "CMakeLists.txt defaults LLHTTP_BUILD_SHARED_LIBS to ON."
+  }
+}

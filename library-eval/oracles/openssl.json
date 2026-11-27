@@ -1,0 +1,189 @@
+{
+  "cases": {
+    "001c159fc891438181a8255e5587c48e25efb408": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "a92c60c7d9f442f62992efe71eb01332ba63ce391da92b4e13611fbcb9cf37a7",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "004aa59fca4f70e1684a84332f709eddb15b58a1": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "847f1f55e66911c4f8616a0958c942e8486850e32d262d0a947eeeec4689d9ba",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "006bd95acecab34b1c679dec61840d750484fd28": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "cc009a685e5b944b0db7624fb6256dd88123a209a735263d64283abf914bd3e4",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "0089ab7aa66336b633d9d28e8d7fde5ed2264137": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "0c61563f71b46205c7d6c0b1891f66594cee03827e1e51bda8f238135aa269c3",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "008ccc87bd46f916f21f49745d4fa69eaf079382": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "5be1ab8baad195d6b06157eeb3e55c13611711971ce48205a4ee23bf13d94038",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "00eaf03acc083a8497c90e6da95f4e907590ba0d": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "7ac98e0a9122a547952a109e40a3983f1b8e0097bd3e1dc23da653fe73e20bb5",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "00fa0aaae8c2458fb52c438084c105b5444820db": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "c129134e52587811f359e092348992d7d35e1be1ca20a776885d4876e4b58e13",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "012106bb06ede8574826b487e5144f93f9d9ade5": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "10e0ceafef20f8aadc911a7f3b7dad4c3e3caaa67d0fb5edd88271b543ce4ad4",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "01289c10a7017babadf0131c5eddfca8478babec": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "eee4695c1748b2c83e75b1720a7013604c99380c7dcf9efbd8ba8cce07533819",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "013889f279969eeacd7a0d9c4a0b4d345d0da3e8": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "ab5f69ca22185748746a5ca707a9f4f9c7dc59f8006f5d0577a32e9bf254b297",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "016c17141ee940505904a872aafcb3cdd1270d71": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "494e6858ee3172885a097d6c253a76b16b125df8960e1ff5aafc9a1c1ecefd63",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "017127fc2d5bf72c3a391c43dd7cec1e100ad846": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "59f21573e1fb765dcda3347ad019879b8f8f42dfe0903078300f431e5e73e95f",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "0178ef652ca7ab655157607259a31498e22ee2a6": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "adfee0cd41e6d30b9410ea3b987accc81b0ef03223f70ad5531c2fda286c7617",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "0189b177d151f192b70dee170266ae2d71f3491a": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "b3a0a309284d0158c85fbb29d6b662053a7555073fee0ca860ac5793f8e7a65d",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "01d0bc612cb173a1f171f880d08da650dc81ec0b": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "c5d485bc045e03d8e99edad676f5c626dcc0444df1daf026104d1c4de750beac",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "01d85bbccd8eebd1e1b4f55c5d0409054935e735": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "15b4653ff198ef1a699f84371370f151925ea6303af11f15f7af7ffee1573846",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "01fb8f22a8e5ba954786bc8eb237af524622e959": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "da1d723cde01bc1b1dffe1f8bf3267105744641722e37bcaf80fd6a04a1647c0",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "0229869c0efca62c3809f0efc034b088f6b3c2d7": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "10653a46f029135a93adb3eca6af8383ff9dcf0a0e33c80e674e38980257a4e8",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "022fcd42bb0170c7160e24db6fbbea1c407794ea": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "619cdadf43d2036389d9839f8a66055a2b74b6669eb4a9492e602ee32ceddaff",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "029de99e57eb783bd0294ccc15c873868bb5a88c": {
+      "normalize": {
+        "stderr": "openssl-corpus-time"
+      },
+      "sha256": {
+        "stderr": "d187b7467c8e76aa35ac95695b7e180cc5191a544b69caf47c7649e72c083f1d",
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    }
+  },
+  "scope": {
+    "isa": "x64",
+    "source_sha256": "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
+    "structure": "component"
+  }
+}

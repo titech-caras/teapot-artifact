@@ -1,0 +1,366 @@
+{
+  "fixtures": {
+    "seed-01-cli-rsa-sha256.crt.der": {
+      "sha256": "54583e3f6b904cc7d15940b84510df367493e85b74e273b0c7fa06e9cbdf762a",
+      "source": "framework/data_files/cli-rsa-sha256.crt.der"
+    },
+    "seed-02-cli2.crt.der": {
+      "sha256": "d2ae3024ffc46e785163539a421eb7eaa046126505212937863d510493e6dcbc",
+      "source": "framework/data_files/cli2.crt.der"
+    },
+    "seed-03-clusterfuzz-testcase-minimized-fuzz_x509crt-6666050834661376.crt.der": {
+      "sha256": "944ae555aa4531be859083d4866dee268fa8f99f535ffae9ad1602699cb0f3e4",
+      "source": "framework/data_files/clusterfuzz-testcase-minimized-fuzz_x509crt-6666050834661376.crt.der"
+    },
+    "seed-04-cli-rsa-sha256-badalg.crt.der": {
+      "sha256": "155c8ffb59754a9e096b6afb529ae853b7439a36b023861f22538e86dd510232",
+      "source": "framework/data_files/parse_input/cli-rsa-sha256-badalg.crt.der"
+    },
+    "seed-05-rsa_multiple_san_uri.crt.der": {
+      "sha256": "cf9eb112d264e3597bb508c97a4030ff242289447fbd0d634496aff50dcbe3ac",
+      "source": "framework/data_files/parse_input/rsa_multiple_san_uri.crt.der"
+    },
+    "seed-06-rsa_single_san_uri.crt.der": {
+      "sha256": "58745f764a72731ed60100d7236e1592406b4ade79dbb76d08769e1a61621ced",
+      "source": "framework/data_files/parse_input/rsa_single_san_uri.crt.der"
+    },
+    "seed-07-server1.crt.der": {
+      "sha256": "fbd74fde74fb949bc221997ce1a557364f02217bb0a21e7ddbb9b3f29b26c491",
+      "source": "framework/data_files/parse_input/server1.crt.der"
+    },
+    "seed-08-server2.crt.der": {
+      "sha256": "ec410cf1ce5137ad9d36e78606fd8bae6f01afdd7fd461d04bc4a4bd7d82b063",
+      "source": "framework/data_files/parse_input/server2.crt.der"
+    },
+    "seed-09-server5-directoryname-seq-malformed.crt.der": {
+      "sha256": "8c39cffbb2b8da30c9781306c7030ff0a9e8ed7a0a02b483851d0b2c2a2ea137",
+      "source": "framework/data_files/parse_input/server5-directoryname-seq-malformed.crt.der"
+    },
+    "seed-10-server5-directoryname.crt.der": {
+      "sha256": "28127e180fa4b350a3787eaf2b9db2b27d58c770184ab785640d2a9c7333eb7d",
+      "source": "framework/data_files/parse_input/server5-directoryname.crt.der"
+    },
+    "seed-11-server5-fan.crt.der": {
+      "sha256": "b49b57e64c27e2ee265a215bd56c82e176bf6c1334dd5acb715f95425c4e9b1c",
+      "source": "framework/data_files/parse_input/server5-fan.crt.der"
+    },
+    "seed-12-server5-nonprintable_othername.crt.der": {
+      "sha256": "03d551c2342481551217d0586a3a9a1a0d1600146bff72d4d6c325b8aaef3230",
+      "source": "framework/data_files/parse_input/server5-nonprintable_othername.crt.der"
+    },
+    "seed-13-server5-othername.crt.der": {
+      "sha256": "82af48739b12b9768c8e0b6639d9154b1a25a2650e779520d1f843ba0d09dbcd",
+      "source": "framework/data_files/parse_input/server5-othername.crt.der"
+    },
+    "seed-14-server5-second-directoryname-oid-malformed.crt.der": {
+      "sha256": "100702a29a8fb761f11931009a91b426d42a5918e76fa655a5356ff29c4260a8",
+      "source": "framework/data_files/parse_input/server5-second-directoryname-oid-malformed.crt.der"
+    },
+    "seed-15-server5-two-directorynames.crt.der": {
+      "sha256": "713cef5560b064413ea1ba7347be7e671f80f17c8aef41aa8042acc4814a81c2",
+      "source": "framework/data_files/parse_input/server5-two-directorynames.crt.der"
+    },
+    "seed-16-server5-unsupported_othername.crt.der": {
+      "sha256": "519ef5bd173cd890b162f93516a3e16e9c9faafe063ff72af8e68be0667298fd",
+      "source": "framework/data_files/parse_input/server5-unsupported_othername.crt.der"
+    },
+    "seed-17-test-ca.crt.der": {
+      "sha256": "d2d3e6d9d8f19ad1511dfbcf3847217c5a3f3b42837d1eadfe75485fca944fce",
+      "source": "framework/data_files/parse_input/test-ca.crt.der"
+    },
+    "seed-18-test_cert_rfc822name.crt.der": {
+      "sha256": "514a1b1d2244b28527de5364e68b1ec1dc88f3af19aff52647ac45e87d4fefe0",
+      "source": "framework/data_files/parse_input/test_cert_rfc822name.crt.der"
+    },
+    "seed-19-server1.ca.der": {
+      "sha256": "ea2215f73b690f96b2bcafe95b412f0eef798f4ea1492b6b7f84d88ee23f4897",
+      "source": "framework/data_files/server1.ca.der"
+    },
+    "seed-20-server1.der": {
+      "sha256": "672eab1bdf7167c5f00dd4be04137d22af719ebd3d9f58e3af8974e878c7a700",
+      "source": "framework/data_files/server1.der"
+    },
+    "seed-21-server2-sha256.crt.der": {
+      "sha256": "80cbc316aa58f8be722fd26b3026f077e61c82398599f9f719eade4bcd98173e",
+      "source": "framework/data_files/server2-sha256.crt.der"
+    },
+    "seed-22-server2.der": {
+      "sha256": "cb0ff09fd3d2c31e3ce9492e80fa449dd00f882dabb4d0291522ee21daca858c",
+      "source": "framework/data_files/server2.der"
+    },
+    "seed-23-server5-ca.der": {
+      "sha256": "bcdd0492d78b61f14f8ad09160da4b61c71da0b37f0e1db7b2bf339d6efc6639",
+      "source": "framework/data_files/server5-ca.der"
+    },
+    "seed-24-server5-selfsigned.crt.der": {
+      "sha256": "703da7b32632ebcdc7c603a9cab11d99d45d26c6824e24c593799d3a9b2f15e1",
+      "source": "framework/data_files/server5-selfsigned.crt.der"
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-cli-rsa-sha256.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-01-cli-rsa-sha256.crt.der"
+      ],
+      "inputs": {
+        "seed-01-cli-rsa-sha256.crt.der": "54583e3f6b904cc7d15940b84510df367493e85b74e273b0c7fa06e9cbdf762a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-02-cli2.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-02-cli2.crt.der"
+      ],
+      "inputs": {
+        "seed-02-cli2.crt.der": "d2ae3024ffc46e785163539a421eb7eaa046126505212937863d510493e6dcbc"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-03-clusterfuzz-testcase-minimized-fuzz_x509crt-6666050834661376.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-03-clusterfuzz-testcase-minimized-fuzz_x509crt-6666050834661376.crt.der"
+      ],
+      "inputs": {
+        "seed-03-clusterfuzz-testcase-minimized-fuzz_x509crt-6666050834661376.crt.der": "944ae555aa4531be859083d4866dee268fa8f99f535ffae9ad1602699cb0f3e4"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-04-cli-rsa-sha256-badalg.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-04-cli-rsa-sha256-badalg.crt.der"
+      ],
+      "inputs": {
+        "seed-04-cli-rsa-sha256-badalg.crt.der": "155c8ffb59754a9e096b6afb529ae853b7439a36b023861f22538e86dd510232"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-05-rsa_multiple_san_uri.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-05-rsa_multiple_san_uri.crt.der"
+      ],
+      "inputs": {
+        "seed-05-rsa_multiple_san_uri.crt.der": "cf9eb112d264e3597bb508c97a4030ff242289447fbd0d634496aff50dcbe3ac"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-06-rsa_single_san_uri.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-06-rsa_single_san_uri.crt.der"
+      ],
+      "inputs": {
+        "seed-06-rsa_single_san_uri.crt.der": "58745f764a72731ed60100d7236e1592406b4ade79dbb76d08769e1a61621ced"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-07-server1.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-07-server1.crt.der"
+      ],
+      "inputs": {
+        "seed-07-server1.crt.der": "fbd74fde74fb949bc221997ce1a557364f02217bb0a21e7ddbb9b3f29b26c491"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-08-server2.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-08-server2.crt.der"
+      ],
+      "inputs": {
+        "seed-08-server2.crt.der": "ec410cf1ce5137ad9d36e78606fd8bae6f01afdd7fd461d04bc4a4bd7d82b063"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-09-server5-directoryname-seq-malformed.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-09-server5-directoryname-seq-malformed.crt.der"
+      ],
+      "inputs": {
+        "seed-09-server5-directoryname-seq-malformed.crt.der": "8c39cffbb2b8da30c9781306c7030ff0a9e8ed7a0a02b483851d0b2c2a2ea137"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-10-server5-directoryname.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-10-server5-directoryname.crt.der"
+      ],
+      "inputs": {
+        "seed-10-server5-directoryname.crt.der": "28127e180fa4b350a3787eaf2b9db2b27d58c770184ab785640d2a9c7333eb7d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-11-server5-fan.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-11-server5-fan.crt.der"
+      ],
+      "inputs": {
+        "seed-11-server5-fan.crt.der": "b49b57e64c27e2ee265a215bd56c82e176bf6c1334dd5acb715f95425c4e9b1c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-12-server5-nonprintable_othername.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-12-server5-nonprintable_othername.crt.der"
+      ],
+      "inputs": {
+        "seed-12-server5-nonprintable_othername.crt.der": "03d551c2342481551217d0586a3a9a1a0d1600146bff72d4d6c325b8aaef3230"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-13-server5-othername.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-13-server5-othername.crt.der"
+      ],
+      "inputs": {
+        "seed-13-server5-othername.crt.der": "82af48739b12b9768c8e0b6639d9154b1a25a2650e779520d1f843ba0d09dbcd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-14-server5-second-directoryname-oid-malformed.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-14-server5-second-directoryname-oid-malformed.crt.der"
+      ],
+      "inputs": {
+        "seed-14-server5-second-directoryname-oid-malformed.crt.der": "100702a29a8fb761f11931009a91b426d42a5918e76fa655a5356ff29c4260a8"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-15-server5-two-directorynames.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-15-server5-two-directorynames.crt.der"
+      ],
+      "inputs": {
+        "seed-15-server5-two-directorynames.crt.der": "713cef5560b064413ea1ba7347be7e671f80f17c8aef41aa8042acc4814a81c2"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-16-server5-unsupported_othername.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-16-server5-unsupported_othername.crt.der"
+      ],
+      "inputs": {
+        "seed-16-server5-unsupported_othername.crt.der": "519ef5bd173cd890b162f93516a3e16e9c9faafe063ff72af8e68be0667298fd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-17-test-ca.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-17-test-ca.crt.der"
+      ],
+      "inputs": {
+        "seed-17-test-ca.crt.der": "d2d3e6d9d8f19ad1511dfbcf3847217c5a3f3b42837d1eadfe75485fca944fce"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-18-test_cert_rfc822name.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-18-test_cert_rfc822name.crt.der"
+      ],
+      "inputs": {
+        "seed-18-test_cert_rfc822name.crt.der": "514a1b1d2244b28527de5364e68b1ec1dc88f3af19aff52647ac45e87d4fefe0"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-19-server1.ca.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-19-server1.ca.der"
+      ],
+      "inputs": {
+        "seed-19-server1.ca.der": "ea2215f73b690f96b2bcafe95b412f0eef798f4ea1492b6b7f84d88ee23f4897"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-20-server1.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-20-server1.der"
+      ],
+      "inputs": {
+        "seed-20-server1.der": "672eab1bdf7167c5f00dd4be04137d22af719ebd3d9f58e3af8974e878c7a700"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-21-server2-sha256.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-21-server2-sha256.crt.der"
+      ],
+      "inputs": {
+        "seed-21-server2-sha256.crt.der": "80cbc316aa58f8be722fd26b3026f077e61c82398599f9f719eade4bcd98173e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-22-server2.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-22-server2.der"
+      ],
+      "inputs": {
+        "seed-22-server2.der": "cb0ff09fd3d2c31e3ce9492e80fa449dd00f882dabb4d0291522ee21daca858c"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-23-server5-ca.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-23-server5-ca.der"
+      ],
+      "inputs": {
+        "seed-23-server5-ca.der": "bcdd0492d78b61f14f8ad09160da4b61c71da0b37f0e1db7b2bf339d6efc6639"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-24-server5-selfsigned.crt.der",
+      "driver": "mbedtls-cert",
+      "argv": [
+        "@seed-24-server5-selfsigned.crt.der"
+      ],
+      "inputs": {
+        "seed-24-server5-selfsigned.crt.der": "703da7b32632ebcdc7c603a9cab11d99d45d26c6824e24c593799d3a9b2f15e1"
+      },
+      "output_files": []
+    }
+  ]
+}

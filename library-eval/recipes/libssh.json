@@ -1,0 +1,191 @@
+{
+  "name": "libssh",
+  "source": {
+    "url": "https://www.libssh.org/files/0.12/libssh-0.12.2.tar.xz",
+    "version": "0.12.2",
+    "tag": "libssh-0.12.2",
+    "commit": "07430deb9b97b751ec5ea5a7fc307f40bf042e0a",
+    "sha256": "49560f677d96e3706a904ac2de1116e25f3680937d51e5c92198fcba4a1c1e9f",
+    "archive": "libssh.tar",
+    "strip": 1,
+    "store": "releases",
+    "release_date": "2026-07-28",
+    "release_checked_on": "2026-11-21",
+    "release_url": "https://www.libssh.org/files/0.12/",
+    "release_listing": "https://www.libssh.org/files/0.12/"
+  },
+  "ubuntu": {
+    "package": "libssh",
+    "version": "0.10.6-2build2",
+    "component": "main",
+    "pocket": "noble release",
+    "source_index": "https://archive.ubuntu.com/ubuntu/dists/noble/main/source/Sources.xz",
+    "source_index_sha256": "4f8e45d8f84dd2a6b7ce87695c70336114b9e96e6fd6db066c115f758e39308e",
+    "url": "https://launchpad.net/ubuntu/noble/+source/libssh",
+    "rules": {
+      "url": "https://archive.ubuntu.com/ubuntu/pool/main/libs/libssh/libssh_0.10.6-2build2.debian.tar.xz",
+      "archive_sha256": "8d1e0afc0c8946d232ced1993429016721acadb3214095ccb7ae8c3288972046",
+      "rules_sha256": "416838ffe8ee35e93f399284b19de2ff621a981a58bcf2a2870d7afea2712761",
+      "version": "0.10.6-2build2",
+      "settings": [
+        "DEB_CMAKE_EXTRA_FLAGS := -DBUILD_STATIC_LIB=ON -DLIB_INSTALL_DIR=/usr/lib/$(DEB_HOST_MULTIARCH) -DUNIT_TESTING=$(if $(filter nocheck,$(DEB_BUILD_OPTIONS)),OFF,ON) -DWITH_GSSAPI=ON",
+        "export DEB_LDFLAGS_MAINT_APPEND = -Wl,-z,defs -Wl,-O1",
+        "export DEB_BUILD_MAINT_OPTIONS = hardening=+all"
+      ]
+    }
+  },
+  "workload": "SSH public keys accepted by a process that handles credentials.",
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the project’s shared-library build.",
+  "deviations": [
+    {
+      "setting": "WITH_GSSAPI=OFF, WITH_ZLIB=OFF",
+      "classification": "a",
+      "reason": "Keep optional authentication/compression libraries out of the focused SSH key workload."
+    },
+    {
+      "setting": "Public-key target I/O and allocator shims",
+      "classification": "a",
+      "reason": "Keep the upstream parser target source unchanged. Replace unavailable private helpers at the driver boundary and replay seeds without simulated allocation or I/O failures."
+    },
+    {
+      "setting": "Source-built OpenSSL",
+      "reason": "Use the default crypto backend with the same compiler’s OpenSSL 4.1.0 from the test set.",
+      "classification": "a"
+    }
+  ],
+  "drivers": {
+    "ssh-pubkey-fuzz": {
+      "sources": [
+        "{source}/tests/fuzz/ssh_pubkey_fuzzer.c",
+        "{package}/libssh_fuzz_io.c"
+      ],
+      "paths": {
+        "component": "{bin}/ssh-pubkey-fuzz"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{source}/include",
+            "-I{build}/include",
+            "-I{build}",
+            "-include",
+            "unistd.h",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/ssh_pubkey_fuzzer.c",
+            "{package}/libssh_fuzz_io.c",
+            "{build}/lib/libssh.so",
+            "-o",
+            "{bin}/ssh-pubkey-fuzz"
+          ]
+        }
+      },
+      "reason": "In-tree public-key target. A local ssh_writen shim supplies the private write helper. A no-op nalloc shim omits fault injection and private glibc calls such as __send."
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/lib/libssh.so.*",
+        "soname": "libssh.so.4",
+        "aliases": [
+          "libssh.so"
+        ]
+      }
+    ],
+    "static": [
+      {
+        "path": "{build}/lib/libssh.a"
+      }
+    ]
+  },
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/libssh.json",
+      "sha256": "240ee4456a0dc2dbd1053b849934fca777a390237e1e7ab04adea9940dc9ff28",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/libssh-corpus.json",
+      "sha256": "f2bf6631bc5523ea7799daaea0ac5d652ca2d2b794a30d630281b541321365d8"
+    }
+  },
+  "dependencies": {},
+  "build": {
+    "system": "CMake",
+    "optimize_if_unset": true,
+    "configure": [
+      {
+        "argv": [
+          "cmake",
+          "-S",
+          "{source}",
+          "-B",
+          "{build}",
+          "-DCMAKE_SYSTEM_NAME=Linux",
+          "-DCMAKE_SYSTEM_PROCESSOR={machine}",
+          "-DCMAKE_C_COMPILER={cc}",
+          "-DCMAKE_CXX_COMPILER={cxx}",
+          "-DCMAKE_ASM_COMPILER={cc}",
+          "-DCMAKE_INSTALL_PREFIX={install}",
+          "-DCMAKE_INSTALL_LIBDIR=lib",
+          "-DCMAKE_FIND_ROOT_PATH={find_root}",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_LIBRARY=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_INCLUDE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PACKAGE=ONLY",
+          "-DCMAKE_FIND_ROOT_PATH_MODE_PROGRAM=NEVER",
+          "-DBUILD_SHARED_LIBS=ON",
+          "-DWITH_EXAMPLES=OFF",
+          "-DWITH_GSSAPI=OFF",
+          "-DWITH_ZLIB=OFF",
+          "-DOPENSSL_INCLUDE_DIR={components}/include",
+          "-DOPENSSL_SSL_LIBRARY={components}/lib/libssl.so",
+          "-DOPENSSL_CRYPTO_LIBRARY={components}/lib/libcrypto.so"
+        ]
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "cmake",
+          "--build",
+          "{build}",
+          "--parallel",
+          "{jobs}",
+          "--verbose",
+          "--target",
+          "ssh"
+        ]
+      }
+    ],
+    "install": [],
+    "driver": [
+      {
+        "argv": [
+          "cp",
+          "{source}/tests/fuzz/ssh_pubkey_fuzzer.c",
+          "{work}/ssh_pubkey_fuzzer.c"
+        ]
+      }
+    ]
+  },
+  "generated": {
+    "fixture_main.c": "#include \"fixture_main.h\"\n",
+    "nallocinc.c": "/* Standalone corpus replay does not inject allocator or I/O failures. */\nstatic void nalloc_init(const char *program) { (void)program; }\nstatic int nalloc_start(const uint8_t *data, size_t size)\n{\n    (void)data;\n    (void)size;\n    return 1;\n}\nstatic void nalloc_end(void) {}\n"
+  },
+  "default_build": {
+    "system": "CMake",
+    "product": "Shared",
+    "evidence": "DefineOptions.cmake defaults BUILD_SHARED_LIBS to ON."
+  },
+  "component_dependencies": [
+    "openssl"
+  ]
+}

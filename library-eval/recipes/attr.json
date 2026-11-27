@@ -1,0 +1,137 @@
+{
+  "build": {
+    "system": "Autotools",
+    "optimize_if_unset": false,
+    "configure": [
+      {
+        "argv": [
+          "{source}/configure",
+          "--build=x86_64-linux-gnu",
+          "--host={target}",
+          "--prefix={install}",
+          "--libdir={install}/lib",
+          "--enable-shared",
+          "--disable-static",
+          "--disable-nls"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "build": [
+      {
+        "argv": [
+          "make",
+          "-j{jobs}",
+          "V=1",
+          "libattr.la"
+        ],
+        "cwd": "{build}"
+      }
+    ],
+    "install": [
+      {
+        "argv": [
+          "make",
+          "install-data-local"
+        ],
+        "cwd": "{build}"
+      }
+    ]
+  },
+  "drivers": {
+    "attr-text": {
+      "sources": [
+        "{work}/decode.c"
+      ],
+      "paths": {
+        "component": "{bin}/attr-text"
+      },
+      "link": {
+        "component": {
+          "argv": [
+            "{cc}",
+            "-I{install}/include",
+            "-I{package}",
+            "{work}/fixture_main.c",
+            "{work}/decode.c",
+            "{build}/.libs/libattr.so",
+            "-o",
+            "{bin}/attr-text"
+          ]
+        }
+      }
+    }
+  },
+  "generated": {
+    "decode.c": "#include <stdio.h>\n#include <attr/libattr.h>\n\nint LLVMFuzzerTestOneInput(const unsigned char *input, size_t size)\n{\n    (void)size;\n    puts(attr_copy_check_permissions((const char *)input, NULL) ? \"copy\" : \"skip\");\n    return 0;\n}\n",
+    "fixture_main.c": "#include \"fixture_main.h\"\n"
+  },
+  "component_dependencies": [],
+  "exports": {
+    "headers": [
+      {
+        "directory": "{install}/include",
+        "pattern": "**/*.h",
+        "into": ""
+      }
+    ],
+    "pkgconfig": {
+      "libattr": {
+        "libs": "-lattr"
+      }
+    }
+  },
+  "libraries": {
+    "component": [
+      {
+        "path": "{build}/.libs/libattr.so.1.*",
+        "soname": "libattr.so.1",
+        "aliases": [
+          "libattr.so"
+        ]
+      }
+    ],
+    "static": []
+  },
+  "name": "attr",
+  "source": {
+    "store": "releases",
+    "archive": "attr-closure.tar",
+    "strip": 1,
+    "version": "2.5.2",
+    "tag": "v2.5.2",
+    "url": "https://download.savannah.gnu.org/releases/attr/attr-2.5.2.tar.gz",
+    "release_url": "https://download.savannah.gnu.org/releases/attr/",
+    "release_date": "2024-01-14",
+    "release_checked_on": "2026-11-22",
+    "sha256": "39bf67452fa41d0948c2197601053f48b3d78a029389734332a6309a680c6c87"
+  },
+  "ubuntu": {
+    "package": "attr",
+    "version": "1:2.5.2-1build1"
+  },
+  "structures": [
+    "component"
+  ],
+  "static_reason": "Component selected for the source dependency set.",
+  "default_build": {
+    "system": "Autotools",
+    "product": "Shared",
+    "evidence": "Upstream shared-library target."
+  },
+  "deviations": [],
+  "cases": {
+    "format": "inline",
+    "expected_count": 24,
+    "items": [],
+    "corpus": {
+      "path": "corpora/attr.json",
+      "sha256": "526ea5cc00b3f704896d3f593521010b94b1d7cbef0098daa3a65f3e533d9953",
+      "count": 24
+    },
+    "corpus_oracle": {
+      "path": "oracles/attr-corpus.json",
+      "sha256": "e413e13fd2914a3525d2f725b9b3f45c53d468804971d62014f71abeb2ea34a7"
+    }
+  }
+}

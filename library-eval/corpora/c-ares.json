@@ -1,0 +1,366 @@
+{
+  "fixtures": {
+    "seed-01-004a216d3cff18b0c5c6b68b807f1529": {
+      "sha256": "b6445840024339008a9f73c33ade7d3bf6fef4f2616c90fbe9ee221155e364e6",
+      "source": "test/fuzzinput/004a216d3cff18b0c5c6b68b807f1529"
+    },
+    "seed-02-00539467ca159b36aea95e61f9729115": {
+      "sha256": "d7a3cc512a72518ece9531df2c80290f9e6158201fa8791a6d82ae2dccb8294e",
+      "source": "test/fuzzinput/00539467ca159b36aea95e61f9729115"
+    },
+    "seed-03-00e846db8f43f2f507cd1666ed5a753e": {
+      "sha256": "8d00f97e5be18e95aeb6234f048ebc458a8ed287212c4fcae863886dab331036",
+      "source": "test/fuzzinput/00e846db8f43f2f507cd1666ed5a753e"
+    },
+    "seed-04-0177b7566f08c013699eaea9a77abeb3": {
+      "sha256": "ca4c813fc0b327933d537591b547e5864c3303642b2075b9a5f774ea6e45b315",
+      "source": "test/fuzzinput/0177b7566f08c013699eaea9a77abeb3"
+    },
+    "seed-05-020a4fa317715bfdb236ed13751e6b65": {
+      "sha256": "7770acb9dfb4593d602c3ce36a9df3d098149b7e6fa9b62cec298150ccf65f49",
+      "source": "test/fuzzinput/020a4fa317715bfdb236ed13751e6b65"
+    },
+    "seed-06-0310f2e81bea31f4fe3f330872a877dd": {
+      "sha256": "5da57dea86c1f36b86813732ecbcac51a89f2e6388f658167aad27c89438557e",
+      "source": "test/fuzzinput/0310f2e81bea31f4fe3f330872a877dd"
+    },
+    "seed-07-0449be67df1730b2d0887d412a9b7cc4": {
+      "sha256": "6844e07c6f095a24d2c25bce4d08aef6b499a445281d386f83fe7cf09390175f",
+      "source": "test/fuzzinput/0449be67df1730b2d0887d412a9b7cc4"
+    },
+    "seed-08-0449dd14f7aa94bf0d716bfe09b287a8": {
+      "sha256": "d90300d0be7674cab75cd3a588e6dc43ac49e1ee67add29a7b53b028c54c7810",
+      "source": "test/fuzzinput/0449dd14f7aa94bf0d716bfe09b287a8"
+    },
+    "seed-09-04c93cdf7208979aa4df80a3a0d5a2d8": {
+      "sha256": "8696957e8d1ae502df815f65446bb75293f26e725593383fcd767c1825b4ca8a",
+      "source": "test/fuzzinput/04c93cdf7208979aa4df80a3a0d5a2d8"
+    },
+    "seed-10-0567e7171e08e75f3f91c4ca74c17adc": {
+      "sha256": "0b5d55732192a3958113f42e2b80115bf382ae0943c7580e94cea017d012bb27",
+      "source": "test/fuzzinput/0567e7171e08e75f3f91c4ca74c17adc"
+    },
+    "seed-11-05ba948578a397e9cbc6a7b3e78622fa": {
+      "sha256": "b2d5fc0375425ab42fb93c06f638f48250f9c4e85a35f6724fef0675f3d79946",
+      "source": "test/fuzzinput/05ba948578a397e9cbc6a7b3e78622fa"
+    },
+    "seed-12-060afe5ed25f3e2e86167e545f27edca": {
+      "sha256": "5980c4539bfa9dd0b2ac9e0f61f6f511bc65c47c81f69531562784a8fd7553f7",
+      "source": "test/fuzzinput/060afe5ed25f3e2e86167e545f27edca"
+    },
+    "seed-13-06d47d3681493f1b1d41236f460d896f": {
+      "sha256": "98513d538269a986d27b84801e693e6eac2f5f70d028802a09a8510bedf94b92",
+      "source": "test/fuzzinput/06d47d3681493f1b1d41236f460d896f"
+    },
+    "seed-14-0724a810b0e131c2fddb6de9003b9064": {
+      "sha256": "f6a59d9e5ae087f5302b54a31f9da9371f45bdd6143fe7455a95f1ab878161ee",
+      "source": "test/fuzzinput/0724a810b0e131c2fddb6de9003b9064"
+    },
+    "seed-15-0b5279148826f5b962bcf1896bdb4ede": {
+      "sha256": "25df994310e94107db4f16deb7f89546a2dd77a5d34f00357a18f1b30236ab08",
+      "source": "test/fuzzinput/0b5279148826f5b962bcf1896bdb4ede"
+    },
+    "seed-16-114048c0f6b10bdc67ce9166405d195e": {
+      "sha256": "8a90c3f50a4f5bcde777573d13f4564cfba3b509e05382cbe1d10e20a8f6d08a",
+      "source": "test/fuzzinput/114048c0f6b10bdc67ce9166405d195e"
+    },
+    "seed-17-11b8464a0ef8735d202955c34c36b0c7": {
+      "sha256": "8f4da84bc3a9f9008a682ef499bad22c100e14738319cce87a201837687498fa",
+      "source": "test/fuzzinput/11b8464a0ef8735d202955c34c36b0c7"
+    },
+    "seed-18-11cb626f1668c7b41954ce7d768fe528": {
+      "sha256": "7478525cd4c13bef598a9b34ad7e9c0bf7f22fb7d0b7542b7369c2ff468faffd",
+      "source": "test/fuzzinput/11cb626f1668c7b41954ce7d768fe528"
+    },
+    "seed-19-14b133bf18125b75a1976fa63a1df6b7": {
+      "sha256": "ebee5909cf9ee743a50df23aacd666a4c06d8838ace4a29f3bbe4d12a3a77641",
+      "source": "test/fuzzinput/14b133bf18125b75a1976fa63a1df6b7"
+    },
+    "seed-20-153c6b3afa8faa03c8bc28f936a6d4cf": {
+      "sha256": "0d61b472b70bb0d160b311700a8ffa099c919029a083f295bcc83e67b05af4fd",
+      "source": "test/fuzzinput/153c6b3afa8faa03c8bc28f936a6d4cf"
+    },
+    "seed-21-182cad2a342ed7317b7c21a5d17020d1": {
+      "sha256": "ea8cfb3a2ce380762fc2b055ea79cffd5e90b4e6a06c614f16b58e33ab11387e",
+      "source": "test/fuzzinput/182cad2a342ed7317b7c21a5d17020d1"
+    },
+    "seed-22-1c61a61bb7057b52c5b15188345a5238": {
+      "sha256": "fb1df6175fb6c67c6453ba3d067400212051d9fa2af68c0f6e4c75883c8c690d",
+      "source": "test/fuzzinput/1c61a61bb7057b52c5b15188345a5238"
+    },
+    "seed-23-1dbe2cf62ed2e4fa1c3cb473f08710b5": {
+      "sha256": "db7b4c9d3c82d10ccab35cc5d366c26cfb2333f6ebc3dbf839482a548583da6b",
+      "source": "test/fuzzinput/1dbe2cf62ed2e4fa1c3cb473f08710b5"
+    },
+    "seed-24-21199be504fcfece5c7096ee0dbba507": {
+      "sha256": "d8afc38352bd81eb45b948502c487e88ed322d43472e28317dc7a079911a884a",
+      "source": "test/fuzzinput/21199be504fcfece5c7096ee0dbba507"
+    }
+  },
+  "items": [
+    {
+      "id": "seed-01-004a216d3cff18b0c5c6b68b807f1529",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-01-004a216d3cff18b0c5c6b68b807f1529"
+      ],
+      "inputs": {
+        "seed-01-004a216d3cff18b0c5c6b68b807f1529": "b6445840024339008a9f73c33ade7d3bf6fef4f2616c90fbe9ee221155e364e6"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-02-00539467ca159b36aea95e61f9729115",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-02-00539467ca159b36aea95e61f9729115"
+      ],
+      "inputs": {
+        "seed-02-00539467ca159b36aea95e61f9729115": "d7a3cc512a72518ece9531df2c80290f9e6158201fa8791a6d82ae2dccb8294e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-03-00e846db8f43f2f507cd1666ed5a753e",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-03-00e846db8f43f2f507cd1666ed5a753e"
+      ],
+      "inputs": {
+        "seed-03-00e846db8f43f2f507cd1666ed5a753e": "8d00f97e5be18e95aeb6234f048ebc458a8ed287212c4fcae863886dab331036"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-04-0177b7566f08c013699eaea9a77abeb3",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-04-0177b7566f08c013699eaea9a77abeb3"
+      ],
+      "inputs": {
+        "seed-04-0177b7566f08c013699eaea9a77abeb3": "ca4c813fc0b327933d537591b547e5864c3303642b2075b9a5f774ea6e45b315"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-05-020a4fa317715bfdb236ed13751e6b65",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-05-020a4fa317715bfdb236ed13751e6b65"
+      ],
+      "inputs": {
+        "seed-05-020a4fa317715bfdb236ed13751e6b65": "7770acb9dfb4593d602c3ce36a9df3d098149b7e6fa9b62cec298150ccf65f49"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-06-0310f2e81bea31f4fe3f330872a877dd",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-06-0310f2e81bea31f4fe3f330872a877dd"
+      ],
+      "inputs": {
+        "seed-06-0310f2e81bea31f4fe3f330872a877dd": "5da57dea86c1f36b86813732ecbcac51a89f2e6388f658167aad27c89438557e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-07-0449be67df1730b2d0887d412a9b7cc4",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-07-0449be67df1730b2d0887d412a9b7cc4"
+      ],
+      "inputs": {
+        "seed-07-0449be67df1730b2d0887d412a9b7cc4": "6844e07c6f095a24d2c25bce4d08aef6b499a445281d386f83fe7cf09390175f"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-08-0449dd14f7aa94bf0d716bfe09b287a8",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-08-0449dd14f7aa94bf0d716bfe09b287a8"
+      ],
+      "inputs": {
+        "seed-08-0449dd14f7aa94bf0d716bfe09b287a8": "d90300d0be7674cab75cd3a588e6dc43ac49e1ee67add29a7b53b028c54c7810"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-09-04c93cdf7208979aa4df80a3a0d5a2d8",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-09-04c93cdf7208979aa4df80a3a0d5a2d8"
+      ],
+      "inputs": {
+        "seed-09-04c93cdf7208979aa4df80a3a0d5a2d8": "8696957e8d1ae502df815f65446bb75293f26e725593383fcd767c1825b4ca8a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-10-0567e7171e08e75f3f91c4ca74c17adc",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-10-0567e7171e08e75f3f91c4ca74c17adc"
+      ],
+      "inputs": {
+        "seed-10-0567e7171e08e75f3f91c4ca74c17adc": "0b5d55732192a3958113f42e2b80115bf382ae0943c7580e94cea017d012bb27"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-11-05ba948578a397e9cbc6a7b3e78622fa",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-11-05ba948578a397e9cbc6a7b3e78622fa"
+      ],
+      "inputs": {
+        "seed-11-05ba948578a397e9cbc6a7b3e78622fa": "b2d5fc0375425ab42fb93c06f638f48250f9c4e85a35f6724fef0675f3d79946"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-12-060afe5ed25f3e2e86167e545f27edca",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-12-060afe5ed25f3e2e86167e545f27edca"
+      ],
+      "inputs": {
+        "seed-12-060afe5ed25f3e2e86167e545f27edca": "5980c4539bfa9dd0b2ac9e0f61f6f511bc65c47c81f69531562784a8fd7553f7"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-13-06d47d3681493f1b1d41236f460d896f",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-13-06d47d3681493f1b1d41236f460d896f"
+      ],
+      "inputs": {
+        "seed-13-06d47d3681493f1b1d41236f460d896f": "98513d538269a986d27b84801e693e6eac2f5f70d028802a09a8510bedf94b92"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-14-0724a810b0e131c2fddb6de9003b9064",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-14-0724a810b0e131c2fddb6de9003b9064"
+      ],
+      "inputs": {
+        "seed-14-0724a810b0e131c2fddb6de9003b9064": "f6a59d9e5ae087f5302b54a31f9da9371f45bdd6143fe7455a95f1ab878161ee"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-15-0b5279148826f5b962bcf1896bdb4ede",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-15-0b5279148826f5b962bcf1896bdb4ede"
+      ],
+      "inputs": {
+        "seed-15-0b5279148826f5b962bcf1896bdb4ede": "25df994310e94107db4f16deb7f89546a2dd77a5d34f00357a18f1b30236ab08"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-16-114048c0f6b10bdc67ce9166405d195e",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-16-114048c0f6b10bdc67ce9166405d195e"
+      ],
+      "inputs": {
+        "seed-16-114048c0f6b10bdc67ce9166405d195e": "8a90c3f50a4f5bcde777573d13f4564cfba3b509e05382cbe1d10e20a8f6d08a"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-17-11b8464a0ef8735d202955c34c36b0c7",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-17-11b8464a0ef8735d202955c34c36b0c7"
+      ],
+      "inputs": {
+        "seed-17-11b8464a0ef8735d202955c34c36b0c7": "8f4da84bc3a9f9008a682ef499bad22c100e14738319cce87a201837687498fa"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-18-11cb626f1668c7b41954ce7d768fe528",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-18-11cb626f1668c7b41954ce7d768fe528"
+      ],
+      "inputs": {
+        "seed-18-11cb626f1668c7b41954ce7d768fe528": "7478525cd4c13bef598a9b34ad7e9c0bf7f22fb7d0b7542b7369c2ff468faffd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-19-14b133bf18125b75a1976fa63a1df6b7",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-19-14b133bf18125b75a1976fa63a1df6b7"
+      ],
+      "inputs": {
+        "seed-19-14b133bf18125b75a1976fa63a1df6b7": "ebee5909cf9ee743a50df23aacd666a4c06d8838ace4a29f3bbe4d12a3a77641"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-20-153c6b3afa8faa03c8bc28f936a6d4cf",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-20-153c6b3afa8faa03c8bc28f936a6d4cf"
+      ],
+      "inputs": {
+        "seed-20-153c6b3afa8faa03c8bc28f936a6d4cf": "0d61b472b70bb0d160b311700a8ffa099c919029a083f295bcc83e67b05af4fd"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-21-182cad2a342ed7317b7c21a5d17020d1",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-21-182cad2a342ed7317b7c21a5d17020d1"
+      ],
+      "inputs": {
+        "seed-21-182cad2a342ed7317b7c21a5d17020d1": "ea8cfb3a2ce380762fc2b055ea79cffd5e90b4e6a06c614f16b58e33ab11387e"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-22-1c61a61bb7057b52c5b15188345a5238",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-22-1c61a61bb7057b52c5b15188345a5238"
+      ],
+      "inputs": {
+        "seed-22-1c61a61bb7057b52c5b15188345a5238": "fb1df6175fb6c67c6453ba3d067400212051d9fa2af68c0f6e4c75883c8c690d"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-23-1dbe2cf62ed2e4fa1c3cb473f08710b5",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-23-1dbe2cf62ed2e4fa1c3cb473f08710b5"
+      ],
+      "inputs": {
+        "seed-23-1dbe2cf62ed2e4fa1c3cb473f08710b5": "db7b4c9d3c82d10ccab35cc5d366c26cfb2333f6ebc3dbf839482a548583da6b"
+      },
+      "output_files": []
+    },
+    {
+      "id": "seed-24-21199be504fcfece5c7096ee0dbba507",
+      "driver": "cares-dns",
+      "argv": [
+        "@seed-24-21199be504fcfece5c7096ee0dbba507"
+      ],
+      "inputs": {
+        "seed-24-21199be504fcfece5c7096ee0dbba507": "d8afc38352bd81eb45b948502c487e88ed322d43472e28317dc7a079911a884a"
+      },
+      "output_files": []
+    }
+  ]
+}
